@@ -6,5 +6,7 @@
     "image-credits": false,
     "ch-09-solutions": true,
     "figure-audit": false
-  }
+  },
+  "maxWebBytes": 72000000,
+  "maxExportBytes": 1000000
 }
