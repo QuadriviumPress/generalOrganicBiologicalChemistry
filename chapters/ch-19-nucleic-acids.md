@@ -2,6 +2,8 @@
 
 # Chapter 19 Nucleic Acids
 
+[Chapter summary](#review-19-summary) · [Additional exercises](#review-19-practice)
+
 ````````````{important} Opening Essay
 
 Following the initial isolation of insulin in 1921, diabetic patients could be treated with insulin obtained from the pancreases of cattle and pigs. Unfortunately, some patients developed an allergic reaction to this insulin because its amino acid sequence was not identical to that of human insulin. In the 1970s, an intense research effort began that eventually led to the production of genetically engineered human insulin---the first genetically engineered product to be approved for medical use. To accomplish this feat, researchers first had to determine how insulin is made in the body and then find a way of causing the same process to occur in nonhuman organisms, such as bacteria or yeast cells. Many aspects of these discoveries are presented in this chapter on nucleic acids.
@@ -1026,6 +1028,7 @@ Credit: US National Institutes of Health; [Public domain](https://creativecommon
 
 4.  
 
+(review-19-summary)=
 ## 19.7 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -1048,6 +1051,7 @@ The general term for any change in the genetic code in an organism's DNA is **mu
 
 ````````````
 
+(review-19-practice)=
 ### Additional Exercises
 
 1.  For this nucleic acid segment,

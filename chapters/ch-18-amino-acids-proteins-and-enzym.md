@@ -2,6 +2,8 @@
 
 # Chapter 18 Amino Acids, Proteins, and Enzymes
 
+[Chapter summary](#review-18-summary) · [Additional exercises](#review-18-practice)
+
 ````````````{important} Opening Essay
 
 The 1923 Nobel Prize in Medicine or Physiology was awarded to Frederick Grant Banting and John James Richard Macleod for their discovery of the protein *insulin*. In 1958, the Nobel Prize in Chemistry was awarded to Frederick Sanger for his discoveries concerning the structure of proteins and, in particular, the structure of insulin. What is so important about insulin that two Nobel Prizes have been awarded for work on this protein?
@@ -1734,6 +1736,7 @@ Free radicals most commonly react with lipoproteins and unsaturated fatty acids 
     3.  needed by enzymes that catalyze carboxylation reactions
 6.  
 
+(review-18-summary)=
 ## 18.10 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -1766,6 +1769,7 @@ Simple enzymes consist entirely of one or more amino acid chains. Complex enzyme
 
 ````````````
 
+(review-18-practice)=
 ### Additional Exercises
 
 1.  Draw the structure of the amino acid γ-aminobutyric acid (GABA). Would you expect to find GABA in the amino acid sequence of a protein? Explain.

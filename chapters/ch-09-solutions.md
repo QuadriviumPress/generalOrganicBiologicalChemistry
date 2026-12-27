@@ -2,6 +2,8 @@
 
 # Chapter 9 Solutions
 
+[Chapter summary](#review-09-summary) · [Additional exercises](#review-09-practice)
+
 ````````````{important} Opening Essay
 
 If you watch any of the medical dramas on television, you may have heard a doctor (actually an actor) call for an intravenous solution of "Ringer's lactate" (or "lactated Ringer's"). So what is Ringer's lactate?
@@ -1200,6 +1202,7 @@ Despite the narrow parameters of their specialty, perfusionists must be highly t
 
 12. 
 
+(review-09-summary)=
 ## 9.5 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -1216,6 +1219,7 @@ Solutions have properties that differ from those of the pure solvent. Some of th
 
 ````````````
 
+(review-09-practice)=
 ### Additional Exercises
 
 1.  Calcium nitrate reacts with sodium carbonate to precipitate solid calcium carbonate:

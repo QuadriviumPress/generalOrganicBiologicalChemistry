@@ -2,6 +2,8 @@
 
 # Chapter 3 Ionic Bonding and Simple Ionic Compounds
 
+[Chapter summary](#review-03-summary) · [Additional exercises](#review-03-practice)
+
 ````````````{important} Opening Essay
 
 We will see that the word *salt* has a specific meaning in chemistry, but to most people, this word refers to table salt. This kind of salt is used as a condiment throughout the world, but it was not always so abundant. Two thousand years ago, Roman soldiers received part of their pay as salt, which explains why the words *salt* and *salary* come from the same Latin root (*salarium*). Today, table salt is either mined or obtained from the evaporation of saltwater.
@@ -1504,6 +1506,7 @@ Table 3.4 Names and Formulas of Some Widely Used Hydrates
     2.  218.47 u
 10. 
 
+(review-03-summary)=
 ## 3.6 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -1524,6 +1527,7 @@ The **formula mass** of an ionic compound is the sum of the masses of each indiv
 
 ````````````
 
+(review-03-practice)=
 ### Additional Exercises
 
 1.  What number shell is the valence electron shell of a sodium atom? What number shell is the valence shell of a sodium ion? Explain the difference.

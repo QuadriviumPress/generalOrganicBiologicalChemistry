@@ -2,6 +2,8 @@
 
 # Chapter 14 Organic Compounds of Oxygen
 
+[Chapter summary](#review-14-summary) · [Additional exercises](#review-14-practice)
+
 ````````````{important} Opening Essay
 
 One of the more familiar chemical compounds on Earth is ethyl alcohol (ethanol). As the intoxicant in alcoholic beverages, ethanol is often simply called alcohol. If ethanol is diluted, as it is in wine, beer, or mixed drinks with about 1 oz of liquor, and if it is consumed in small quantities, it is relatively safe. In excess---four or more drinks in a few hours---it causes intoxication, which is characterized by a loss of coordination, nausea and vomiting, and memory blackouts.
@@ -2091,6 +2093,7 @@ An experienced paramedic has a broad range of employment options, including trai
 
 2.  
 
+(review-14-summary)=
 ## 14.12 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -2121,6 +2124,7 @@ A **thiol** is a compound with an SH functional group.
 
 ````````````
 
+(review-14-practice)=
 ### Additional Exercises
 
 1.  Describe two ways that ethanol can be prepared. Which method is used to produce alcoholic beverages?

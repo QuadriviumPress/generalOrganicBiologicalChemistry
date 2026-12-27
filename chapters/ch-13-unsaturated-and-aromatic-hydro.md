@@ -2,6 +2,8 @@
 
 # Chapter 13 Unsaturated and Aromatic Hydrocarbons
 
+[Chapter summary](#review-13-summary) · [Additional exercises](#review-13-practice)
+
 ````````````{important} Opening Essay
 
 Our modern society is based to a large degree on the chemicals we discuss in this chapter. Most are made from petroleum. In [Chapter 12 \"Organic Chemistry: Alkanes and Halogenated Hydrocarbons\"](/chapters/ch-12-organic-chemistry-alkanes-and-.md#src-gob-ch12) we noted that alkanes---saturated hydrocarbons---have relatively few important chemical properties other than that they undergo combustion and react with halogens. Unsaturated hydrocarbons---hydrocarbons with double or triple bonds---on the other hand, are quite reactive. In fact, they serve as building blocks for many familiar plastics---polyethylene, vinyl plastics, acrylics---and other important synthetic materials (e.g., alcohols, antifreeze, and detergents). Aromatic hydrocarbons have formulas that can be drawn as cyclic alkenes, making them appear unsaturated, but their structure and properties are generally quite different, so they are not considered to be alkenes. Aromatic compounds serve as the basis for many drugs, antiseptics, explosives, solvents, and plastics (e.g., polyesters and polystyrene).
@@ -1515,6 +1517,7 @@ Table 13.4 Some Drugs That Contain a Benzene Ring
 
 6.  
 
+(review-13-summary)=
 ## 13.9 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -1559,6 +1562,7 @@ A **polycyclic aromatic hydrocarbon (PAH)** has fused benzene rings sharing a co
 
 ````````````
 
+(review-13-practice)=
 ### Additional Exercises
 
 1.  Classify each compound as saturated or unsaturated.

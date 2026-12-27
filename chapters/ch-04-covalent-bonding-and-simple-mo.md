@@ -2,6 +2,8 @@
 
 # Chapter 4 Covalent Bonding and Simple Molecular Compounds
 
+[Chapter summary](#review-04-summary) · [Additional exercises](#review-04-practice)
+
 ````````````{important} Opening Essay
 
 Cholesterol (C<sub>27</sub>H<sub>46</sub>O), a compound that is sometimes in the news, is a white, waxy solid produced in the liver of every animal, including humans. It is important for building cell membranes and in producing certain hormones (chemicals that regulate cellular activity in the body). As such, it is necessary for life, but why is cholesterol the object of attention?
@@ -1611,6 +1613,7 @@ Another aspect of a forensic chemist's job is testifying in court. Judges and ju
 
 8.  
 
+(review-04-summary)=
 ## 4.7 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -1631,6 +1634,7 @@ The mass of a molecule is called its **molecular mass** and is the sum of the ma
 
 ````````````
 
+(review-04-practice)=
 ### Additional Exercises
 
 1.  An atomic mass unit equals 1.661 × 10<sup>−24</sup> g. What is the mass in grams of each molecule of (a) H<sub>2</sub>S (b) N<sub>2</sub>O<sub>4</sub> (c) ICl<sub>3</sub> (d) NCl<sub>3</sub>?

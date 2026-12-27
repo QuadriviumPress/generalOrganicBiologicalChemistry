@@ -2,6 +2,8 @@
 
 # Chapter 8 Solids, Liquids, and Gases
 
+[Chapter summary](#review-08-summary) · [Additional exercises](#review-08-practice)
+
 ````````````{important} Opening Essay
 
 We normally experience carbon dioxide (CO<sub>2</sub>) as a gas, but if it were cooled down to about −78°C, it would become a solid. The everyday term for solid carbon dioxide is *dry ice*.
@@ -947,6 +949,7 @@ Because respiratory therapists work directly with patients, the ability to work 
 
 22. 
 
+(review-08-summary)=
 ## 8.5 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -963,6 +966,7 @@ There are several simple relationships between the variables used to describe a 
 
 ````````````
 
+(review-08-practice)=
 ### Additional Exercises
 
 1.  How many grams of oxygen gas are needed to fill a 25.0 L container at 0.966 atm and 22°C?

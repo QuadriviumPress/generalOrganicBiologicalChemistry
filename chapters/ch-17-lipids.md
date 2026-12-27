@@ -2,6 +2,8 @@
 
 # Chapter 17 Lipids
 
+[Chapter summary](#review-17-summary) · [Additional exercises](#review-17-practice)
+
 ````````````{important} Opening Essay
 
 On July 11, 2003, the Food and Drug Administration amended its food labeling regulations to require that manufacturers list the amount of *trans* fatty acids on Nutrition Facts labels of foods and dietary supplements, effective January 1, 2006. This amendment was a response to published studies demonstrating a link between the consumption of *trans* fatty acids and an increased risk of heart disease. *Trans* fatty acids are produced in the conversion of liquid oils to solid fats, as in the creation of many commercial margarines and shortenings. They have been shown to increase the levels of low-density lipoproteins (LDLs)---complexes that are often referred to as bad cholesterol---in the blood. In this chapter, you will learn about fatty acids and what is meant by a *trans* fatty acid, as well as the difference between fats and oils. You will also learn what cholesterol is and why it is an important molecule in the human body.
@@ -941,6 +943,7 @@ Surgical removal is often advised for a gallbladder that becomes infected, infla
 
 4.  
 
+(review-17-summary)=
 ## 17.5 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -961,6 +964,7 @@ Most lipids can be saponified, but some, such as **steroids**, cannot be saponif
 
 ````````````
 
+(review-17-practice)=
 ### Additional Exercises
 
 1.  The melting point of elaidic acid is 52°C.

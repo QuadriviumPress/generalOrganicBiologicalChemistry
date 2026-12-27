@@ -2,6 +2,8 @@
 
 # Chapter 5 Introduction to Chemical Reactions
 
+[Chapter summary](#review-05-summary) · [Additional exercises](#review-05-practice)
+
 ````````````{important} Opening Essay
 
 Although yeast has been used for thousands of years, its true nature has been known only for the last two centuries. Yeasts are single-celled fungi. About 1,000 species are recognized, but the most common species is *Saccharomyces cerevisiae*, which is used in bread making. Other species are used for the fermentation of alcoholic beverages. Some species can cause infections in humans.
@@ -1047,6 +1049,7 @@ In this reaction, carbon dioxide is reduced to glucose, and water is oxidized to
 
 8.  
 
+(review-05-summary)=
 ## 5.7 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -1067,6 +1070,7 @@ Oxidation-reduction reactions are common in organic and biological chemistry. **
 
 ````````````
 
+(review-05-practice)=
 ### Additional Exercises
 
 1.  Isooctane (C<sub>8</sub>H<sub>18</sub>) is used as a standard for comparing gasoline performance. Write a balanced chemical equation for the combustion of isooctane.

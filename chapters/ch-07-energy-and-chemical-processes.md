@@ -2,6 +2,8 @@
 
 # Chapter 7 Energy and Chemical Processes
 
+[Chapter summary](#review-07-summary) · [Additional exercises](#review-07-practice)
+
 ````````````{important} Opening Essay
 
 *Metabolism*, which we will study in [Chapter 20 \"Energy Metabolism\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20), is the collective term for the chemical reactions that occur in cells and provide energy to keep cells alive. Some of the energy from metabolism is in the form of heat, and some animals use this heat to regulate their body temperatures. Such *warm-blooded* animals are called *endotherms*. In endotherms, problems with metabolism can lead to fluctuations in body temperature. When humans get sick, for instance, our body temperatures can rise higher than normal; we develop a fever. When food is scarce (especially in winter), some endotherms go into a state of controlled decreased metabolism called *hibernation*. During hibernation, the body temperatures of these endotherms actually decrease. In hot weather or when feverish, endotherms will pant or sweat to rid their bodies of excess heat.
@@ -806,6 +808,7 @@ Our diet does not just supply us with energy. We also get vitamins, minerals, an
 
 6.  
 
+(review-07-summary)=
 ## 7.6 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -822,6 +825,7 @@ Even complex biochemical reactions have to follow the rules of simple chemistry,
 
 ````````````
 
+(review-07-practice)=
 ### Additional Exercises
 
 1.  Sulfur dioxide (SO<sub>2</sub>) is a pollutant gas that is one cause of acid rain. It is oxidized in the atmosphere to sulfur trioxide (SO<sub>3</sub>), which then combines with water to make sulfuric acid (H<sub>2</sub>SO<sub>4</sub>).

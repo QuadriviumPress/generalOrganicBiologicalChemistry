@@ -2,6 +2,8 @@
 
 # Chapter 10 Acids and Bases
 
+[Chapter summary](#review-10-summary) · [Additional exercises](#review-10-practice)
+
 ````````````{important} Opening Essay
 
 One of the most concentrated acids in the body is stomach acid, which can be approximated as a 0.05 M hydrochloric acid solution. Special cells in the stomach wall secrete this acid, along with special enzymes, as part of the digestion process. In a laboratory, a 0.05 M solution of hydrochloric acid would dissolve some metals. How does the stomach survive the presence of such a reactive acid?
@@ -1055,6 +1057,7 @@ Blood bank technology specialists are well trained. Typically, they require a co
 
 10. 
 
+(review-10-summary)=
 ## 10.6 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -1075,6 +1078,7 @@ The **pH** scale is a scale used to express the concentration of hydrogen ions i
 
 ````````````
 
+(review-10-practice)=
 ### Additional Exercises
 
 1.  The properties of a 1.0 M HCl solution and a 1.0 M HC<sub>2</sub>H<sub>3</sub>O<sub>2</sub> solution are compared. Measurements show that the hydrochloric acid solution has a higher osmotic pressure than the acetic acid solution. Explain why.

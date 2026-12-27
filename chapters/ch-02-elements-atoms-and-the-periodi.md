@@ -2,6 +2,8 @@
 
 # Chapter 2 Elements, Atoms, and the Periodic Table
 
+[Chapter summary](#review-02-summary) · [Additional exercises](#review-02-practice)
+
 ````````````{important} Opening Essay
 
 The hardest material in the human body is tooth enamel. It has to be hard so that our teeth can serve us for a lifetime of biting and chewing; however, tough as it is, tooth enamel is susceptible to chemical attack. Acids found in some foods or made by bacteria that feed on food residues on our teeth are capable of dissolving enamel. Unprotected by enamel, a tooth will start to decay, thus developing cavities and other dental problems.
@@ -1640,6 +1642,7 @@ Clinical chemistry is the area of chemistry concerned with the analysis of body 
 
 14. 
 
+(review-02-summary)=
 ## 2.8 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -1664,6 +1667,7 @@ The periodic table helps us understand trends in some of the properties of atoms
 
 ````````````
 
+(review-02-practice)=
 ### Additional Exercises
 
 1.  If the atomic radius of sodium atoms is 1.86 × 10<sup>−10</sup> m, how many sodium atoms are needed to make a line that is 1.00 cm in length?

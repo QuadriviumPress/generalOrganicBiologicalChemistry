@@ -2,6 +2,8 @@
 
 # Chapter 6 Quantities in Chemical Reactions
 
+[Chapter summary](#review-06-summary) · [Additional exercises](#review-06-practice)
+
 ````````````{important} Opening Essay
 
 When the disengaged gasses are carefully examined, they are found to weigh **113.7 grs.**; these are of two kinds, viz. **144 cubical inches** of carbonic acid gas, weighing **100 grs.** and **380 cubical inches** of a very light gas, weighing only **13.7 grs.**...and, when the water which has passed over into the bottle \[labeled\] H is carefully examined, it is found to have lost **85.7 grs.** of its weight. Thus, in this experiment, **85.7 grs.** of water, joined to **28 grs.** of charcoal, have combined in such a way as to form **100 grs.** of carbonic acid, and **13.7 grs.** of a particular gas capable of being burnt. (Bold emphasis added.)
@@ -1020,6 +1022,7 @@ Because of the complexity of the molecule, hydrogen atoms are not shown, but the
 
 10. 
 
+(review-06-summary)=
 ## 6.6 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -1034,6 +1037,7 @@ Chemical reactions list reactants and products in molar amounts, not just molecu
 
 ````````````
 
+(review-06-practice)=
 ### Additional Exercises
 
 1.  If the average male has a body mass of 70 kg, of which 60% is water, how many moles of water are in an average male?

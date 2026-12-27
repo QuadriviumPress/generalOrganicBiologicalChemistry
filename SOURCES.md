@@ -27,3 +27,5 @@ The edition preserves the source's problem and answer numbering. It has not unde
 ## Template code
 
 The web shell, shared build configuration, PWA files, and template branding derive from the QuadriviumPress MyST template. Its MIT notice is retained in [LICENSE-CODE](LICENSE-CODE). The textbook and original teaching diagrams retain the content license; externally sourced images retain their individual licenses.
+
+The web edition adds internal navigation links to existing chapter-end practice material. The importer preserves these links without changing the questions or answers.

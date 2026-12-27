@@ -2,6 +2,8 @@
 
 # Chapter 1 Chemistry, Matter, and Measurement
 
+[Chapter summary](#review-01-summary) · [Additional exercises](#review-01-practice)
+
 ````````````{important} Opening Essay
 
 In April 2003, the US Pharmacopeia, a national organization that establishes quality standards for medications, reported a case in which a physician ordered "morphine \[a powerful painkiller\] 2--3 mg IV \[intravenously\] every 2--3 hours for pain." A nurse misread the dose as "23 mg" and thus administered approximately 10 times the proper amount to an 8-year-old boy with a broken leg. The boy stopped breathing but was successfully resuscitated and left the hospital three days later.
@@ -1732,6 +1734,7 @@ Credit: QuadriviumPress; [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/
 
 16. 
 
+(review-01-summary)=
 ## 1.8 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -1748,6 +1751,7 @@ Chemistry uses SI, a system of units based on seven **basic units**. The most im
 
 ````````````
 
+(review-01-practice)=
 ### Additional Exercises
 
 1.  A sample of urine has a density of 1.105 g/cm<sup>3</sup>. What is the mass of 0.255 L of this urine?

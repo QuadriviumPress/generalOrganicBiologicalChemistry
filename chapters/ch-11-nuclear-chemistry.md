@@ -2,6 +2,8 @@
 
 # Chapter 11 Nuclear Chemistry
 
+[Chapter summary](#review-11-summary) · [Additional exercises](#review-11-practice)
+
 ````````````{important} Opening Essay
 
 Most of us may not be aware of a device in our homes that guards our safety and, at the same time, depends on radioactivity to operate properly. This device is a smoke detector.
@@ -942,6 +944,7 @@ One of the chief responsibilities of a nuclear medicine technologist is safety. 
 
 8.  
 
+(review-11-summary)=
 ## 11.6 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -960,6 +963,7 @@ Radioactive processes occur with simultaneous changes in energy. This **nuclear 
 
 ````````````
 
+(review-11-practice)=
 ### Additional Exercises
 
 1.  Given that many elements are metals, suggest why it would be unsafe to have radioactive materials in contact with acids.

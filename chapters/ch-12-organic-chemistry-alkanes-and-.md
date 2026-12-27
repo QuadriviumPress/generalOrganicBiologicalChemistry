@@ -2,6 +2,8 @@
 
 # Chapter 12 Organic Chemistry: Alkanes and Halogenated Hydrocarbons
 
+[Chapter summary](#review-12-summary) · [Additional exercises](#review-12-practice)
+
 ````````````{important} Opening Essay
 
 Hydrocarbons are the simplest organic compounds, but they have interesting physiological effects. These effects depend on the size of the hydrocarbon molecules and where on or in the body they are applied. Alkanes of low molar mass---those with from 1 to approximately 10 or so carbon atoms---are gases or light liquids that act as anesthetics. Inhaling ("sniffing") these hydrocarbons in gasoline or aerosol propellants for their intoxicating effect is a major health problem that can lead to liver, kidney, or brain damage or to immediate death by asphyxiation by excluding oxygen.
@@ -1537,6 +1539,7 @@ The cyclopropane ring is strained because the C--C--C angles are 60°, and the p
 
 4.  
 
+(review-12-summary)=
 ## 12.10 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -1563,6 +1566,7 @@ Alkanes react with halogens by substituting one or more halogen atoms for hydrog
 
 ````````````
 
+(review-12-practice)=
 ### Additional Exercises
 
 1.  You find an unlabeled jar containing a solid that melts at 48°C. It ignites readily and burns readily. The substance is insoluble in water and floats on the surface. Is the substance likely to be organic or inorganic?

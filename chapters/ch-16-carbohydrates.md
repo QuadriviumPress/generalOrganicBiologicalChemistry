@@ -2,6 +2,8 @@
 
 # Chapter 16 Carbohydrates
 
+[Chapter summary](#review-16-summary) · [Additional exercises](#review-16-practice)
+
 ````````````{important} Opening Essay
 
 In the United States, 17.9 million people have been diagnosed with diabetes, and experts estimate that at least another 5.7 million people have the disease but have not been diagnosed. In 2006, diabetes was the seventh leading cause of death, listed on 72,507 death certificates. Moreover, it was a contributing factor in over 200,000 deaths in which the cause was listed as something else, such as heart or kidney disease.
@@ -1073,6 +1075,7 @@ Credit: QuadriviumPress; [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/
 
 4.  
 
+(review-16-summary)=
 ## 16.8 End-of-Chapter Material
 
 ````````````{important} Chapter Summary
@@ -1095,6 +1098,7 @@ The disaccharide *sucrose* (table sugar) consists of a glucose unit and a fructo
 
 ````````````
 
+(review-16-practice)=
 ### Additional Exercises
 
 1.  Draw the Fischer projections for D-glucose and D-ribose. Identify all the functional groups in each structure.
