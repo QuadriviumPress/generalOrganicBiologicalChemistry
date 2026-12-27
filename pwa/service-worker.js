@@ -31,35 +31,25 @@ self.addEventListener('fetch', (event) => {
   const target = new URL(request.url);
   if (request.method !== 'GET' || target.origin !== base.origin || !target.pathname.startsWith(base.pathname)) return;
 
-  if (request.mode === 'navigate') {
-    event.respondWith(
-      fetch(request)
-        .then((response) => {
-          const copy = response.clone();
-          caches.open(PAGE_CACHE).then((cache) => cache.put(request, copy));
-          return response;
-        })
-        .catch(async () => {
-          const pages = await caches.open(PAGE_CACHE);
-          const cached = await pages.match(request);
-          if (cached) return cached;
-          const staticAssets = await caches.open(STATIC_CACHE);
-          return (await staticAssets.match(request)) || staticAssets.match(scoped('offline.html'));
-        })
-    );
-    return;
-  }
-
-  event.respondWith(
-    caches.open(PAGE_CACHE).then(async (pages) => {
-      const cached = await pages.match(request);
-      if (cached) return cached;
-      const staticAssets = await caches.open(STATIC_CACHE);
-      const precached = await staticAssets.match(request);
-      if (precached) return precached;
-      const response = await fetch(request);
-      if (response.ok) pages.put(request, response.clone());
+  // Chapter JSON, configuration, and CSS use stable URLs. Revalidate online so
+  // a deployment reaches returning readers; retain successful responses offline.
+  event.respondWith((async () => {
+    try {
+      const response = await fetch(request, { cache: 'no-cache' });
+      if (response.status === 200) {
+        const copy = response.clone();
+        event.waitUntil(caches.open(PAGE_CACHE)
+          .then((cache) => cache.put(request, copy))
+          .catch(() => {})); // Storage limits must not prevent online reading.
+      }
       return response;
-    })
-  );
+    } catch {
+      const pages = await caches.open(PAGE_CACHE);
+      const staticAssets = await caches.open(STATIC_CACHE);
+      const cached = (await pages.match(request)) || (await staticAssets.match(request));
+      if (cached) return cached;
+      if (request.mode === 'navigate') return staticAssets.match(scoped('offline.html'));
+      return Response.error();
+    }
+  })());
 });

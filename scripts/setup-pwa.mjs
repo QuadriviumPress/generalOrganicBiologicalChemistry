@@ -7,11 +7,17 @@ import YAML from 'yaml';
 const root = process.cwd();
 const output = path.join(root, '_build', 'html');
 const config = YAML.parse(fs.readFileSync(path.join(root, 'myst.yml'), 'utf8'));
+const h5p = false;
 const rawBase = process.env.BASE_URL || '/';
 const basePath = rawBase === '/' ? '/' : `/${rawBase.replace(/^\/+|\/+$/g, '')}/`;
 const url = (name = '') => `${basePath}${name}`.replace(/\/+/g, '/');
 
 if (!fs.existsSync(output)) throw new Error('Missing _build/html; run MyST before PWA setup.');
+
+// MyST also copies static files below /build. H5P uses the stable root copy;
+// remove the unreachable duplicate to avoid nearly doubling deployments.
+const duplicateH5p = path.join(output, 'build', 'h5p');
+if (h5p && fs.existsSync(duplicateH5p)) fs.rmSync(duplicateH5p, { recursive: true });
 
 const title = config.project?.title || config.site?.title || 'MyST Book';
 const shortName = config.project?.short_title || title;
@@ -38,9 +44,16 @@ for (const file of ['offline.html', 'service-worker.js']) {
   fs.copyFileSync(path.join(root, 'pwa', file), path.join(output, file));
 }
 
+const logoCandidates = [
+  path.join(root, 'images', 'logo.svg'),
+  path.join(root, 'images', 'logo.png'),
+];
+const logo = logoCandidates.find((candidate) => fs.existsSync(candidate));
+if (!logo) throw new Error('Missing logo for PWA icons (tried images/logo.svg, images/logo.png).');
+
 for (const size of [192, 512]) {
-  await sharp(path.join(root, 'images', 'logo.svg')).resize(size, size).png().toFile(path.join(output, 'icons', `icon-${size}.png`));
-  await sharp(path.join(root, 'images', 'logo.svg')).resize(size, size, { fit: 'contain', background: '#315c8c' }).png().toFile(path.join(output, 'icons', `icon-${size}-maskable.png`));
+  await sharp(logo).resize(size, size).png().toFile(path.join(output, 'icons', `icon-${size}.png`));
+  await sharp(logo).resize(size, size, { fit: 'contain', background: '#315c8c' }).png().toFile(path.join(output, 'icons', `icon-${size}-maskable.png`));
 }
 
 const htmlFiles = [];
@@ -57,6 +70,10 @@ const tags = `<link rel="manifest" href="${url('manifest.webmanifest')}">\n<meta
 const registration = `<script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('${url('service-worker.js')}', { scope: '${basePath}' }).catch(console.error));</script>`;
 for (const file of htmlFiles) {
   let html = fs.readFileSync(file, 'utf8');
+  if (h5p) html = html.replace(
+    /<iframe\b(?![^>]*\bloading=)(?=[^>]*\bsrc=(['"])[^'"]*\/h5p\/embed\.html(?:\?[^'"]*)?\1)/gi,
+    '<iframe loading="lazy"'
+  );
   if (!html.includes('manifest.webmanifest')) html = html.replace('</head>', `${tags}\n</head>`);
   if (!html.includes('serviceWorker.register')) html = html.replace('</body>', `${registration}\n</body>`);
   fs.writeFileSync(file, html);
