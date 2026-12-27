@@ -30,3 +30,10 @@ npm run render:figures
 ## Presentation gap
 
 Learning objectives, key takeaways, and source callouts become MyST admonitions. Source question and answer groups retain their original numbering and order: the HTML does not always pair individual questions with answers, so the conversion preserves that pedagogy. Glossary definitions become footnotes; tables become MyST list tables. Every figure has alternative text, drawn from its title or surrounding source context for retained instructional artwork and written explicitly for replacements. An import is not a new scientific or medical edition; source-era statements remain except for documented figure-related corrections.
+
+## Published site checks
+
+Both `build` and `check` run `scripts/check-site.mjs`. Keep the published
+page slugs in `scripts/site-check.json` aligned with the TOC when renaming pages.
+For reviewed JPEG photographs, `node scripts/web-photos.mjs images/photo.jpg`
+writes a sibling AVIF. Preserve the original and its attribution.
