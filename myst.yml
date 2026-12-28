@@ -1,4 +1,6 @@
 version: 1
+# Shared navigation, theme and link rules. Run npm ci first.
+extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml
 project:
   title: 'Introduction to Chemistry: General, Organic, and Biological'
   short_title: General, Organic & Biological
@@ -18,13 +20,6 @@ project:
   - organic chemistry
   - biochemistry
   - open textbook
-  error_rules:
-  - rule: link-resolves
-    severity: ignore
-    keys:
-    - '{http,https}://**'
-  - rule: doi-link-valid
-    severity: ignore
   toc:
   - file: index.md
   - title: Front matter
@@ -71,7 +66,6 @@ project:
     figures: false
     tables: false
 site:
-  template: book-theme
   title: 'Introduction to Chemistry: General, Organic, and Biological'
   options:
     favicon: images/favicon.svg

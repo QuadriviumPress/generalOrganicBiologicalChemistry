@@ -11,9 +11,9 @@
   },
   "scripts": {
     "start": "myst start",
-    "build": "myst build --html && python3 scripts/verify_rendered.py && node scripts/setup-pwa.mjs && node scripts/check-site.mjs",
-    "verify": "node scripts/verify-book.mjs && python3 scripts/verify_book.py",
-    "check": "npm run verify && myst build --html --strict --check-links && python3 scripts/verify_rendered.py && node scripts/setup-pwa.mjs && node scripts/check-site.mjs",
+    "build": "myst build --html && python3 scripts/verify_rendered.py && myst-tools pwa && myst-tools check-site",
+    "verify": "myst-tools verify && python3 scripts/verify_book.py",
+    "check": "npm run verify && myst build --html --strict --check-links && python3 scripts/verify_rendered.py && myst-tools pwa && myst-tools check-site",
     "import:source": "python3 scripts/import_source.py",
     "render:figures": "python3 scripts/render_figures.py"
   },
@@ -21,6 +21,6 @@
     "mystmd": "1.15.0",
     "sharp": "0.35.6",
     "yaml": "2.9.1",
-    "@quadriviumpress/myst-tools": "2.3.0"
+    "@quadriviumpress/myst-tools": "2.4.0"
   }
 }
