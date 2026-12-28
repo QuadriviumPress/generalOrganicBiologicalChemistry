@@ -21,6 +21,6 @@
     "mystmd": "1.15.0",
     "sharp": "0.35.6",
     "yaml": "2.9.1",
-    "@quadriviumpress/myst-tools": "file:vendor/myst-tools.tgz"
+    "@quadriviumpress/myst-tools": "2.3.0"
   }
 }
