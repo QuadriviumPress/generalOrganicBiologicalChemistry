@@ -6,7 +6,17 @@ _build/
 .env.*
 .DS_Store
 npm-debug.log*
-# End Bindery defaults
-
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.sass-cache/
+*.scssc
+.ipynb_checkpoints/
+*.tmp
+*.bak
+*.orig
+*.swp
+*.swo
+*~
+Thumbs.db
+# End Bindery defaults
