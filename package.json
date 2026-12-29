@@ -13,6 +13,7 @@
     "start": "myst start",
     "build": "myst build --html && python3 scripts/verify_rendered.py && myst-tools pwa && myst-tools check-site",
     "verify": "myst-tools verify && python3 scripts/verify_book.py",
+    "deploy": "npm run verify && myst build --html --strict && python3 scripts/verify_rendered.py && myst-tools pwa && myst-tools check-site",
     "check": "npm run verify && myst build --html --strict --check-links && python3 scripts/verify_rendered.py && myst-tools pwa && myst-tools check-site",
     "import:source": "python3 scripts/import_source.py",
     "render:figures": "python3 scripts/render_figures.py"

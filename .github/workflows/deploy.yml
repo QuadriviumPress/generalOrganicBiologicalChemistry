@@ -15,5 +15,5 @@ jobs:
   deploy:
     uses: QuadriviumPress/bindery/.github/workflows/deploy.yml@main
     with:
-      build-command: npm run check
+      build-command: npm run deploy
       output-dir: _build/html
