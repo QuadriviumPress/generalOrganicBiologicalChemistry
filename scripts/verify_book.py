@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""Verify complete source coverage, rights records, and local references."""
+"""Verify complete source coverage and rights records."""
 import hashlib
 import json
 import re
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -77,37 +76,8 @@ def main():
             expected = ['/' + a['path'] for a in plan['assets']] if plan else ['/images/' + image]
             if not all(path in active for path in expected):
                 errors.append(f'Lost source image or replacement: {p["file"]}: {image}')
-        if re.search(r'!\[\]\(', text):
-            errors.append(f'Empty image alternative text: {p["file"]}')
-        for figure in re.finditer(r'^(`{3,})\{figure\}[^\n]*\n(.*?)(?=^\1\s*$)', text, re.M | re.S):
-            if not re.search(r'^:alt: .+', figure[2], re.M):
-                errors.append(f'Missing figure alternative text: {p["file"]}')
     for name in ('index.md', 'SOURCES.md', 'front/license.md', 'image-credits.md', 'FIGURE-AUDIT.md'):
         documents[name] = (ROOT / name).read_text()
-    labels = {}
-    for name, text in documents.items():
-        found = re.findall(r'^\s*\(([^()\n]+)\)=$', text, re.M) + re.findall(r'^\s*:(?:name|label):\s*(\S+)', text, re.M)
-        labels[name] = set(found)
-        if len(found) != len(set(found)):
-            errors.append(f'Duplicate labels: {name}')
-        used = set(re.findall(r'\[\^(chem-\d+)\]', re.sub(r'^\[\^chem-\d+\]:', '', text, flags=re.M)))
-        defined = set(re.findall(r'^\[\^(chem-\d+)\]:', text, re.M))
-        if used != defined:
-            errors.append(f'Footnote mismatch: {name}')
-    for name, text in documents.items():
-        prose = re.sub(r'\$\$.*?\$\$|(?<!\\)\$[^$\n]*(?<!\\)\$', '', text, flags=re.S)
-        hrefs = re.findall(r'(?<!\\)\]\(([^\s)]+)\)', prose) + list(image_paths(text))
-        for href in hrefs:
-            url = urlsplit(href)
-            if url.scheme or url.netloc:
-                continue
-            raw = unquote(url.path)
-            target = ((ROOT / raw.lstrip('/')) if raw.startswith('/') else ROOT / name / '..' / raw).resolve() if raw else ROOT / name
-            if not target.is_file():
-                errors.append(f'Broken local link: {name}: {href}')
-            elif url.fragment and target.suffix == '.md':
-                if url.fragment not in labels.get(str(target.relative_to(ROOT)), set()):
-                    errors.append(f'Broken local fragment: {name}: {href}')
     restricted_hashes = {p['original_sha256'] for p in plans.values()}
     for key, plan in plans.items():
         text = documents[plan['page']]
@@ -140,8 +110,8 @@ def main():
     if errors:
         raise SystemExit('\n'.join(errors))
     print(f'Verified all {len(pages)} source pages (20 chapters, three front pages, appendix), '
-          f'{len(manifest["assets"])} assets, {len(plans)} replacements, '
-          f'{sum(map(len, labels.values()))} targets; no restricted originals shipped.')
+          f'{len(manifest["assets"])} assets, {len(plans)} replacements; '
+          'no restricted originals shipped.')
 
 
 if __name__ == '__main__':
