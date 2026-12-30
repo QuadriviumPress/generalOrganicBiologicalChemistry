@@ -4,8 +4,10 @@ import json
 import re
 from source_checks import image_paths, sha, verify_index, verify_assets
 from pathlib import Path
+from source_archive import original_pages
 
 ROOT = Path(__file__).resolve().parents[1]
+originals = original_pages(ROOT)
 
 
 def main():
@@ -16,7 +18,7 @@ def main():
     pages = manifest['pages']
     documents = {}
     for p in pages:
-        source = ROOT / 'source' / p['source']
+        source = originals / p['source']
         if not source.is_file() or sha(source) != p['source_sha256']:
             errors.append(f'Source missing or modified: {source}')
         path = ROOT / p['file']

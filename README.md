@@ -53,3 +53,10 @@ The approved photographs and generated diagrams are included locally. Reimportin
 - `.github/`: CI and Pages deployment configuration.
 
 The [GitHub repository](https://github.com/QuadriviumPress/generalOrganicBiologicalChemistry) publishes the [online textbook](https://quadriviumpress.com/generalOrganicBiologicalChemistry/) through GitHub Pages. The deployment workflow validates the complete book before publishing each update to `main`. The book is registered in bindery’s catalog.
+
+## Original HTML
+
+`source/originals.zip` holds the combined pages and index recorded in
+`source/manifest.json`. Inspect a page with `unzip -p source/originals.zip index.html`.
+Edit the MyST files for this edition. The importer recreates the archive from
+the upstream checkout and still requires its original asset directories.

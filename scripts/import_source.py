@@ -4,7 +4,7 @@ import argparse
 import hashlib
 import json
 import re
-import shutil
+from source_archive import preserve_pages
 import subprocess
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -311,15 +311,13 @@ def main():
         target.parent.mkdir(parents=True, exist_ok=True)
         text = add_review_links(text, target)
         target.write_text(text)
-        archive = ROOT / 'source' / entry['source']
-        archive.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(source / entry['source'], archive)
+        archive = source / entry['source']
         manifest['pages'].append({k: entry[k] for k in ('source', 'file', 'title')} | counts |
                                  {'source_sha256': hashlib.sha256(archive.read_bytes()).hexdigest(),
                                   'markdown_sha256': hashlib.sha256(text.encode()).hexdigest()})
         print(f'Converted {entry["file"]}', flush=True)
 
-    shutil.copy2(source / 'index.html', ROOT / 'source' / 'index.html')
+    preserve_pages(ROOT, source, manifest)
     (ROOT / 'source' / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
     config = yaml.safe_load((ROOT / 'myst.yml').read_text())
     config['project']['toc'] = [{'file': 'index.md'}, {'title': 'Front matter', 'children': [{'file': 'front/license.md', 'searchable': False}] + [{'file': e['file']} for e in entries if e['file'].startswith('front/')]},
