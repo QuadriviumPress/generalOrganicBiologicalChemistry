@@ -11,11 +11,11 @@
   },
   "scripts": {
     "start": "myst start",
-    "build": "myst build --html && myst-tools rendered && myst-tools pwa && node scripts/keyboard.mjs && myst-tools check-site",
+    "build": "myst-tools site --rendered",
     "verify": "myst-tools verify && myst-tools structure && npm run check:project",
     "check:project": "python3 scripts/verify_book.py",
-    "deploy": "node scripts/export-metadata.mjs prepare && npm run verify && myst build --html --check-links && myst-tools pwa && node scripts/keyboard.mjs && myst-tools check-site",
-    "check": "npm run verify && myst build --html --strict --check-links && myst-tools rendered && myst-tools pwa && node scripts/keyboard.mjs && myst-tools check-site",
+    "deploy": "myst-tools export-metadata prepare general-organic-biological-chemistry && npm run verify && myst-tools site --check-links --rendered",
+    "check": "npm run verify && myst-tools site --strict --check-links --rendered",
     "import:source": "python3 scripts/import_source.py",
     "render:figures": "python3 scripts/render_figures.py",
     "build:exports": "scripts/build-exports.sh all",
@@ -27,7 +27,6 @@
     "sharp": "0.35.6",
     "yaml": "2.9.1",
     "@quadriviumpress/myst-media": "1.4.0",
-    "@quadriviumpress/myst-tools": "2.13.0",
-    "fflate": "0.8.4"
+    "@quadriviumpress/myst-tools": "2.14.0"
   }
 }

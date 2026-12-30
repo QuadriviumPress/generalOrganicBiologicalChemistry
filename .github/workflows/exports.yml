@@ -1,6 +1,6 @@
 # Build the PDF and Word editions once a month, on a release tag or on request.
 # The site's download menu serves the latest successful run, so deploy.yml does
-# not rebuild them. Keep this file name, which scripts/fetch-exports.sh looks for.
+# not rebuild them. Keep this file name, which myst-tools fetch-exports looks for.
 name: Exports
 
 on:
