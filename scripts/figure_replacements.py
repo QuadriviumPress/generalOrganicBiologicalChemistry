@@ -6,6 +6,8 @@ import shutil
 import subprocess
 from pathlib import Path
 
+from web_images import use_web_images
+
 ROOT = Path(__file__).resolve().parents[1]
 UPSTREAM = 'https://2012books.lardbucket.org/books/introduction-to-chemistry-general-organic-and-biological/'
 CONTENT_LICENSE = 'https://creativecommons.org/licenses/by-nc-sa/3.0/'
@@ -125,7 +127,7 @@ def prepare_figures(source, entries):
               'from the SI definition since 2019. Dialysis distinguishes diffusion of waste solutes from water removal. '
               'Ascorbic acid is described as an acidic lactone rather than a carboxylic acid.\n',
               '- No claim of a full scientific or medical content revision is made. The text represents a 2012 introductory textbook.\n']
-    (ROOT / 'image-credits.md').write_text('\n'.join(credits).rstrip() + '\n')
+    (ROOT / 'image-credits.md').write_text(use_web_images(ROOT, '\n'.join(credits).rstrip() + '\n', {}))
     (ROOT / 'FIGURE-AUDIT.md').write_text('\n'.join(audit).rstrip() + '\n')
     return plans
 

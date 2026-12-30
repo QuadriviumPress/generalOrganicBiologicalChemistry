@@ -27,7 +27,7 @@
     "sharp": "0.35.6",
     "yaml": "2.9.1",
     "@quadriviumpress/myst-media": "1.4.0",
-    "@quadriviumpress/myst-tools": "2.12.1",
+    "@quadriviumpress/myst-tools": "2.13.0",
     "fflate": "0.8.4"
   }
 }

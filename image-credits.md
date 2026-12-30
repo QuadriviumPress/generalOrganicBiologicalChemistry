@@ -166,7 +166,7 @@ Used in [ch-09-solutions](chapters/ch-09-solutions.md). A semipermeable membrane
 
 Used in [ch-10-acids-and-bases](chapters/ch-10-acids-and-bases.md). Everyday products contain acids or bases: vinegar contains acetic acid, while household ammonia is basic.
 
-- **White wine vinegar** — Susan Slater; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:White_wine_vinegar.avif). Web-sized Wikimedia rendition, optimized without content changes. Local asset: `images/replacements/vinegar.avif`.
+- **White wine vinegar** — Susan Slater; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:White_wine_vinegar.jpg). Web-sized Wikimedia rendition, optimized without content changes. Local asset: `images/replacements/vinegar.avif`.
 
 - **Ammonia solution (25-28%)** — Leiem; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:Ammonia_solution_(25-28%25).jpg). Web-sized Wikimedia rendition, optimized without content changes. Local asset: `images/replacements/ammonia.avif`.
 

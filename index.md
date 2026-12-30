@@ -18,3 +18,10 @@ This MyST edition adapts the openly licensed 2012 textbook, version 1.0. Restric
 ```
 
 Read the [source and license notice](front/license.md), [image credits](image-credits.md), and [figure audit](FIGURE-AUDIT.md) for provenance and details of the adaptation.
+
+## Downloadable editions
+
+<!-- export-downloads:start -->
+The published site lists the available PDF and Word editions here, with their
+export dates and source revisions. The website may contain more recent changes.
+<!-- export-downloads:end -->

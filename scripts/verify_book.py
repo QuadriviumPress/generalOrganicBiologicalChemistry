@@ -5,6 +5,7 @@ import re
 from source_checks import image_paths, sha, verify_index, verify_assets
 from pathlib import Path
 from source_archive import original_pages
+from web_images import displayed_sources, web_image_errors
 
 ROOT = Path(__file__).resolve().parents[1]
 originals = original_pages(ROOT)
@@ -15,6 +16,7 @@ def main():
     plans = json.loads((ROOT / 'figure-replacements.json').read_text())['entries']
     errors = []
     verify_index(ROOT, manifest, errors, 24, 20)
+    errors += web_image_errors(ROOT, manifest['web_assets'])
     pages = manifest['pages']
     documents = {}
     for p in pages:
@@ -32,7 +34,7 @@ def main():
         if 'CHEMISTRYTOKEN' in text or 'CHEMISTRYFOOTNOTE' in text:
             errors.append(f'Unexpanded conversion marker: {p["file"]}')
         original_images = re.findall(r'<img\b[^>]*src="([^"]+)"', source.read_text())
-        active = image_paths(text)
+        active = displayed_sources(image_paths(text), manifest['web_assets'])
         for image in original_images:
             if image.startswith('shared/'):
                 continue

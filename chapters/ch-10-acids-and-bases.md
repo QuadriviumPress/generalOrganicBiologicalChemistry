@@ -26,7 +26,7 @@ Many of us are familiar with the group of chemicals called *acids*. But do you k
 
 Everyday products contain acids or bases: vinegar contains acetic acid, while household ammonia is basic.
 
-Credit: Susan Slater; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:White_wine_vinegar.avif).
+Credit: Susan Slater; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:White_wine_vinegar.jpg).
 ``````````
 
 ``````````{figure} /images/replacements/ammonia.avif
