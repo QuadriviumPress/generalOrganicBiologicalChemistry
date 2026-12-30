@@ -10,7 +10,7 @@ SKIP = {"node_modules", "_build", ".generated", "source", "work"}
 
 def markdown_files():
     for path in ROOT.rglob("*.md"):
-        if any(part in SKIP for part in path.parts):
+        if any(part in SKIP for part in path.relative_to(ROOT).parts):
             continue
         yield path
 
@@ -29,7 +29,7 @@ def prepare():
         text = md.read_text()
         new = text
         for avif in ROOT.rglob("*.avif"):
-            if any(part in SKIP for part in avif.parts):
+            if any(part in SKIP for part in avif.relative_to(ROOT).parts):
                 continue
             jpeg = jpeg_for(avif)
             if jpeg is None:
