@@ -6,11 +6,13 @@ import math
 from html import escape
 from pathlib import Path
 
+from svg_shapes import SvgShapes
+
 ROOT = Path(__file__).resolve().parents[1]
 INK, BLUE, TEAL, GOLD, RED = '#193348', '#2868a6', '#177c73', '#e8b34b', '#bb4354'
 
 
-class Drawing:
+class Drawing(SvgShapes):
     def __init__(self, title, description, height=620):
         self.height = height
         self.parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="{height}" viewBox="0 0 1000 {height}" role="img" aria-labelledby="title desc">',
@@ -20,21 +22,17 @@ class Drawing:
                       f'<path d="M40 88 H960" stroke="{TEAL}" stroke-width="4"/>']
         self.text(45, 56, title, 32, anchor='start', weight='bold')
 
-    def add(self, value):
-        self.parts.append(value)
-
     def text(self, x, y, text, size=23, color=INK, anchor='middle', weight='normal'):
         self.add(f'<text x="{x}" y="{y}" font-family="DejaVu Sans, sans-serif" font-size="{size}" fill="{color}" text-anchor="{anchor}" font-weight="{weight}">{escape(str(text))}</text>')
 
     def rect(self, x, y, w, h, fill='#edf5f8', stroke=INK, rx=10):
-        self.add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}" stroke="{stroke}" stroke-width="3"/>')
+        super().rect(x, y, w, h, fill=fill, stroke=stroke, width=3, rx=rx)
 
     def line(self, x1, y1, x2, y2, color=INK, width=3, arrow=False, dash=False):
-        extra = (' marker-end="url(#arrow)"' if arrow else '') + (' stroke-dasharray="8 7"' if dash else '')
-        self.add(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{color}" stroke-width="{width}"{extra}/>')
+        super().line(x1, y1, x2, y2, color=color, width=width, arrow=arrow, dash='8 7' if dash else None)
 
     def circle(self, x, y, r, fill=BLUE, label='', textcolor='white', size=23):
-        self.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{fill}" stroke="{INK}" stroke-width="2"/>')
+        super().circle(x, y, r, fill=fill, stroke=INK, width=2)
         if label:
             self.text(x, y + size * .35, label, size, textcolor)
 
@@ -42,7 +40,7 @@ class Drawing:
         self.line(x1, y1, x2, y2, BLUE, 4, True)
 
     def path(self, path, fill='none', stroke=INK, width=3):
-        self.add(f'<path d="{path}" fill="{fill}" stroke="{stroke}" stroke-width="{width}"/>')
+        super().path(path, fill=fill, stroke=stroke, width=width)
 
     def flask(self, x, y, liquid=BLUE, label=''):
         self.path(f'M{x+55} {y} v65 l-50 125 q-10 25 20 25 h120 q30 0 20-25 l-50-125 v-65 Z', '#f5fafc')
