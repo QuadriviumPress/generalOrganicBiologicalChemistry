@@ -20,6 +20,15 @@ project:
   - organic chemistry
   - biochemistry
   - open textbook
+  abbreviations:
+    SI: International System of Units
+    DNA: deoxyribonucleic acid
+    RNA: ribonucleic acid
+    ATP: adenosine triphosphate
+    IUPAC: International Union of Pure and Applied Chemistry
+    STP: standard temperature and pressure
+    VSEPR: valence shell electron pair repulsion
+    UV: ultraviolet
   toc:
   - file: index.md
   - title: Front matter
@@ -68,6 +77,7 @@ project:
 site:
   title: 'Introduction to Chemistry: General, Organic, and Biological'
   options:
+    outline_maxdepth: 2
     favicon: images/favicon.svg
     logo: images/logo.svg
     logo_dark: images/logo-dark.svg

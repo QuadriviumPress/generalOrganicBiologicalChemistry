@@ -11,11 +11,11 @@
   },
   "scripts": {
     "start": "myst start",
-    "build": "myst build --html && myst-tools rendered && myst-tools pwa && myst-tools check-site",
+    "build": "myst build --html && myst-tools rendered && myst-tools pwa && node scripts/keyboard.mjs && myst-tools check-site",
     "verify": "myst-tools verify && myst-tools structure && npm run check:project",
     "check:project": "python3 scripts/verify_book.py",
-    "deploy": "npm run verify && myst build --html --strict && myst-tools rendered && myst-tools pwa && myst-tools check-site",
-    "check": "npm run verify && myst build --html --strict --check-links && myst-tools rendered && myst-tools pwa && myst-tools check-site",
+    "deploy": "npm run verify && myst build --html --strict && myst-tools rendered && myst-tools pwa && node scripts/keyboard.mjs && myst-tools check-site",
+    "check": "npm run verify && myst build --html --strict --check-links && myst-tools rendered && myst-tools pwa && node scripts/keyboard.mjs && myst-tools check-site",
     "import:source": "python3 scripts/import_source.py",
     "render:figures": "python3 scripts/render_figures.py"
   },
