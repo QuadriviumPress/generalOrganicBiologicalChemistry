@@ -91,7 +91,7 @@ Water (H<sub>2</sub>O) is composed of hydrogen and oxygen. Suppose we imagine a 
 
 is one way to represent that process, which is called a chemical reaction[^chem-3]. [Figure 5.1 \"The Formation of Water\"](/chapters/ch-05-introduction-to-chemical-react.md#src-gob-ch05-s02-f01) shows a rather dramatic example of this very reaction.
 
-``````````{figure} /images/section_08/9f27960fd791732c5023ea1172445bf6.jpg
+``````````{figure} /images/section_08/9f27960fd791732c5023ea1172445bf6.avif
 :alt: Chemical illustration: Figure 5.1 The Formation of Water
 :name: src-gob-ch05-s02-f01
 
@@ -118,7 +118,7 @@ Chemical equations can also be used to describe physical changes. We will see ex
 
 This equation is still not complete because *it does not satisfy the law of conservation of matter*. Count the number of atoms of each element on each side of the arrow. On the reactant side, there are two H atoms and two O atoms; on the product side, there are two H atoms and only one oxygen atom. The equation is not balanced because the number of oxygen atoms on each side is not the same ([Figure 5.2 \"Balanced---Yes or No?\"](/chapters/ch-05-introduction-to-chemical-react.md#src-gob-ch05-s02-f02)).
 
-``````````{figure} /images/section_08/e1e50a7199cea649109059dff5ef6af2.jpg
+``````````{figure} /images/section_08/e1e50a7199cea649109059dff5ef6af2.avif
 :alt: Chemical illustration: Figure 5.2 Balanced—Yes or No?
 :name: src-gob-ch05-s02-f02
 
@@ -145,7 +145,7 @@ Unfortunately, by inserting the coefficient 2 in front of the formula for water,
 
 Now we have four hydrogen atoms and two oxygen atoms on each side of the equation. The law of conservation of matter is satisfied because we now have the same number of atoms of each element in the reactants and in the products. We say that the reaction is balanced[^chem-8] ([Figure 5.3 \"Balanced---Yes or No?\"](/chapters/ch-05-introduction-to-chemical-react.md#src-gob-ch05-s02-f03)). The diatomic oxygen has a coefficient of 1, which typically is not written but assumed in balanced chemical equations.
 
-``````````{figure} /images/section_08/3ac2bb3042d5825a08f7ef61f547f6f9.jpg
+``````````{figure} /images/section_08/3ac2bb3042d5825a08f7ef61f547f6f9.avif
 :alt: Chemical illustration: Figure 5.3 Balanced—Yes or No?
 :name: src-gob-ch05-s02-f03
 
@@ -680,7 +680,7 @@ Identify each type of reaction.
 
 ````````````
 
-``````````{figure} /images/section_08/578a01b562fdad8c8657f2ee216cb380.jpg
+``````````{figure} /images/section_08/578a01b562fdad8c8657f2ee216cb380.avif
 :alt: Chemical illustration: Figure 5.4 Zinc Metal plus Hydrochloric Acid
 :name: src-gob-ch05-s05-f01
 
@@ -729,7 +729,7 @@ There are two hydrogen atoms on each side, and the two electrons written as reac
 
 The overall reaction is simply the combination of the two half reactions and is shown by adding them together.
 
-``````````{figure} /images/section_08/81c8df4d5923f0ed12f0817b0816e894.jpg
+``````````{figure} /images/section_08/81c8df4d5923f0ed12f0817b0816e894.avif
 :alt: Chemical illustration: The overall reaction is simply the combination of the two half reactions and is shown by adding them together.
 :name: src-fwk-gob-eq05-001
 
@@ -759,7 +759,7 @@ Al → Al<sup>3+</sup> + 3e<sup>−</sup>
 
 To combine these two half reactions and cancel out all the electrons, we need to multiply the silver reduction reaction by 3:
 
-``````````{figure} /images/section_08/76862e6b4b52d3c8c240dfd4673797bb.jpg
+``````````{figure} /images/section_08/76862e6b4b52d3c8c240dfd4673797bb.avif
 :alt: Chemical illustration: To combine these two half reactions and cancel out all the electrons, we need to multiply the silver reduction reaction by 3:
 :name: src-fwk-gob-eq05-002
 
@@ -791,7 +791,7 @@ The cadmium is oxidized, while the nickel atoms in NiOOH are reduced. Except for
 
 Lithium is oxidized, and iodine is reduced. Although the lithium/iodine battery cannot be recharged, one of its advantages is that it lasts up to 10 years. Thus, a person with a pacemaker does not have to worry about periodic recharging; about once per decade a person requires minor surgery to replace the pacemaker/battery unit. Lithium/iodine batteries are also used to power calculators and watches.
 
-``````````{figure} /images/replacements/fig-14-3.jpg
+``````````{figure} /images/replacements/fig-14-3.avif
 :alt: Several round button-cell batteries of different diameters.
 
 Button cells provide electrical energy through redox reactions. These compact batteries are used in small electronic devices.
@@ -915,7 +915,7 @@ In each conversion, indicate whether oxidation or reduction is occurring.
 
 Oxidation-reduction reactions are of central importance in organic chemistry and biochemistry. The burning of fuels that provides the energy to maintain our civilization and the metabolism of foods that furnish the energy that keeps us alive both involve redox reactions.
 
-``````````{figure} /images/replacements/fig-16-2.jpg
+``````````{figure} /images/replacements/fig-16-2.avif
 :alt: Blue flames and a few yellow tips surrounding a gas-stove burner.
 :name: src-gob-ch05-s06-f01
 
@@ -978,7 +978,7 @@ Finally, and of greatest importance, green plants carry out the redox reaction t
 
 6CO<sub>2</sub> + 6H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6O<sub>2</sub>
 
-``````````{figure} /images/replacements/wheat-field.jpg
+``````````{figure} /images/replacements/wheat-field.avif
 :alt: A field of green wheat growing beneath a cloudy sky.
 :name: src-gob-ch05-s06-f03
 

@@ -625,7 +625,7 @@ When a chemical reaction occurs, the atoms in the reactants rearrange their chem
 
 In some reactions, the energy of the products is lower than the energy of the reactants. Thus, in the course of the reaction, the substances lose energy to the surrounding environment. Such reactions are exothermic[^chem-14] and can be represented by an *energy-level diagram* like the one in [Figure 7.3 \"Exothermic Reactions\"](/chapters/ch-07-energy-and-chemical-processes.md#src-gob-ch07-s04-f01). In most cases, the energy is given off as heat (although a few reactions give off energy as light).
 
-``````````{figure} /images/section_10/7be13f31f7ad2e036b526e0c0742b3f4.jpg
+``````````{figure} /images/section_10/7be13f31f7ad2e036b526e0c0742b3f4.avif
 :alt: Chemical illustration: Figure 7.3 Exothermic Reactions
 :name: src-gob-ch07-s04-f01
 
@@ -636,7 +636,7 @@ For an exothermic chemical reaction, energy is given off as reactants are conver
 
 In chemical reactions where the products have a higher energy than the reactants, the reactants must absorb energy from their environment to react. These reactions are endothermic[^chem-15] and can be represented by an energy-level diagram like the one shown in [Figure 7.4 \"Endothermic Reactions\"](/chapters/ch-07-energy-and-chemical-processes.md#src-gob-ch07-s04-f02).
 
-``````````{figure} /images/section_10/5189562af787aa6639ac0801acc3c825.jpg
+``````````{figure} /images/section_10/5189562af787aa6639ac0801acc3c825.avif
 :alt: Chemical illustration: Figure 7.4 Endothermic Reactions
 :name: src-gob-ch07-s04-f02
 
@@ -743,7 +743,7 @@ Glucose and other sugars are examples of carbohydrates[^chem-16], which are one 
 
 Another important reaction is the conversion of adenosine triphosphate (ATP) to adenosine diphosphate (ADP), which is shown in [Figure 7.5 \"ATP to ADP\"](/chapters/ch-07-energy-and-chemical-processes.md#src-gob-ch07-s05-f01). Under physiological conditions, the breaking of an O--P bond and the formation of an O--P and two O--H bonds give off about 7.5 kcal/mol of ATP. This may not seem like much energy, especially compared to the amount of energy given off when glucose reacts. It is enough energy, however, to fuel other biochemically important chemical reactions in our cells.
 
-``````````{figure} /images/section_10/bf369f5da318e1889315f867cd0dbe09.jpg
+``````````{figure} /images/section_10/bf369f5da318e1889315f867cd0dbe09.avif
 :alt: Chemical illustration: Figure 7.5 ATP to ADP
 :name: src-gob-ch07-s05-f01
 

@@ -1,0 +1,20 @@
+# Build the PDF and Word editions once a month, on a release tag or on request.
+# The site's download menu serves the latest successful run, so deploy.yml does
+# not rebuild them. Keep this file name, which scripts/fetch-exports.sh looks for.
+name: Exports
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 4 1 * *'
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  exports:
+    uses: QuadriviumPress/bindery/.github/workflows/exports.yml@main
+    with:
+      name: general-organic-biological-chemistry

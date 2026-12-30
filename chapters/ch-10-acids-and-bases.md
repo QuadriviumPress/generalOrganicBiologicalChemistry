@@ -18,7 +18,7 @@ Ulcers can also result from the presence of a certain bacterium---*Helicobacter 
 
 Many of us are familiar with the group of chemicals called *acids*. But do you know what it takes for a compound to be an acid? Actually, there are several different definitions of *acid* that chemistry uses, and each definition is appropriate under different circumstances. Less familiar---but just as important to chemistry and ultimately to us---is the group of chemicals known as *bases*. Both acids and bases are important enough that we devote an entire chapter to them---their properties and their reactions. [Figure 10.1 \"Prevalence of Acids and Bases\"](/chapters/ch-10-acids-and-bases.md#src-gob-ch10-f01) illustrates how common acids and bases are in everyday life.
 
-``````````{figure} /images/replacements/vinegar.jpg
+``````````{figure} /images/replacements/vinegar.avif
 :alt: A bottle of white wine vinegar.
 :name: src-gob-ch10-f01
 
@@ -26,10 +26,10 @@ Many of us are familiar with the group of chemicals called *acids*. But do you k
 
 Everyday products contain acids or bases: vinegar contains acetic acid, while household ammonia is basic.
 
-Credit: Susan Slater; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:White_wine_vinegar.jpg).
+Credit: Susan Slater; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:White_wine_vinegar.avif).
 ``````````
 
-``````````{figure} /images/replacements/ammonia.jpg
+``````````{figure} /images/replacements/ammonia.avif
 :alt: A laboratory bottle labeled as an aqueous ammonia solution.
 
 Everyday products contain acids or bases: vinegar contains acetic acid, while household ammonia is basic.
@@ -334,7 +334,7 @@ NH<sub>3</sub>(aq) + H<sub>2</sub>O(ℓ) → NH<sub>4</sub><sup>+</sup>(aq) + OH
 
 What has happened in this reaction is that the original water molecule has donated a hydrogen ion to the original ammonia molecule, which in turn has accepted the hydrogen ion. We can illustrate this as follows:
 
-``````````{figure} /images/section_13/c9f5d4dfddd55fc337a56e77cb0154cd.jpg
+``````````{figure} /images/section_13/c9f5d4dfddd55fc337a56e77cb0154cd.avif
 :alt: Chemical illustration: What has happened in this reaction is that the original water molecule has donated a hydrogen ion to the original ammonia molecule, which in turn has accepted the hydrogen ion. We can illustrate this as follows:
 
 ``````````
@@ -355,7 +355,7 @@ HCl + H<sub>2</sub>O(ℓ) → H<sub>3</sub>O<sup>+</sup>(aq) + Cl<sup>−</sup>(
 
 We can depict this process using Lewis electron dot diagrams:
 
-``````````{figure} /images/section_13/1d3f9831c5173af6402646b6e19c2eef.jpg
+``````````{figure} /images/section_13/1d3f9831c5173af6402646b6e19c2eef.avif
 :alt: Chemical illustration: We can depict this process using Lewis electron dot diagrams:
 
 ``````````
@@ -515,7 +515,7 @@ H<sub>2</sub>O(ℓ) + H<sub>2</sub>O(ℓ) → H<sub>3</sub>O<sup>+</sup>(aq) + O
 
 This process is called the autoionization of water[^chem-7] ([Figure 10.2 \"Autoionization\"](/chapters/ch-10-acids-and-bases.md#src-gob-ch10-s03-f01)) and occurs in every sample of water, whether it is pure or part of a solution. Autoionization occurs to some extent in any amphiprotic liquid. (For comparison, liquid ammonia undergoes autoionization as well, but only about 1 molecule in a million billion (1 in 10<sup>15</sup>) reacts with another ammonia molecule.)
 
-``````````{figure} /images/section_13/36bd5241ffb3368fd127159a6974c375.jpg
+``````````{figure} /images/section_13/36bd5241ffb3368fd127159a6974c375.avif
 :alt: Chemical illustration: Figure 10.2 Autoionization
 :name: src-gob-ch10-s03-f01
 
@@ -927,7 +927,7 @@ H<sup>+</sup>(aq) + C<sub>2</sub>H<sub>3</sub>O<sub>2</sub><sup>−</sup>(aq) �
 
 Rather than changing the pH dramatically and making the solution acidic, the added hydrogen ions react to make molecules of a weak acid. [Figure 10.3 \"The Action of Buffers\"](/chapters/ch-10-acids-and-bases.md#src-gob-ch10-s05-f01) illustrates both actions of a buffer.
 
-``````````{figure} /images/section_13/0b959eb72a15298770c555c103d8007e.jpg
+``````````{figure} /images/section_13/0b959eb72a15298770c555c103d8007e.avif
 :alt: Chemical illustration: Figure 10.3 The Action of Buffers
 :name: src-gob-ch10-s05-f01
 
@@ -1119,7 +1119,7 @@ The **pH** scale is a scale used to express the concentration of hydrogen ions i
 
 6.  
 
-7.  ``````````{figure} /images/section_13/663b1ff8f8075bef1d554a9df3095406.jpg
+7.  ``````````{figure} /images/section_13/663b1ff8f8075bef1d554a9df3095406.avif
     :alt: Chemical illustration: One way is to add it to NaHCO 3 ; if it bubbles, it is an acid. Alternatively, add the sample to litmus and look for a characteristic color change (red for acid, blue for base).
     
     

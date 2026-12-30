@@ -478,7 +478,7 @@ HCl(aq) + NaOH(s) → H<sub>2</sub>O(ℓ) + NaCl(aq)
 
 Suppose we want to know how many liters of aqueous HCl solution will react with a given mass of NaOH. A typical approach to answering this question is as follows:
 
-``````````{figure} /images/section_12/2478323d78998f20f5bed45c4265c50e.jpg
+``````````{figure} /images/section_12/2478323d78998f20f5bed45c4265c50e.avif
 :alt: Chemical illustration: Suppose we want to know how many liters of aqueous HCl solution will react with a given mass of NaOH. A typical approach to answering this question is as follows:
 
 ``````````
@@ -517,7 +517,7 @@ We need 1,680 mL of 2.75 M HCl to react with the NaOH.
 
 The general steps for performing stoichiometry problems such as this are shown in [Figure 9.3 \"Diagram of Steps for Using Molarity in Stoichiometry Calculations\"](/chapters/ch-09-solutions.md#src-gob-ch09-s02-s04-f01). You may want to consult this figure when working with solutions in chemical reactions. The double arrows in [Figure 9.3 \"Diagram of Steps for Using Molarity in Stoichiometry Calculations\"](/chapters/ch-09-solutions.md#src-gob-ch09-s02-s04-f01) indicate that you can start at either end of the chart and, after a series of simple conversions, determine the quantity at the other end.
 
-``````````{figure} /images/section_12/98b90bf53c6948bc1dbe6873793741b9.jpg
+``````````{figure} /images/section_12/98b90bf53c6948bc1dbe6873793741b9.avif
 :alt: Chemical illustration: Figure 9.3 Diagram of Steps for Using Molarity in Stoichiometry Calculations
 :name: src-gob-ch09-s02-s04-f01
 
@@ -975,7 +975,7 @@ All liquids evaporate. In fact, given enough volume, a liquid will turn complete
 
 The presence of a dissolved solid lowers the characteristic vapor pressure of a liquid so that it evaporates more slowly. (The exceptions to this statement are if the solute itself is a liquid or a gas, in which case the solute will also contribute something to the evaporation process. We will not discuss such solutions here.) This property is called vapor pressure depression[^chem-29] and is depicted in [Figure 9.6 \"Vapor Pressure Depression\"](/chapters/ch-09-solutions.md#src-gob-ch09-s04-s02-f01).
 
-``````````{figure} /images/section_12/b6e276ade4d5710e6627a9553ef4d11a.jpg
+``````````{figure} /images/section_12/b6e276ade4d5710e6627a9553ef4d11a.avif
 :alt: Chemical illustration: Figure 9.6 Vapor Pressure Depression
 :name: src-gob-ch09-s04-s02-f01
 
@@ -998,7 +998,7 @@ The presence of solute particles has the opposite effect on the freezing point o
 
 Both boiling point elevation and freezing point depression have practical uses. For example, solutions of water and ethylene glycol (C<sub>2</sub>H<sub>6</sub>O<sub>2</sub>) are used as coolants in automobile engines because the boiling point of such a solution is greater than 100°C, the normal boiling point of water. In winter, salts like NaCl and CaCl<sub>2</sub> are sprinkled on the ground to melt ice or keep ice from forming on roads and sidewalks ([Figure 9.7 \"Effect of Freezing Point Depression\"](/chapters/ch-09-solutions.md#src-gob-ch09-s04-s03-f01)). This is because the solution made by dissolving sodium chloride or calcium chloride in water has a lower freezing point than pure water, so the formation of ice is inhibited.
 
-``````````{figure} /images/replacements/fig-11-2.jpg
+``````````{figure} /images/replacements/fig-11-2.avif
 :alt: Road-salt trucks inside a storage building containing piles of salt.
 :name: src-gob-ch09-s04-s03-f01
 

@@ -642,7 +642,7 @@ Table 2.4 Properties of the Subatomic Particles
 
 How are these subatomic particles arranged? Between 1909 and 1911, Ernest Rutherford, a Cambridge physicist, and his associates Hans Geiger and Ernest Marsden performed experiments that provided strong evidence concerning the internal structure of an atom. They took a very thin metal foil, such as gold or platinum, and aimed a beam of positively charged particles (called alpha particles, which are combinations of two protons and two neutrons) from a radioactive source toward the foil. Surrounding the foil was a detector---either a scintillator (a material that glows when hit by such particles) or some unexposed film (which is exposed where the particles hit it). The detector allowed the scientists to determine the distribution of the alpha particles after they interacted with the foil. [Figure 2.3 \"The Geiger-Marsden Experimental Setup\"](/chapters/ch-02-elements-atoms-and-the-periodi.md#src-gob-ch02-s03-s02-f01) shows a diagram of the experimental setup.
 
-``````````{figure} /images/section_05/48923a6f33b4761e8ff20300b7caee77.jpg
+``````````{figure} /images/section_05/48923a6f33b4761e8ff20300b7caee77.avif
 :alt: Chemical illustration: Figure 2.3 The Geiger-Marsden Experimental Setup
 :name: src-gob-ch02-s03-s02-f01
 
@@ -655,7 +655,7 @@ Most of the particles traveled straight through the foil, but some alpha particl
 
 Rutherford proposed the following model to explain these experimental results. Protons and neutrons are concentrated in a central region he called the nucleus[^chem-7] (plural, *nuclei*) of the atom. Electrons are outside the nucleus and orbit about it because they are attracted to the positive charge in the nucleus. Most of the mass of an atom is in the nucleus, while the orbiting electrons account for an atom's size. As a result, an atom consists largely of empty space. Rutherford called his description the "planetary model" of the atom. [Figure 2.4 \"Rutherford's Metal-Foil Experiments\"](/chapters/ch-02-elements-atoms-and-the-periodi.md#src-gob-ch02-s03-s02-f02) shows how this model explains the experimental results.
 
-``````````{figure} /images/section_05/6590cf468c9025ca8f3cfc794171e7a7.jpg
+``````````{figure} /images/section_05/6590cf468c9025ca8f3cfc794171e7a7.avif
 :alt: Chemical illustration: Figure 2.4 Rutherford’s Metal-Foil Experiments
 :name: src-gob-ch02-s03-s02-f02
 
@@ -672,7 +672,7 @@ The planetary model of the atom replaced the plum pudding model, which had elect
 
 Rutherford's model is essentially the same model that we use today to describe atoms but with one important modification. The planetary model suggests that electrons occupy certain specific, circular orbits about the nucleus. We know now that this model is overly simplistic. A better description is that electrons form fuzzy clouds around nuclei. [Figure 2.5 \"A Modern Depiction of Atomic Structure\"](/chapters/ch-02-elements-atoms-and-the-periodi.md#src-gob-ch02-s03-s02-f03) shows a more modern version of our understanding of atomic structure.
 
-``````````{figure} /images/section_05/a0ce3b5f207121b1533eb78308433252.jpg
+``````````{figure} /images/section_05/a0ce3b5f207121b1533eb78308433252.avif
 :alt: Chemical illustration: Figure 2.5 A Modern Depiction of Atomic Structure
 :name: src-gob-ch02-s03-s02-f03
 
@@ -819,7 +819,7 @@ How many neutrons are in atoms of a particular element? At first it was thought 
 
 An important series of isotopes is found with hydrogen atoms. Most hydrogen atoms have a nucleus with only a single proton. About 1 in 10,000 hydrogen nuclei, however, also has a neutron; this particular isotope is called *deuterium*. An extremely rare hydrogen isotope, *tritium*, has 1 proton and 2 neutrons in its nucleus. [Figure 2.6 \"Isotopes of Hydrogen\"](/chapters/ch-02-elements-atoms-and-the-periodi.md#src-gob-ch02-s04-s02-f01) compares the three isotopes of hydrogen.
 
-``````````{figure} /images/section_05/5e9e2e20cba6a77c9eceb616d364fd22.jpg
+``````````{figure} /images/section_05/5e9e2e20cba6a77c9eceb616d364fd22.avif
 :alt: Chemical illustration: Figure 2.6 Isotopes of Hydrogen
 :name: src-gob-ch02-s04-s02-f01
 
@@ -1288,7 +1288,7 @@ The highest-numbered shell is the third shell, which has 2 electrons in the 3*s*
 
 10. 
 
-11. ``````````{figure} /images/section_05/e3c502b9a0b1916660309465080482e4.jpg
+11. ``````````{figure} /images/section_05/e3c502b9a0b1916660309465080482e4.avif
     :alt: Chemical illustration: fluorine
     
     
@@ -1357,7 +1357,7 @@ Each row of elements on the periodic table is called a period[^chem-23]. Periods
 
 Certain elemental properties become apparent in a survey of the periodic table as a whole. Every element can be classified as either a metal, a nonmetal, or a semimetal, as shown in [Figure 2.8 \"Types of Elements\"](/chapters/ch-02-elements-atoms-and-the-periodi.md#src-gob-ch02-s07-s01-f01). A metal[^chem-24] is a substance that is shiny, typically (but not always) silvery in color, and an excellent conductor of electricity and heat. Metals are also malleable (they can be beaten into thin sheets) and ductile (they can be drawn into thin wires). A nonmetal[^chem-25] is typically dull and a poor conductor of electricity and heat. Solid nonmetals are also very brittle. As shown in [Figure 2.8 \"Types of Elements\"](/chapters/ch-02-elements-atoms-and-the-periodi.md#src-gob-ch02-s07-s01-f01), metals occupy the left three-fourths of the periodic table, while nonmetals (except for hydrogen) are clustered in the upper right-hand corner of the periodic table. The elements with properties intermediate between those of metals and nonmetals are called semimetals (or metalloids)[^chem-26]. Elements adjacent to the bold line in the right-hand portion of the periodic table have semimetal properties.
 
-``````````{figure} /images/section_05/97cc3f79e1845bbc3bda76fcab257f05.jpg
+``````````{figure} /images/section_05/97cc3f79e1845bbc3bda76fcab257f05.avif
 :alt: Chemical illustration: Figure 2.8 Types of Elements
 :name: src-gob-ch02-s07-s01-f01
 
@@ -1368,7 +1368,7 @@ Elements are either metals, nonmetals, or semimetals. Each group is located in a
 
 Another way to categorize the elements of the periodic table is shown in [Figure 2.9 \"Special Names for Sections of the Periodic Table\"](/chapters/ch-02-elements-atoms-and-the-periodi.md#src-gob-ch02-s07-s01-f02). The first two columns on the left and the last six columns on the right are called the main group elements[^chem-27]. The ten-column block between these columns contains the transition metals[^chem-28]. The two rows beneath the main body of the periodic table contain the inner transition metals[^chem-29]. The elements in these two rows are also referred to as, respectively, the **lanthanide metals** and the **actinide metals**.
 
-``````````{figure} /images/section_05/cb5718ef4d43ad715b70a5c56737a4bc.jpg
+``````````{figure} /images/section_05/cb5718ef4d43ad715b70a5c56737a4bc.avif
 :alt: Chemical illustration: Figure 2.9 Special Names for Sections of the Periodic Table
 :name: src-gob-ch02-s07-s01-f02
 
@@ -1393,7 +1393,7 @@ Other transition metals have important functions in the body, despite being pres
 
 The periodic table is organized on the basis of similarities in elemental properties, but what explains these similarities? It turns out that the shape of the periodic table reflects the filling of subshells with electrons, as shown in [Figure 2.10 \"The Shape of the Periodic Table\"](/chapters/ch-02-elements-atoms-and-the-periodi.md#src-gob-ch02-s07-s01-f03). Starting with the first period and going from left to right, the table reproduces the order of filling of the electron subshells in atoms. Furthermore, elements in the same column share the same valence shell electron configuration. For example, all elements in the first column have a single *s* electron in their valence shells, so their electron configurations can be described as *ns*<sup>1</sup> (where *n* represents the shell number). This last observation is crucial. Chemistry is largely the result of interactions between the valence electrons of different atoms. Thus, atoms that have the same valence shell electron configuration will have similar chemistry.
 
-``````````{figure} /images/section_05/0008b9fbbe03d72061b61378e6bea81c.jpg
+``````````{figure} /images/section_05/0008b9fbbe03d72061b61378e6bea81c.avif
 :alt: Chemical illustration: Figure 2.10 The Shape of the Periodic Table
 :name: src-gob-ch02-s07-s01-f03
 
@@ -1426,7 +1426,7 @@ Using the variable *n* to represent the number of the valence electron shell, wr
 
 The periodic table is useful for understanding atomic properties that show periodic trends. One such property is the atomic radius[^chem-30] ([Figure 2.11 \"Trends on the Periodic Table\"](/chapters/ch-02-elements-atoms-and-the-periodi.md#src-gob-ch02-s07-s02-f01)). As mentioned earlier, the higher the shell number, the farther from the nucleus the electrons in that shell are likely to be. In other words, the size of an atom is generally determined by the number of the valence electron shell. Therefore, as we go down a column on the periodic table, the atomic radius increases. As we go *across* a period on the periodic table, however, electrons are being added to the *same* valence shell; meanwhile, more protons are being added to the nucleus, so the positive charge of the nucleus is increasing. The increasing positive charge attracts the electrons more strongly, pulling them closer to the nucleus. Consequently, as we go across a period, the atomic radius decreases. These trends are seen clearly in [Figure 2.11 \"Trends on the Periodic Table\"](/chapters/ch-02-elements-atoms-and-the-periodi.md#src-gob-ch02-s07-s02-f01).
 
-``````````{figure} /images/section_05/76a3b09a4717c811deeceb86a4ac0758.jpg
+``````````{figure} /images/section_05/76a3b09a4717c811deeceb86a4ac0758.avif
 :alt: Chemical illustration: Figure 2.11 Trends on the Periodic Table
 :name: src-gob-ch02-s07-s02-f01
 

@@ -168,7 +168,7 @@ The word *saturated* has the same meaning for hydrocarbons as it does for the di
 
 We introduced the three simplest alkanes---methane (CH<sub>4</sub>), ethane (C<sub>2</sub>H<sub>6</sub>), and propane (C<sub>3</sub>H<sub>8</sub>)---in [Chapter 4 \"Covalent Bonding and Simple Molecular Compounds\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04), [Section 4.6 \"Introduction to Organic Chemistry\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04-s06). They are shown again in [Figure 12.1 \"The Three Simplest Alkanes\"](/chapters/ch-12-organic-chemistry-alkanes-and-.md#src-gob-ch12-s02-f01). The flat representations shown do not accurately portray bond angles or molecular geometry. Methane has a tetrahedral shape that chemists often portray with wedges indicating bonds coming out toward you and dashed lines indicating bonds that go back away from you. (For more information about the shape of molecules, see [Chapter 4 \"Covalent Bonding and Simple Molecular Compounds\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04), [Section 4.5 \"Characteristics of Molecules\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04-s05).) An ordinary solid line indicates a bond in the plane of the page.
 
-``````````{figure} /images/section_15/ceb9608ec0b972189e25b54fb971bb57.jpg
+``````````{figure} /images/section_15/ceb9608ec0b972189e25b54fb971bb57.avif
 :alt: Chemical illustration: Figure 12.1 The Three Simplest Alkanes
 :name: src-gob-ch12-s02-f01
 
@@ -177,7 +177,7 @@ We introduced the three simplest alkanes---methane (CH<sub>4</sub>), ethane (C<s
 
 Recall from [Chapter 4 \"Covalent Bonding and Simple Molecular Compounds\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04), [Section 4.5 \"Characteristics of Molecules\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04-s05) that the VSEPR theory correctly predicts a tetrahedral shape for the methane molecule ([Figure 12.2 \"The Tetrahedral Methane Molecule\"](/chapters/ch-12-organic-chemistry-alkanes-and-.md#src-gob-ch12-s02-f02)).
 
-``````````{figure} /images/section_15/74e55c16576f4ef795c2e985c1ca20d1.jpg
+``````````{figure} /images/section_15/74e55c16576f4ef795c2e985c1ca20d1.avif
 :alt: Chemical illustration: Figure 12.2 The Tetrahedral Methane Molecule
 :name: src-gob-ch12-s02-f02
 
@@ -242,7 +242,7 @@ Table 12.2 The First 10 Straight-Chain Alkanes
 
 Consider the series in [Figure 12.3 \"Members of a Homologous Series\"](/chapters/ch-12-organic-chemistry-alkanes-and-.md#src-gob-ch12-s02-f03). The sequence starts with C<sub>3</sub>H<sub>8</sub>, and a CH<sub>2</sub> unit is added in each step moving up the series. Any family of compounds in which adjacent members differ from each other by a definite factor (here a CH<sub>2</sub> group) is called a homologous series[^chem-5]. The members of such a series, called *homologs*, have properties that vary in a regular and predictable manner. The principle of *homology* gives organization to organic chemistry in much the same way that the periodic table gives organization to inorganic chemistry. Instead of a bewildering array of individual carbon compounds, we can study a few members of a homologous series and from them deduce some of the properties of other compounds in the series.
 
-``````````{figure} /images/section_15/1e8b019bfe6949342d49dc98e9c1335f.jpg
+``````````{figure} /images/section_15/1e8b019bfe6949342d49dc98e9c1335f.avif
 :alt: Chemical illustration: Figure 12.3 Members of a Homologous Series
 :name: src-gob-ch12-s02-f03
 
@@ -297,28 +297,28 @@ We can write the structure of butane (C<sub>4</sub>H<sub>10</sub>) by stringing 
 
 and then adding enough hydrogen atoms to give each carbon atom four bonds:
 
-``````````{figure} /images/section_15/29fd4abea1950382c70d69cd8a344553.jpg
+``````````{figure} /images/section_15/29fd4abea1950382c70d69cd8a344553.avif
 :alt: Chemical illustration: and then adding enough hydrogen atoms to give each carbon atom four bonds:
 
 ``````````
 
 The compound butane has this structure, but there is another way to put 4 carbon atoms and 10 hydrogen atoms together. Place 3 of the carbon atoms in a row and then branch the fourth one off the middle carbon atom:
 
-``````````{figure} /images/section_15/3dcf40975b53e8e43d15845baa63ec74.jpg
+``````````{figure} /images/section_15/3dcf40975b53e8e43d15845baa63ec74.avif
 :alt: Chemical illustration: The compound butane has this structure, but there is another way to put 4 carbon atoms and 10 hydrogen atoms together. Place 3 of the carbon atoms in a row and then branch the fourth one off the middle carbon atom:
 
 ``````````
 
 Now we add enough hydrogen atoms to give each carbon four bonds.
 
-``````````{figure} /images/section_15/c3556577ef9e4710216fab14285f486b.jpg
+``````````{figure} /images/section_15/c3556577ef9e4710216fab14285f486b.avif
 :alt: Chemical illustration: Now we add enough hydrogen atoms to give each carbon four bonds.
 
 ``````````
 
 There is a hydrocarbon that corresponds to this structure, which means that two different compounds have the same molecular formula: C<sub>4</sub>H<sub>10</sub>. The two compounds have different properties---for example, one boils at −0.5°C; the other at −11.7°C. Different compounds having the same molecular formula are called isomers[^chem-6]. The compound with this branched chain is called *isobutane* ([Figure 12.4 \"Butane and Isobutane\"](/chapters/ch-12-organic-chemistry-alkanes-and-.md#src-gob-ch12-s03-f01)).
 
-``````````{figure} /images/section_15/92ca38faa079c802242a1bf649e6bc1e.jpg
+``````````{figure} /images/section_15/92ca38faa079c802242a1bf649e6bc1e.avif
 :alt: Chemical illustration: Figure 12.4 Butane and Isobutane
 :name: src-gob-ch12-s03-f01
 
@@ -329,7 +329,7 @@ The ball-and-stick models of these two compounds show them to be isomers; both h
 
 Notice that C<sub>4</sub>H<sub>10</sub> is depicted with a bent chain in [Figure 12.4 \"Butane and Isobutane\"](/chapters/ch-12-organic-chemistry-alkanes-and-.md#src-gob-ch12-s03-f01). The four-carbon chain may be bent in various ways because the groups can rotate freely about the C--C bonds. However, this rotation does not change the identity of the compound. It is important to realize that bending a chain does *not* change the identity of the compound; all of the following represent the same compound:
 
-``````````{figure} /images/section_15/141fbabea40922728ad040f7576ab911.jpg
+``````````{figure} /images/section_15/141fbabea40922728ad040f7576ab911.avif
 :alt: Chemical illustration: Notice that C 4 H 10 is depicted with a bent chain in Figure 12.4 "Butane and Isobutane" . The four-carbon chain may be bent in various ways because the groups can rotate freely about the C–C bonds. However, this rotation does not change the identity of the compound. It is important to realize that bending a chain does not change the identity of th
 
 ``````````
@@ -340,7 +340,7 @@ Unlike C<sub>4</sub>H<sub>10</sub>, the compounds methane (CH<sub>4</sub>), etha
 
 Next beyond C<sub>4</sub>H<sub>10</sub> in the homologous series is pentane. Each compound has the same molecular formula: C<sub>5</sub>H<sub>12</sub>. ([Table 12.2 \"The First 10 Straight-Chain Alkanes\"](/chapters/ch-12-organic-chemistry-alkanes-and-.md#src-gob-ch12-s02-t01) has a column identifying the number of possible isomers for the first 10 straight-chain alkanes.) The compound at the far left is pentane because it has all five carbon atoms in a continuous chain. The compound in the middle is isopentane; like isobutane, it has one CH<sub>3</sub> branch off the second carbon atom of the continuous chain. The compound at the far right, discovered after the other two, was named neopentane (from the Greek *neos*, meaning "new"). Although all three have the same molecular formula, they have different properties, including boiling points: pentane, 36.1°C; isopentane, 27.7°C; and neopentane, 9.5°C.
 
-``````````{figure} /images/section_15/e240c001d4462cb0a3358fc60cea4231.jpg
+``````````{figure} /images/section_15/e240c001d4462cb0a3358fc60cea4231.avif
 :alt: Chemical illustration: Next beyond C 4 H 10 in the homologous series is pentane. Each compound has the same molecular formula: C 5 H 12 . ( Table 12.2 "The First 10 Straight-Chain Alkanes" has a column identifying the number of possible isomers for the first 10 straight-chain alkanes.) The compound at the far left is pentane because it has all five carbon atoms in a cont
 
 ``````````
@@ -377,13 +377,13 @@ A continuous (unbranched) chain of carbon atoms is often called a *straight chai
 
 3.  Name each compound.
 
-    1.  ``````````{figure} /images/section_15/f4e000cacc0fd570612e6713f728db25.jpg
+    1.  ``````````{figure} /images/section_15/f4e000cacc0fd570612e6713f728db25.avif
         :alt: Chemical illustration: Name each compound.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_15/e2be06c2f6562f3104ee3c4ab6d2650c.jpg
+    2.  ``````````{figure} /images/section_15/e2be06c2f6562f3104ee3c4ab6d2650c.avif
         :alt: Chemical illustration: Name each compound.
         
         
@@ -398,7 +398,7 @@ A continuous (unbranched) chain of carbon atoms is often called a *straight chai
 
     1.  CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> and
 
-        ``````````{figure} /images/section_15/cfa5bb309c438a57ce83ced2080e9320.jpg
+        ``````````{figure} /images/section_15/cfa5bb309c438a57ce83ced2080e9320.avif
         :alt: Chemical illustration: CH 3 CH 2 CH 2 CH 3 and
         
         
@@ -406,7 +406,7 @@ A continuous (unbranched) chain of carbon atoms is often called a *straight chai
 
     2.  CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> and
 
-        ``````````{figure} /images/section_15/80d3cfc03399873095a6f648297668d7.jpg
+        ``````````{figure} /images/section_15/80d3cfc03399873095a6f648297668d7.avif
         :alt: Chemical illustration: CH 3 CH 2 CH 2 CH 2 CH 3 and
         
         
@@ -439,14 +439,14 @@ We use several kinds of formulas to describe organic compounds. A *molecular for
 
 Unfortunately, structural formulas are difficult to type/write and take up a lot of space. Chemists often use condensed structural formulas[^chem-8] to alleviate these problems. The condensed formulas show hydrogen atoms right next to the carbon atoms to which they are attached, as illustrated for butane:
 
-``````````{figure} /images/section_15/1b6bba3434534db0888ddeb47ba199d8.jpg
+``````````{figure} /images/section_15/1b6bba3434534db0888ddeb47ba199d8.avif
 :alt: Chemical illustration: Unfortunately, structural formulas are difficult to type/write and take up a lot of space. Chemists often use condensed structural formulas An organic chemical formula that shows the hydrogen atoms (or other atoms or groups) right next to the carbon atoms to which they are attached. to alleviate these problems. The condensed formulas show hydrogen 
 
 ``````````
 
 The ultimate condensed formula is a line-angle formula[^chem-9], in which carbon atoms are implied at the corners and ends of lines, and each carbon atom is understood to be attached to enough hydrogen atoms to give each carbon atom four bonds. For example, we can represent pentane (CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>) and isopentane \[(CH<sub>3</sub>)<sub>2</sub>CHCH<sub>2</sub>CH<sub>3</sub>\] as follows:
 
-``````````{figure} /images/section_15/fd41a97f9fcdb3039e646410906528da.jpg
+``````````{figure} /images/section_15/fd41a97f9fcdb3039e646410906528da.avif
 :alt: Chemical illustration: The ultimate condensed formula is a line-angle formula An organic chemical formula in which carbon atoms are implied at the corners and ends of lines. Each carbon atom is understood to be attached to enough hydrogen atoms to give each carbon atom four bonds. , in which carbon atoms are implied at the corners and ends of lines, and each carbon atom 
 
 ``````````
@@ -468,19 +468,19 @@ Parentheses in condensed structural formulas indicate that the enclosed grouping
 
 1.  Write the condensed structural formula for each structural formula.
 
-    1.  ``````````{figure} /images/section_15/ee2732e9b3260c19a4b574634b9a6ebb.jpg
+    1.  ``````````{figure} /images/section_15/ee2732e9b3260c19a4b574634b9a6ebb.avif
         :alt: Chemical illustration: Write the condensed structural formula for each structural formula.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_15/9015dee78ce51648b28fe5e89e114fa2.jpg
+    2.  ``````````{figure} /images/section_15/9015dee78ce51648b28fe5e89e114fa2.avif
         :alt: Chemical illustration: Write the condensed structural formula for each structural formula.
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_15/49ce63b9e97b73e67c87a4ed581b412d.jpg
+    3.  ``````````{figure} /images/section_15/49ce63b9e97b73e67c87a4ed581b412d.avif
         :alt: Chemical illustration: Write the condensed structural formula for each structural formula.
         
         
@@ -492,7 +492,7 @@ Parentheses in condensed structural formulas indicate that the enclosed grouping
 
 4.  Give the structural formula for the compound represented by this line-angle formula:
 
-    ``````````{figure} /images/section_15/752d6a46a05f28c6e614e120e8cf1a08.jpg
+    ``````````{figure} /images/section_15/752d6a46a05f28c6e614e120e8cf1a08.avif
     :alt: Chemical illustration: Give the structural formula for the compound represented by this line-angle formula:
     
     
@@ -506,7 +506,7 @@ Parentheses in condensed structural formulas indicate that the enclosed grouping
 
 2.  
 
-3.  ``````````{figure} /images/section_15/b943839f98f9c2ce040b0c2c5c3d6d6a.jpg
+3.  ``````````{figure} /images/section_15/b943839f98f9c2ce040b0c2c5c3d6d6a.avif
     :alt: Chemical illustration: Chapter 12: Organic Chemistry: Alkanes and Halogenated Hydrocarbons
     
     
@@ -577,7 +577,7 @@ Table 12.4 Common Alkyl Groups
 
 - - methane
 
-  - ``````````{figure} /images/section_15/743d9957fb18ec1694f66d72b573a251.jpg
+  - ``````````{figure} /images/section_15/743d9957fb18ec1694f66d72b573a251.avif
     :alt: Chemical illustration: Table 12.4 Common Alkyl Groups
     
     
@@ -585,7 +585,7 @@ Table 12.4 Common Alkyl Groups
 
   - methyl
 
-  - ``````````{figure} /images/section_15/ff00a48210ad164bc80a36fadecb8dd6.jpg
+  - ``````````{figure} /images/section_15/ff00a48210ad164bc80a36fadecb8dd6.avif
     :alt: Chemical illustration: Table 12.4 Common Alkyl Groups
     
     
@@ -595,7 +595,7 @@ Table 12.4 Common Alkyl Groups
 
 - - ethane
 
-  - ``````````{figure} /images/section_15/4a71d7591059f4b052d6d81245b2e146.jpg
+  - ``````````{figure} /images/section_15/4a71d7591059f4b052d6d81245b2e146.avif
     :alt: Chemical illustration: Table 12.4 Common Alkyl Groups
     
     
@@ -603,7 +603,7 @@ Table 12.4 Common Alkyl Groups
 
   - ethyl
 
-  - ``````````{figure} /images/section_15/3f0b74aa13180b0d6013d7f47bdc8f3f.jpg
+  - ``````````{figure} /images/section_15/3f0b74aa13180b0d6013d7f47bdc8f3f.avif
     :alt: Chemical illustration: Table 12.4 Common Alkyl Groups
     
     
@@ -613,7 +613,7 @@ Table 12.4 Common Alkyl Groups
 
 - - propane
 
-  - ``````````{figure} /images/section_15/445d51e87ee3d8315d8f95e17a01e597.jpg
+  - ``````````{figure} /images/section_15/445d51e87ee3d8315d8f95e17a01e597.avif
     :alt: Chemical illustration: Table 12.4 Common Alkyl Groups
     
     
@@ -621,7 +621,7 @@ Table 12.4 Common Alkyl Groups
 
   - propyl
 
-  - ``````````{figure} /images/section_15/8a341ab832ee48c754842d264b106398.jpg
+  - ``````````{figure} /images/section_15/8a341ab832ee48c754842d264b106398.avif
     :alt: Chemical illustration: Table 12.4 Common Alkyl Groups
     
     
@@ -635,7 +635,7 @@ Table 12.4 Common Alkyl Groups
 
   - isopropyl
 
-  - ``````````{figure} /images/section_15/626b4e33abdc8392c46e6336e9ebeda6.jpg
+  - ``````````{figure} /images/section_15/626b4e33abdc8392c46e6336e9ebeda6.avif
     :alt: Chemical illustration: Table 12.4 Common Alkyl Groups
     
     
@@ -645,7 +645,7 @@ Table 12.4 Common Alkyl Groups
 
 - - butane
 
-  - ``````````{figure} /images/section_15/cd88411f4eb1119bea1aa530ead7c131.jpg
+  - ``````````{figure} /images/section_15/cd88411f4eb1119bea1aa530ead7c131.avif
     :alt: Chemical illustration: Table 12.4 Common Alkyl Groups
     
     
@@ -653,7 +653,7 @@ Table 12.4 Common Alkyl Groups
 
   - butyl\*
 
-  - ``````````{figure} /images/section_15/03a31d7054e6b7f5081e9a0632031b39.jpg
+  - ``````````{figure} /images/section_15/03a31d7054e6b7f5081e9a0632031b39.avif
     :alt: Chemical illustration: Table 12.4 Common Alkyl Groups
     
     
@@ -675,7 +675,7 @@ Simplified IUPAC rules for naming alkanes are as follows (demonstrated in Exampl
 
 2\. **If the hydrocarbon is branched, number the carbon atoms of the LCC.** Numbers are assigned in the direction that gives the lowest numbers to the carbon atoms with attached substituents. Hyphens are used to separate numbers from the names of substituents; commas separate numbers from each other. (The LCC need not be written in a straight line; for example, the LCC in the following has five carbon atoms.)
 
-``````````{figure} /images/section_15/3f6c56b25c1e9ae47eeb72a518620fb6.jpg
+``````````{figure} /images/section_15/3f6c56b25c1e9ae47eeb72a518620fb6.avif
 :alt: Chemical illustration: 2. If the hydrocarbon is branched, number the carbon atoms of the LCC. Numbers are assigned in the direction that gives the lowest numbers to the carbon atoms with attached substituents. Hyphens are used to separate numbers from the names of substituents; commas separate numbers from each other. (The LCC need not be written in a straight line; for 
 
 ``````````
@@ -688,19 +688,19 @@ When these rules are followed, every unique compound receives its own exclusive 
 
 Name each compound.
 
-1.  ``````````{figure} /images/section_15/5f4a1351fec9ebdb633dd85e5c3b4837.jpg
+1.  ``````````{figure} /images/section_15/5f4a1351fec9ebdb633dd85e5c3b4837.avif
     :alt: Chemical illustration: Name each compound.
     
     
     ``````````
 
-2.  ``````````{figure} /images/section_15/af952c2b70b95445137222f2c6b8a265.jpg
+2.  ``````````{figure} /images/section_15/af952c2b70b95445137222f2c6b8a265.avif
     :alt: Chemical illustration: Name each compound.
     
     
     ``````````
 
-3.  ``````````{figure} /images/section_15/270b3d1705994abe72983feb445c2eba.jpg
+3.  ``````````{figure} /images/section_15/270b3d1705994abe72983feb445c2eba.avif
     :alt: Chemical illustration: Name each compound.
     
     
@@ -718,7 +718,7 @@ Name each compound.
 
 1.   
 
-    ``````````{figure} /images/section_15/b4867c9d3b6e404bcb0d8f2b2ad588e0.jpg
+    ``````````{figure} /images/section_15/b4867c9d3b6e404bcb0d8f2b2ad588e0.avif
     :alt: Chemical illustration: Chapter 12: Organic Chemistry: Alkanes and Halogenated Hydrocarbons
     
     
@@ -726,7 +726,7 @@ Name each compound.
 
 2.   
 
-    ``````````{figure} /images/section_15/70e788c365135ab62ea78da51fd3e969.jpg
+    ``````````{figure} /images/section_15/70e788c365135ab62ea78da51fd3e969.avif
     :alt: Chemical illustration: Chapter 12: Organic Chemistry: Alkanes and Halogenated Hydrocarbons
     
     
@@ -734,7 +734,7 @@ Name each compound.
 
 3.   
 
-    ``````````{figure} /images/section_15/deba2a3ae5d24584dfbd7916b0db15a7.jpg
+    ``````````{figure} /images/section_15/deba2a3ae5d24584dfbd7916b0db15a7.avif
     :alt: Chemical illustration: Chapter 12: Organic Chemistry: Alkanes and Halogenated Hydrocarbons
     
     
@@ -753,7 +753,7 @@ In drawing structures, always start with the parent chain.
 
 1.  The parent chain is butane, indicating four carbon atoms in the LCC.
 
-    ``````````{figure} /images/section_15/c0b538562df1f9e0126beb8d7a6c7a44.jpg
+    ``````````{figure} /images/section_15/c0b538562df1f9e0126beb8d7a6c7a44.avif
     :alt: Chemical illustration: The parent chain is butane, indicating four carbon atoms in the LCC.
     
     
@@ -761,7 +761,7 @@ In drawing structures, always start with the parent chain.
 
     Then add the groups at their proper positions. You can number the parent chain from either direction as long as you are consistent; just don't change directions before the structure is done. The name indicates two methyl (CH<sub>3</sub>) groups, one on the second carbon atom and one on the third.
 
-    ``````````{figure} /images/section_15/e81b55e8408f84d7ea78c28749a6cddf.jpg
+    ``````````{figure} /images/section_15/e81b55e8408f84d7ea78c28749a6cddf.avif
     :alt: Chemical illustration: Then add the groups at their proper positions. You can number the parent chain from either direction as long as you are consistent; just don’t change directions before the structure is done. The name indicates two methyl (CH 3 ) groups, one on the second carbon atom and one on the third.
     
     
@@ -769,7 +769,7 @@ In drawing structures, always start with the parent chain.
 
     Finally, fill in all the hydrogen atoms, keeping in mind that each carbon atom must have four bonds.
 
-    ``````````{figure} /images/section_15/778bb2ac5a4ffeda5024826f2b5f8b4f.jpg
+    ``````````{figure} /images/section_15/778bb2ac5a4ffeda5024826f2b5f8b4f.avif
     :alt: Chemical illustration: Finally, fill in all the hydrogen atoms, keeping in mind that each carbon atom must have four bonds.
     
     
@@ -781,7 +781,7 @@ In drawing structures, always start with the parent chain.
 
     Adding the groups at their proper positions gives
 
-    ``````````{figure} /images/section_15/372984f7fa556b44d7d7ce1f79d25007.jpg
+    ``````````{figure} /images/section_15/372984f7fa556b44d7d7ce1f79d25007.avif
     :alt: Chemical illustration: Adding the groups at their proper positions gives
     
     
@@ -789,7 +789,7 @@ In drawing structures, always start with the parent chain.
 
     Filling in all the hydrogen atoms gives the following condensed structural formulas:
 
-    ``````````{figure} /images/section_15/0f18ae38b83b04a2641b9fabe1063705.jpg
+    ``````````{figure} /images/section_15/0f18ae38b83b04a2641b9fabe1063705.avif
     :alt: Chemical illustration: Filling in all the hydrogen atoms gives the following condensed structural formulas:
     
     
@@ -853,13 +853,13 @@ Draw the structure for each compound.
 
 6.  Name each compound according to the IUPAC system.
 
-    1.  ``````````{figure} /images/section_15/cdc0857391f9c8277e9445ef6ea33f8a.jpg
+    1.  ``````````{figure} /images/section_15/cdc0857391f9c8277e9445ef6ea33f8a.avif
         :alt: Chemical illustration: Name each compound according to the IUPAC system.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_15/4df50315a069c8d243cffe4b3c9a92de.jpg
+    2.  ``````````{figure} /images/section_15/4df50315a069c8d243cffe4b3c9a92de.avif
         :alt: Chemical illustration: Name each compound according to the IUPAC system.
         
         
@@ -867,13 +867,13 @@ Draw the structure for each compound.
 
 7.  Name each compound according to the IUPAC system.
 
-    1.  ``````````{figure} /images/section_15/d3f47d9a899b4507410238788c1bf061.jpg
+    1.  ``````````{figure} /images/section_15/d3f47d9a899b4507410238788c1bf061.avif
         :alt: Chemical illustration: Name each compound according to the IUPAC system.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_15/1fe4546a829d6be07cb2cfe3809ef2df.jpg
+    2.  ``````````{figure} /images/section_15/1fe4546a829d6be07cb2cfe3809ef2df.avif
         :alt: Chemical illustration: Name each compound according to the IUPAC system.
         
         
@@ -894,19 +894,19 @@ Draw the structure for each compound.
 
 4.  
 
-5.  1.  ``````````{figure} /images/section_15/d25d33df7edb326ac519fe7ee962df19.jpg
+5.  1.  ``````````{figure} /images/section_15/d25d33df7edb326ac519fe7ee962df19.avif
         :alt: Chemical illustration: Chapter 12: Organic Chemistry: Alkanes and Halogenated Hydrocarbons
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_15/ba6ab7e80d1bb57e482106e58d0c3f26.jpg
+    2.  ``````````{figure} /images/section_15/ba6ab7e80d1bb57e482106e58d0c3f26.avif
         :alt: Chemical illustration: Chapter 12: Organic Chemistry: Alkanes and Halogenated Hydrocarbons
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_15/334e3ad26ea3abab403bf4df5624bec9.jpg
+    3.  ``````````{figure} /images/section_15/334e3ad26ea3abab403bf4df5624bec9.avif
         :alt: Chemical illustration: Chapter 12: Organic Chemistry: Alkanes and Halogenated Hydrocarbons
         
         
@@ -1003,7 +1003,7 @@ Table 12.5 Physical Properties of Some Alkanes
 
 ````````
 
-``````````{figure} /images/section_15/72b9e9bbea354b72b7597ad3115f32ae.jpg
+``````````{figure} /images/section_15/72b9e9bbea354b72b7597ad3115f32ae.avif
 :alt: Chemical illustration: Figure 12.5 Oil Spills
 :name: src-gob-ch12-s06-f01
 
@@ -1026,7 +1026,7 @@ As shown in [Table 12.5 \"Physical Properties of Some Alkanes\"](/chapters/ch-12
 
 An understanding of the physical properties of the alkanes is important in that petroleum and natural gas and the many products derived from them---gasoline, bottled gas, solvents, plastics, and more---are composed primarily of alkanes. This understanding is also vital because it is the basis for describing the properties of other organic and biological compound families. For example, large portions of the structures of lipids consist of nonpolar alkyl groups. Lipids include the dietary fats and fatlike compounds called phospholipids and sphingolipids that serve as structural components of living tissues. (For more information about lipids, see [Chapter 17 \"Lipids\"](/chapters/ch-17-lipids.md#src-gob-ch17).) These compounds have both polar and nonpolar groups, enabling them to bridge the gap between water-soluble and water-insoluble phases. This characteristic is essential for the selective permeability of cell membranes.
 
-``````````{figure} /images/section_15/916145918b4900ad6ddfc77069f8bcee.jpg
+``````````{figure} /images/section_15/916145918b4900ad6ddfc77069f8bcee.avif
 :alt: Chemical illustration: An understanding of the physical properties of the alkanes is important in that petroleum and natural gas and the many products derived from them—gasoline, bottled gas, solvents, plastics, and more—are composed primarily of alkanes. This understanding is also vital because it is the basis for describing the properties of other organic and biologica
 
 Tripalmitin (a), a typical fat molecule, has long hydrocarbon chains typical of most lipids. Compare these chains to hexadecane (b), an alkane with 16 carbon atoms.
@@ -1086,7 +1086,7 @@ Tripalmitin (a), a typical fat molecule, has long hydrocarbon chains typical of 
 
 Alkane molecules are nonpolar and therefore generally do not react with ionic compounds such as most laboratory acids, bases, oxidizing agents, or reducing agents. Consider butane as an example:
 
-``````````{figure} /images/section_15/66dc60cbec61ff3a93f93302145b5a72.jpg
+``````````{figure} /images/section_15/66dc60cbec61ff3a93f93302145b5a72.avif
 :alt: Chemical illustration: Alkane molecules are nonpolar and therefore generally do not react with ionic compounds such as most laboratory acids, bases, oxidizing agents, or reducing agents. Consider butane as an example:
 :name: src-fwk-gob-eq12-001
 
@@ -1164,7 +1164,7 @@ Many organic compounds are closely related to the alkanes. As we noted in [Secti
 
 The reactions of alkanes with halogens produce halogenated hydrocarbons[^chem-13], compounds in which one or more hydrogen atoms of a hydrocarbon have been replaced by halogen atoms:
 
-``````````{figure} /images/section_15/2549e7390ea5ae7caee96d53ff7dd089.jpg
+``````````{figure} /images/section_15/2549e7390ea5ae7caee96d53ff7dd089.avif
 :alt: Chemical illustration: The reactions of alkanes with halogens produce halogenated hydrocarbons A hydrocarbon in which one or more hydrogen atoms have been replaced by a halogen atom. , compounds in which one or more hydrogen atoms of a hydrocarbon have been replaced by halogen atoms:
 
 ``````````
@@ -1195,13 +1195,13 @@ Give common and IUPAC names for each compound.
 
 Give the IUPAC name for each compound.
 
-1.  ``````````{figure} /images/section_15/45cc4c81e1ac9a9f282365224a472488.jpg
+1.  ``````````{figure} /images/section_15/45cc4c81e1ac9a9f282365224a472488.avif
     :alt: Chemical illustration: Give the IUPAC name for each compound.
     
     
     ``````````
 
-2.  ``````````{figure} /images/section_15/f71688e6ffbe8e6c4460c1b97f03c996.jpg
+2.  ``````````{figure} /images/section_15/f71688e6ffbe8e6c4460c1b97f03c996.avif
     :alt: Chemical illustration: Give the IUPAC name for each compound.
     
     
@@ -1218,7 +1218,7 @@ Give the IUPAC name for each compound.
 
 1.   
 
-    ``````````{figure} /images/section_15/228c3daf4d5b40467d4326b9d2ab6814.jpg
+    ``````````{figure} /images/section_15/228c3daf4d5b40467d4326b9d2ab6814.avif
     :alt: Chemical illustration: Chapter 12: Organic Chemistry: Alkanes and Halogenated Hydrocarbons
     
     
@@ -1226,7 +1226,7 @@ Give the IUPAC name for each compound.
 
 2.   
 
-    ``````````{figure} /images/section_15/e867da4956a88af7e41c6ceaeef205d0.jpg
+    ``````````{figure} /images/section_15/e867da4956a88af7e41c6ceaeef205d0.avif
     :alt: Chemical illustration: Chapter 12: Organic Chemistry: Alkanes and Halogenated Hydrocarbons
     
     
@@ -1312,7 +1312,7 @@ Alkanes substituted with both fluorine (F) and chlorine (Cl) atoms have been use
 
 Chlorofluorocarbons contribute to the greenhouse effect in the lower atmosphere. They also diffuse into the stratosphere, where they are broken down by ultraviolet (UV) radiation to release Cl atoms. These in turn break down the ozone (O<sub>3</sub>) molecules that protect Earth from harmful UV radiation. Worldwide action has reduced the use of CFCs and related compounds. The CFCs and other Cl- or bromine (Br)-containing ozone-destroying compounds are being replaced with more benign substances. Hydrofluorocarbons (HFCs), such as CH<sub>2</sub>FCF<sub>3</sub>, which have no Cl or Br to form radicals, are one alternative. Another is hydrochlorofluorocarbons (HCFCs), such as CHCl<sub>2</sub>CF<sub>3</sub>. HCFC molecules break down more readily in the troposphere, and fewer ozone-destroying molecules reach the stratosphere.
 
-``````````{figure} /images/section_15/3d69a9fb89c780a529b250f3ff8f50fb.jpg
+``````````{figure} /images/section_15/3d69a9fb89c780a529b250f3ff8f50fb.avif
 :alt: Chemical illustration: Chapter 12: Organic Chemistry: Alkanes and Halogenated Hydrocarbons
 
 Ozone in the upper atmosphere shields Earth's surface from UV radiation from the sun, which can cause skin cancer in humans and is also harmful to other animals and to some plants. Ozone "holes" in the upper atmosphere (the gray, pink, and purple areas at the center) are large areas of substantial ozone depletion. They occur mainly over Antarctica from late August through early October and fill in about mid-November. Ozone depletion has also been noted over the Arctic regions. The largest ozone hole ever observed occurred on 24 September 2006.
@@ -1390,7 +1390,7 @@ Credit: NASA Ozone Watch; [Public domain](https://creativecommons.org/publicdoma
 
 The hydrocarbons we have encountered so far have been composed of molecules with open-ended chains of carbon atoms. When a chain contains three or more carbon atoms, the atoms can join to form *ring* or *cyclic* structures. The simplest of these cyclic hydrocarbons[^chem-15] has the formula C<sub>3</sub>H<sub>6</sub>. Each carbon atom has two hydrogen atoms attached ([Figure 12.6 \"Ball-and-Spring Model of Cyclopropane\"](/chapters/ch-12-organic-chemistry-alkanes-and-.md#src-gob-ch12-s09-f01)) and is called cyclopropane.
 
-``````````{figure} /images/section_15/b6ce27c332eac567cf3803b6c48b88ab.jpg
+``````````{figure} /images/section_15/b6ce27c332eac567cf3803b6c48b88ab.avif
 :alt: Chemical illustration: Figure 12.6 Ball-and-Spring Model of Cyclopropane
 :name: src-gob-ch12-s09-f01
 
@@ -1407,7 +1407,7 @@ With its boiling point of −33°C, cyclopropane is a gas at room temperature. I
 
 The cycloalkanes[^chem-16]---cyclic hydrocarbons with only single bonds---are named by adding the prefix *cyclo-* to the name of the open-chain compound having the same number of carbon atoms as there are in the ring. Thus the name for the cyclic compound C<sub>4</sub>H<sub>8</sub> is cyclobutane. The carbon atoms in cyclic compounds can be represented by *line-angle formulas* that result in regular geometric figures. Keep in mind, however, that each corner of the geometric figure represents a carbon atom plus as many hydrogen atoms as needed to give each carbon atom four bonds.
 
-``````````{figure} /images/section_15/bf9590fc80f102d422da86cfc0536e9d.jpg
+``````````{figure} /images/section_15/bf9590fc80f102d422da86cfc0536e9d.avif
 :alt: Chemical illustration: The cycloalkanes A cyclic hydrocarbon with only single bonds. —cyclic hydrocarbons with only single bonds—are named by adding the prefix cyclo- to the name of the open-chain compound having the same number of carbon atoms as there are in the ring. Thus the name for the cyclic compound C 4 H 8 is cyclobutane. The carbon atoms in cyclic compounds can
 
 ``````````
@@ -1425,7 +1425,7 @@ Solution
 
 1.  The name *cyclopentane* indicates a cyclic (cyclo) alkane with five (pent-) carbon atoms. It can be represented as a pentagon.
 
-    ``````````{figure} /images/section_15/57727c5e225ff25f65c8dfd1ea0d3aa9.jpg
+    ``````````{figure} /images/section_15/57727c5e225ff25f65c8dfd1ea0d3aa9.avif
     :alt: Chemical illustration: The name cyclopentane indicates a cyclic (cyclo) alkane with five (pent-) carbon atoms. It can be represented as a pentagon.
     
     
@@ -1433,7 +1433,7 @@ Solution
 
 2.  The name *methylcyclobutane* indicates a cyclic alkane with four (but-) carbon atoms in the cyclic part. It can be represented as a square with a CH<sub>3</sub> group attached.
 
-    ``````````{figure} /images/section_15/70fa84eec20de36db472e2476aeadbea.jpg
+    ``````````{figure} /images/section_15/70fa84eec20de36db472e2476aeadbea.avif
     :alt: Chemical illustration: The name methylcyclobutane indicates a cyclic alkane with four (but-) carbon atoms in the cyclic part. It can be represented as a square with a CH 3 group attached.
     
     
@@ -1460,7 +1460,7 @@ The cyclopropane ring is strained because the C--C--C angles are 60°, and the p
 
 2.  What is the IUPAC name for this compound?
 
-    ``````````{figure} /images/section_15/749db5e560cea5a7132ffdd03b78fa66.jpg
+    ``````````{figure} /images/section_15/749db5e560cea5a7132ffdd03b78fa66.avif
     :alt: Chemical illustration: What is the IUPAC name for this compound?
     
     
@@ -1492,13 +1492,13 @@ The cyclopropane ring is strained because the C--C--C angles are 60°, and the p
 
 3.  Cycloalkyl groups can be derived from cycloalkanes in the same way that alkyl groups are derived from alkanes. These groups are named as cyclopropyl, cyclobutyl, and so on. Name each cycloalkyl halide.
 
-    1.  ``````````{figure} /images/section_15/02cf0a99e476a99a33f930fed4cc2062.jpg
+    1.  ``````````{figure} /images/section_15/02cf0a99e476a99a33f930fed4cc2062.avif
         :alt: Chemical illustration: Cycloalkyl groups can be derived from cycloalkanes in the same way that alkyl groups are derived from alkanes. These groups are named as cyclopropyl, cyclobutyl, and so on. Name each cycloalkyl halide.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_15/cc7652b628138603a76f0743607fdbae.jpg
+    2.  ``````````{figure} /images/section_15/cc7652b628138603a76f0743607fdbae.avif
         :alt: Chemical illustration: Cycloalkyl groups can be derived from cycloalkanes in the same way that alkyl groups are derived from alkanes. These groups are named as cyclopropyl, cyclobutyl, and so on. Name each cycloalkyl halide.
         
         
@@ -1506,13 +1506,13 @@ The cyclopropane ring is strained because the C--C--C angles are 60°, and the p
 
 4.  Halogenated cycloalkanes can be named by the IUPAC system. As with alkyl derivatives, monosubstituted derivatives need no number to indicate the position of the halogen. To name disubstituted derivatives, the carbon atoms are numbered starting at the position of one substituent (C1) and proceeding to the second substituted atom by the shortest route. Name each compound.
 
-    1.  ``````````{figure} /images/section_15/40db7c2540b28123cbcd9969fe513268.jpg
+    1.  ``````````{figure} /images/section_15/40db7c2540b28123cbcd9969fe513268.avif
         :alt: Chemical illustration: Halogenated cycloalkanes can be named by the IUPAC system. As with alkyl derivatives, monosubstituted derivatives need no number to indicate the position of the halogen. To name disubstituted derivatives, the carbon atoms are numbered starting at the position of one substituent (C1) and proceeding to the second substituted atom by the shortest rout
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_15/695131fbfd311ec57aa69b1489268638.jpg
+    2.  ``````````{figure} /images/section_15/695131fbfd311ec57aa69b1489268638.avif
         :alt: Chemical illustration: Halogenated cycloalkanes can be named by the IUPAC system. As with alkyl derivatives, monosubstituted derivatives need no number to indicate the position of the halogen. To name disubstituted derivatives, the carbon atoms are numbered starting at the position of one substituent (C1) and proceeding to the second substituted atom by the shortest rout
         
         
@@ -1520,13 +1520,13 @@ The cyclopropane ring is strained because the C--C--C angles are 60°, and the p
 
 ### Answers
 
-1.  1.  ``````````{figure} /images/section_15/ce55b2e4fb2e7e7a7f8a9763687071ad.jpg
+1.  1.  ``````````{figure} /images/section_15/ce55b2e4fb2e7e7a7f8a9763687071ad.avif
         :alt: Chemical illustration: Chapter 12: Organic Chemistry: Alkanes and Halogenated Hydrocarbons
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_15/e3df37d45b8eaa9c914b7701cddeed45.jpg
+    2.  ``````````{figure} /images/section_15/e3df37d45b8eaa9c914b7701cddeed45.avif
         :alt: Chemical illustration: Chapter 12: Organic Chemistry: Alkanes and Halogenated Hydrocarbons
         
         
@@ -1586,7 +1586,7 @@ Alkanes react with halogens by substituting one or more halogen atoms for hydrog
 
 6.  Following is the line formula for an alkane. Draw its structure and give its name.
 
-    ``````````{figure} /images/section_15/5d89195af85ea57dfb9e2a9134442518.jpg
+    ``````````{figure} /images/section_15/5d89195af85ea57dfb9e2a9134442518.avif
     :alt: Chemical illustration: Following is the line formula for an alkane. Draw its structure and give its name.
     
     
@@ -1603,19 +1603,19 @@ Alkanes react with halogens by substituting one or more halogen atoms for hydrog
 
 10. Indicate whether the structures in each set represent the same compound or isomers.
 
-    1.  ``````````{figure} /images/section_15/e69091f6c4903a4dcebf8fca5b8c35a5.jpg
+    1.  ``````````{figure} /images/section_15/e69091f6c4903a4dcebf8fca5b8c35a5.avif
         :alt: Chemical illustration: Indicate whether the structures in each set represent the same compound or isomers.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_15/18aa2481919139a10ff5043b79dfbb25.jpg
+    2.  ``````````{figure} /images/section_15/18aa2481919139a10ff5043b79dfbb25.avif
         :alt: Chemical illustration: Indicate whether the structures in each set represent the same compound or isomers.
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_15/2a82d4fb999e635a0b1bbdf54ac67acb.jpg
+    3.  ``````````{figure} /images/section_15/2a82d4fb999e635a0b1bbdf54ac67acb.avif
         :alt: Chemical illustration: Indicate whether the structures in each set represent the same compound or isomers.
         
         
@@ -1623,7 +1623,7 @@ Alkanes react with halogens by substituting one or more halogen atoms for hydrog
 
 11. Consider the line-angle formulas shown here and answer the questions.
 
-    ``````````{figure} /images/section_15/95bde77d2f87de419dbd0b80bbbf47d3.jpg
+    ``````````{figure} /images/section_15/95bde77d2f87de419dbd0b80bbbf47d3.avif
     :alt: Chemical illustration: Consider the line-angle formulas shown here and answer the questions.
     
     
@@ -1658,25 +1658,25 @@ Alkanes react with halogens by substituting one or more halogen atoms for hydrog
 
 9.  CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>; hexane
 
-    ``````````{figure} /images/section_15/d56a75bc555612896989fcfbe0e7effb.jpg
+    ``````````{figure} /images/section_15/d56a75bc555612896989fcfbe0e7effb.avif
     :alt: Chemical illustration: CH 3 CH 2 CH 2 CH 2 CH 2 CH 3 ; hexane
     
     
     ``````````
 
-    ``````````{figure} /images/section_15/a7894c68be21464e4b15b842ae5aaafe.jpg
+    ``````````{figure} /images/section_15/a7894c68be21464e4b15b842ae5aaafe.avif
     :alt: Chemical illustration: CH 3 CH 2 CH 2 CH 2 CH 2 CH 3 ; hexane
     
     
     ``````````
 
-    ``````````{figure} /images/section_15/85ae86d1ef9fba74ebe20a7df4099721.jpg
+    ``````````{figure} /images/section_15/85ae86d1ef9fba74ebe20a7df4099721.avif
     :alt: Chemical illustration: CH 3 CH 2 CH 2 CH 2 CH 2 CH 3 ; hexane
     
     
     ``````````
 
-    ``````````{figure} /images/section_15/e8eacba7daf238f888d269cd6a607b9a.jpg
+    ``````````{figure} /images/section_15/e8eacba7daf238f888d269cd6a607b9a.avif
     :alt: Chemical illustration: CH 3 CH 2 CH 2 CH 2 CH 2 CH 3 ; hexane
     
     
@@ -1686,7 +1686,7 @@ Alkanes react with halogens by substituting one or more halogen atoms for hydrog
 
 11. 1.  ii and iii; CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> and
 
-        ``````````{figure} /images/section_15/da0b47a24539a7fe543cd3e565134617.jpg
+        ``````````{figure} /images/section_15/da0b47a24539a7fe543cd3e565134617.avif
         :alt: Chemical illustration: ii and iii; CH 3 CH 2 CH 2 CH 2 CH 2 CH 2 CH 3 and
         
         
@@ -1696,7 +1696,7 @@ Alkanes react with halogens by substituting one or more halogen atoms for hydrog
 
     3.  i; ethylcyclopentane;
 
-        ``````````{figure} /images/section_15/ccfa848786a78e5235a891c02730801f.jpg
+        ``````````{figure} /images/section_15/ccfa848786a78e5235a891c02730801f.avif
         :alt: Chemical illustration: i; ethylcyclopentane;
         
         

@@ -10,7 +10,7 @@ The discovery of the link between insulin and diabetes led to a period of intens
 
 The insulin receptor is located in the cell membrane and consists of four polypeptide chains: two identical chains called α chains and two identical chains called β chains. The α chains, positioned on the outer surface of the membrane, consist of 735 amino acids each and contain the binding site for insulin. The β chains are integral membrane proteins, each composed of 620 amino acids. The binding of insulin to its receptor stimulates the β chains to catalyze the addition of phosphate groups to the specific side chains of tyrosine (referred to as phosphorylation) in the β chains and other cell proteins, leading to the activation of reactions that metabolize glucose. In this chapter we will look at the pathway that breaks down glucose---in response to activation by insulin---for the purpose of providing energy for the cell.
 
-``````````{figure} /images/section_23/75157dd8f78027e76453fc023f01c218.jpg
+``````````{figure} /images/section_23/75157dd8f78027e76453fc023f01c218.avif
 :alt: Chemical illustration: Figure 20.1 Model of the Structure of the Insulin Receptor
 :name: src-gob-ch20-f01
 
@@ -21,7 +21,7 @@ The insulin receptor is located in the cell membrane and consists of four polype
 
 Life requires energy. Animals, for example, require heat energy to maintain body temperature, mechanical energy to move their limbs, and chemical energy to synthesize the compounds needed by their cells. Living cells remain organized and functioning properly only through a continual supply of energy. But only specific forms of energy can be used. Supplying a plant with energy by holding it in a flame will not prolong its life. On the other hand, a green plant is able to absorb radiant energy from the sun, the most abundant source of energy for life on the earth. Plants use this energy first to form glucose and then to make other carbohydrates, as well as lipids and proteins. Unlike plants, animals cannot directly use the sun's energy to synthesize new compounds. They must eat plants or other animals to get carbohydrates, fats, and proteins and the chemical energy stored in them ([Figure 20.2 \"Some Energy Transformations in Living Systems\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-f02)). Once digested and transported to the cells, the nutrient molecules can be used in either of two ways: as building blocks for making new cell parts or repairing old ones or "burned" for energy.
 
-``````````{figure} /images/section_23/3de9fd7a4f28ef88a07a40ff576c6190.jpg
+``````````{figure} /images/section_23/3de9fd7a4f28ef88a07a40ff576c6190.avif
 :alt: Chemical illustration: Figure 20.2 Some Energy Transformations in Living Systems
 :name: src-gob-ch20-f02
 
@@ -58,21 +58,21 @@ Like the combustion of the common fuels we burn in our homes and cars (wood, coa
 
 Adenosine triphosphate (ATP), a nucleotide composed of adenine, ribose, and three phosphate groups, is perhaps the most important of the so-called energy-rich compounds in a cell. Its concentration in the cell varies from 0.5 to 2.5 mg/mL of cell fluid.
 
-``````````{figure} /images/section_23/03076926604ba6ecfd57fce0256d09c9.jpg
+``````````{figure} /images/section_23/03076926604ba6ecfd57fce0256d09c9.avif
 :alt: Chemical illustration: Adenosine triphosphate (ATP), a nucleotide composed of adenine, ribose, and three phosphate groups, is perhaps the most important of the so-called energy-rich compounds in a cell. Its concentration in the cell varies from 0.5 to 2.5 mg/mL of cell fluid.
 
 ``````````
 
 *Energy-rich compounds* are substances having particular structural features that lead to a release of energy after hydrolysis. As a result, these compounds are able to supply energy for biochemical processes that require energy. The structural feature important in ATP is the phosphoric acid anhydride, or pyrophosphate, linkage:
 
-``````````{figure} /images/section_23/15a5ba83f9e7abdbcffc152f25085678.jpg
+``````````{figure} /images/section_23/15a5ba83f9e7abdbcffc152f25085678.avif
 :alt: Chemical illustration: Energy-rich compounds are substances having particular structural features that lead to a release of energy after hydrolysis. As a result, these compounds are able to supply energy for biochemical processes that require energy. The structural feature important in ATP is the phosphoric acid anhydride, or pyrophosphate, linkage:
 
 ``````````
 
 The pyrophosphate bond, symbolized by a squiggle (~), is hydrolyzed when ATP is converted to adenosine diphosphate (ADP). In this hydrolysis reaction, the products contain less energy than the reactants; there is a release of energy (\> 7 kcal/mol). One reason for the amount of energy released is that hydrolysis relieves the electron-electron repulsions experienced by the negatively charged phosphate groups when they are bonded to each other ([Figure 20.3 \"Hydrolysis of ATP to Form ADP\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s01-f01)).
 
-``````````{figure} /images/section_23/7129ad4acf8ba59772ab4d1faac5783f.jpg
+``````````{figure} /images/section_23/7129ad4acf8ba59772ab4d1faac5783f.avif
 :alt: Chemical illustration: Figure 20.3 Hydrolysis of ATP to Form ADP
 :name: src-gob-ch20-s01-f01
 
@@ -108,7 +108,7 @@ Table 20.1 Energy Released by Hydrolysis of Some Phosphate Compounds
 
 - - acyl phosphate
 
-    ``````````{figure} /images/section_23/9f0d971905afd16b60c26544a3454b28.jpg
+    ``````````{figure} /images/section_23/9f0d971905afd16b60c26544a3454b28.avif
     :alt: Chemical illustration: acyl phosphate
     
     
@@ -120,7 +120,7 @@ Table 20.1 Energy Released by Hydrolysis of Some Phosphate Compounds
 
 - - acyl phosphate
 
-    ``````````{figure} /images/section_23/9f0d971905afd16b60c26544a3454b28.jpg
+    ``````````{figure} /images/section_23/9f0d971905afd16b60c26544a3454b28.avif
     :alt: Chemical illustration: acyl phosphate
     
     
@@ -132,7 +132,7 @@ Table 20.1 Energy Released by Hydrolysis of Some Phosphate Compounds
 
 - - guanidine phosphates
 
-    ``````````{figure} /images/section_23/e950f7d59cbae1d47495a8e1c2d8a865.jpg
+    ``````````{figure} /images/section_23/e950f7d59cbae1d47495a8e1c2d8a865.avif
     :alt: Chemical illustration: guanidine phosphates
     
     
@@ -144,7 +144,7 @@ Table 20.1 Energy Released by Hydrolysis of Some Phosphate Compounds
 
 - - guanidine phosphates
 
-    ``````````{figure} /images/section_23/e950f7d59cbae1d47495a8e1c2d8a865.jpg
+    ``````````{figure} /images/section_23/e950f7d59cbae1d47495a8e1c2d8a865.avif
     :alt: Chemical illustration: guanidine phosphates
     
     
@@ -156,7 +156,7 @@ Table 20.1 Energy Released by Hydrolysis of Some Phosphate Compounds
 
 - - pyrophosphates
 
-    ``````````{figure} /images/section_23/eb8d1ea5d5116db1d6a35860fa0d70cb.jpg
+    ``````````{figure} /images/section_23/eb8d1ea5d5116db1d6a35860fa0d70cb.avif
     :alt: Chemical illustration: pyrophosphates
     
     
@@ -168,7 +168,7 @@ Table 20.1 Energy Released by Hydrolysis of Some Phosphate Compounds
 
 - - pyrophosphates
 
-    ``````````{figure} /images/section_23/eb8d1ea5d5116db1d6a35860fa0d70cb.jpg
+    ``````````{figure} /images/section_23/eb8d1ea5d5116db1d6a35860fa0d70cb.avif
     :alt: Chemical illustration: pyrophosphates
     
     
@@ -180,7 +180,7 @@ Table 20.1 Energy Released by Hydrolysis of Some Phosphate Compounds
 
 - - pyrophosphates
 
-    ``````````{figure} /images/section_23/eb8d1ea5d5116db1d6a35860fa0d70cb.jpg
+    ``````````{figure} /images/section_23/eb8d1ea5d5116db1d6a35860fa0d70cb.avif
     :alt: Chemical illustration: pyrophosphates
     
     
@@ -192,7 +192,7 @@ Table 20.1 Energy Released by Hydrolysis of Some Phosphate Compounds
 
 - - pyrophosphates
 
-    ``````````{figure} /images/section_23/eb8d1ea5d5116db1d6a35860fa0d70cb.jpg
+    ``````````{figure} /images/section_23/eb8d1ea5d5116db1d6a35860fa0d70cb.avif
     :alt: Chemical illustration: pyrophosphates
     
     
@@ -204,7 +204,7 @@ Table 20.1 Energy Released by Hydrolysis of Some Phosphate Compounds
 
 - - sugar phosphates
 
-    ``````````{figure} /images/section_23/f59ceb2aea5b678e834caf8dc94a71a7.jpg
+    ``````````{figure} /images/section_23/f59ceb2aea5b678e834caf8dc94a71a7.avif
     :alt: Chemical illustration: sugar phosphates
     
     
@@ -216,7 +216,7 @@ Table 20.1 Energy Released by Hydrolysis of Some Phosphate Compounds
 
 - - sugar phosphates
 
-    ``````````{figure} /images/section_23/f59ceb2aea5b678e834caf8dc94a71a7.jpg
+    ``````````{figure} /images/section_23/f59ceb2aea5b678e834caf8dc94a71a7.avif
     :alt: Chemical illustration: sugar phosphates
     
     
@@ -228,7 +228,7 @@ Table 20.1 Energy Released by Hydrolysis of Some Phosphate Compounds
 
 - - sugar phosphates
 
-    ``````````{figure} /images/section_23/f59ceb2aea5b678e834caf8dc94a71a7.jpg
+    ``````````{figure} /images/section_23/f59ceb2aea5b678e834caf8dc94a71a7.avif
     :alt: Chemical illustration: sugar phosphates
     
     
@@ -240,7 +240,7 @@ Table 20.1 Energy Released by Hydrolysis of Some Phosphate Compounds
 
 - - sugar phosphates
 
-    ``````````{figure} /images/section_23/f59ceb2aea5b678e834caf8dc94a71a7.jpg
+    ``````````{figure} /images/section_23/f59ceb2aea5b678e834caf8dc94a71a7.avif
     :alt: Chemical illustration: sugar phosphates
     
     
@@ -252,7 +252,7 @@ Table 20.1 Energy Released by Hydrolysis of Some Phosphate Compounds
 
 - - sugar phosphates
 
-    ``````````{figure} /images/section_23/f59ceb2aea5b678e834caf8dc94a71a7.jpg
+    ``````````{figure} /images/section_23/f59ceb2aea5b678e834caf8dc94a71a7.avif
     :alt: Chemical illustration: sugar phosphates
     
     
@@ -324,7 +324,7 @@ We have said that animals obtain chemical energy from the food---carbohydrates, 
 
 In stage II, these monomer units (or building blocks) are further broken down through different reaction pathways, one of which produces ATP, to form a common end product that can then be used in stage III to produce even more ATP. In this chapter, we will look at each stage of catabolism---as an overview and in detail.
 
-``````````{figure} /images/section_23/36d48abe4ab659b4d9b376a61fa64605.jpg
+``````````{figure} /images/section_23/36d48abe4ab659b4d9b376a61fa64605.avif
 :alt: Chemical illustration: Figure 20.4 Energy Conversions
 :name: src-gob-ch20-s02-f01
 
@@ -337,7 +337,7 @@ The conversion of food into cellular energy (as ATP) occurs in three stages.
 
 Carbohydrate digestion begins in the mouth ([Figure 20.5 \"The Principal Events and Sites of Carbohydrate Digestion\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s02-s01-f01)), where salivary α-amylase attacks the α-glycosidic linkages in starch, the main carbohydrate ingested by humans. Cleavage of the glycosidic linkages produces a mixture of dextrins, maltose, and glucose. (For more information about carbohydrates, see [Chapter 16 \"Carbohydrates\"](/chapters/ch-16-carbohydrates.md#src-gob-ch16).) The α-amylase mixed into the food remains active as the food passes through the esophagus, but it is rapidly inactivated in the acidic environment of the stomach.
 
-``````````{figure} /images/section_23/37c9abefb172b2bf45f1be8f837a6f6f.jpg
+``````````{figure} /images/section_23/37c9abefb172b2bf45f1be8f837a6f6f.avif
 :alt: Chemical illustration: Figure 20.5 The Principal Events and Sites of Carbohydrate Digestion
 :name: src-gob-ch20-s02-s01-f01
 
@@ -356,7 +356,7 @@ The pain of a gastric ulcer is at least partially due to irritation of the ulcer
 
 ````````````
 
-``````````{figure} /images/section_23/e31e40f59c3f141cd3aab1fe2757a4db.jpg
+``````````{figure} /images/section_23/e31e40f59c3f141cd3aab1fe2757a4db.avif
 :alt: Chemical illustration: Figure 20.6 The Principal Events and Sites of Protein Digestion
 :name: src-gob-ch20-s02-s02-f01
 
@@ -367,7 +367,7 @@ The hydrochloric acid (HCl) in gastric juice is secreted by glands in the stomac
 
 Protein digestion is completed in the small intestine. Pancreatic juice, carried from the pancreas via the pancreatic duct, contains inactive enzymes such as trypsinogen and chymotrypsinogen. They are activated in the small intestine as follows ([Figure 20.7 \"Activation of Some Pancreatic Enzymes in the Small Intestine\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s02-s02-f02)): The intestinal mucosal cells secrete the proteolytic enzyme enteropeptidase, which converts trypsinogen to trypsin; trypsin then activates chymotrypsinogen to chymotrypsin (and also completes the activation of trypsinogen). Both of these active enzymes catalyze the hydrolysis of peptide bonds in protein chains. Chymotrypsin preferentially attacks peptide bonds involving the carboxyl groups of the aromatic amino acids (phenylalanine, tryptophan, and tyrosine). Trypsin attacks peptide bonds involving the carboxyl groups of the basic amino acids (lysine and arginine). Pancreatic juice also contains procarboxypeptidase, which is cleaved by trypsin to carboxypeptidase. The latter is an enzyme that catalyzes the hydrolysis of peptide linkages at the free carboxyl end of the peptide chain, resulting in the stepwise liberation of free amino acids from the carboxyl end of the polypeptide.
 
-``````````{figure} /images/section_23/1bc62c4710798ee463be7f6501d96d7d.jpg
+``````````{figure} /images/section_23/1bc62c4710798ee463be7f6501d96d7d.avif
 :alt: Chemical illustration: Figure 20.7 Activation of Some Pancreatic Enzymes in the Small Intestine
 :name: src-gob-ch20-s02-s02-f02
 
@@ -376,7 +376,7 @@ Protein digestion is completed in the small intestine. Pancreatic juice, carried
 
 Aminopeptidases in the intestinal juice remove amino acids from the N-terminal end of peptides and proteins possessing a free amino group. [Figure 20.8 \"Hydrolysis of a Peptide by Several Peptidases\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s02-s02-f03) illustrates the specificity of these protein-digesting enzymes. The amino acids that are released by protein digestion are absorbed across the intestinal wall into the circulatory system, where they can be used for protein synthesis.
 
-``````````{figure} /images/section_23/113db12a488ee98cb0add4aef752975c.jpg
+``````````{figure} /images/section_23/113db12a488ee98cb0add4aef752975c.avif
 :alt: Chemical illustration: Figure 20.8 Hydrolysis of a Peptide by Several Peptidases
 :name: src-gob-ch20-s02-s02-f03
 
@@ -389,7 +389,7 @@ This diagram illustrates where in a peptide the different peptidases we have dis
 
 Lipid digestion begins in the upper portion of the small intestine ([Figure 20.9 \"The Principal Events and Sites of Lipid (Primarily Triglyceride) Digestion\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s02-s03-f01)). A hormone secreted in this region stimulates the gallbladder to discharge bile into the duodenum. The principal constituents of bile are the bile salts, which emulsify large, water-insoluble lipid droplets, disrupting some of the hydrophobic interactions holding the lipid molecules together and suspending the resulting smaller globules (micelles) in the aqueous digestive medium. (For more information on bile salts, see [Chapter 17 \"Lipids\"](/chapters/ch-17-lipids.md#src-gob-ch17), [Section 17.4 \"Steroids\"](/chapters/ch-17-lipids.md#src-gob-ch17-s04).) These changes greatly increase the surface area of the lipid particles, allowing for more intimate contact with the lipases and thus rapid digestion of the fats. Another hormone promotes the secretion of pancreatic juice, which contains these enzymes.
 
-``````````{figure} /images/section_23/8c94967892d08609adc14232c07b090d.jpg
+``````````{figure} /images/section_23/8c94967892d08609adc14232c07b090d.avif
 :alt: Chemical illustration: Figure 20.9 The Principal Events and Sites of Lipid (Primarily Triglyceride) Digestion
 :name: src-gob-ch20-s02-s03-f01
 
@@ -398,7 +398,7 @@ Lipid digestion begins in the upper portion of the small intestine ([Figure 20.9
 
 The lipases in pancreatic juice catalyze the digestion of triglycerides first to diglycerides and then to 2‑monoglycerides and fatty acids:
 
-``````````{figure} /images/section_23/bce8c4818e299859bfbc692424bccd34.jpg
+``````````{figure} /images/section_23/bce8c4818e299859bfbc692424bccd34.avif
 :alt: Chemical illustration: The lipases in pancreatic juice catalyze the digestion of triglycerides first to diglycerides and then to 2‑monoglycerides and fatty acids:
 
 ``````````
@@ -517,14 +517,14 @@ A metabolic pathway[^chem-7] is a series of biochemical reactions by which an or
 
 Acetyl-CoA is shown in [Figure 20.10 \"The Structure of Acetyl-Coenzyme A (Acetyl-CoA)\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s03-f01). The acetyl unit, derived (as we will see) from the breakdown of carbohydrates, lipids, and proteins, is attached to coenzyme A, making the acetyl unit more reactive. Acetyl-CoA is used in a myriad of biochemical pathways. For example, it may be used as the starting material for the biosynthesis of lipids (such as triglycerides, phospholipids, or cholesterol and other steroids). Most importantly for energy generation, it may enter the citric acid cycle and be oxidized to produce energy, if energy is needed and oxygen is available. The various fates or uses of acetyl-CoA are summarized in [Figure 20.11 \"Cell Chemistry\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s03-f02).
 
-``````````{figure} /images/section_23/ba7dd80de068483ccd0dbcc990793969.jpg
+``````````{figure} /images/section_23/ba7dd80de068483ccd0dbcc990793969.avif
 :alt: Chemical illustration: Figure 20.10 The Structure of Acetyl-Coenzyme A (Acetyl-CoA)
 :name: src-gob-ch20-s03-f01
 
 **Figure 20.10 The Structure of Acetyl-Coenzyme A (Acetyl-CoA)**
 ``````````
 
-``````````{figure} /images/section_23/0e0ecf26d24b0a47af0f9240ab119776.jpg
+``````````{figure} /images/section_23/0e0ecf26d24b0a47af0f9240ab119776.avif
 :alt: Chemical illustration: Figure 20.11 Cell Chemistry
 :name: src-gob-ch20-s03-f02
 
@@ -570,7 +570,7 @@ The acetyl group enters a cyclic sequence of reactions known collectively as the
 
 At first glance, the citric acid cycle appears rather complex ([Figure 20.12 \"Reactions of the Citric Acid Cycle\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s04-s01-f01)). All the reactions, however, are familiar types in organic chemistry: hydration, oxidation, decarboxylation, and hydrolysis. Each reaction of the citric acid cycle is numbered, and in [Figure 20.12 \"Reactions of the Citric Acid Cycle\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s04-s01-f01), the two acetyl carbon atoms are highlighted in red. Each intermediate in the cycle is a carboxylic acid, existing as an anion at physiological pH. All the reactions occur within the mitochondria, which are small organelles within the cells of plants and animals. We will look more closely at the structure of mitochondria in [Section 20.5 \"Stage II of Carbohydrate Catabolism\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s05).
 
-``````````{figure} /images/section_23/dcae735d3a3e7e5fa5e6fde2b8b8a255.jpg
+``````````{figure} /images/section_23/dcae735d3a3e7e5fa5e6fde2b8b8a255.avif
 :alt: Chemical illustration: Figure 20.12 Reactions of the Citric Acid Cycle
 :name: src-gob-ch20-s04-s01-f01
 
@@ -589,7 +589,7 @@ The fourth step is another oxidative decarboxylation. This time α-ketoglutarate
 
 In the fifth reaction, the energy released by the hydrolysis of the high-energy thioester bond of succinyl-CoA is used to form guanosine triphosphate (GTP) from guanosine diphosphate (GDP) and inorganic phosphate in a reaction catalyzed by *succinyl-CoA synthetase*. This step is the only reaction in the citric acid cycle that directly forms a high-energy phosphate compound. GTP can readily transfer its terminal phosphate group to adenosine diphosphate (ADP) to generate ATP in the presence of *nucleoside diphosphokinase*.
 
-``````````{figure} /images/section_23/0bf3eb39508bb78cd7b423f99b8d9118.jpg
+``````````{figure} /images/section_23/0bf3eb39508bb78cd7b423f99b8d9118.avif
 :alt: Chemical illustration: In the fifth reaction, the energy released by the hydrolysis of the high-energy thioester bond of succinyl-CoA is used to form guanosine triphosphate (GTP) from guanosine diphosphate (GDP) and inorganic phosphate in a reaction catalyzed by succinyl-CoA synthetase . This step is the only reaction in the citric acid cycle that directly forms a high-e
 
 ``````````
@@ -606,7 +606,7 @@ Respiration can be defined as the process by which cells oxidize organic molecul
 
 All the enzymes and coenzymes for the citric acid cycle, the reoxidation of NADH and FADH<sub>2,</sub> and the production of ATP are located in the mitochondria[^chem-9], which are small, oval organelles with double membranes, often referred to as the "power plants" of the cell ([Figure 20.13 \"Respiration\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s04-s02-f01)). A cell may contain 100--5,000 mitochondria, depending on its function, and the mitochondria can reproduce themselves if the energy requirements of the cell increase.
 
-``````````{figure} /images/section_23/d3fb2474f7e03c83a7cea3550f658a7a.jpg
+``````````{figure} /images/section_23/d3fb2474f7e03c83a7cea3550f658a7a.avif
 :alt: Chemical illustration: Figure 20.13 Respiration
 :name: src-gob-ch20-s04-s02-f01
 
@@ -621,7 +621,7 @@ Cellular respiration occurs in the mitochondria.
 
 [Figure 20.14 \"The Mitochondrial Electron Transport Chain and ATP Synthase\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s04-s03-f01) illustrates the organization of the electron transport chain. The components of the chain are organized into four complexes designated I, II, III, and IV. Each complex contains several enzymes, other proteins, and metal ions. The metal ions can be reduced and then oxidized repeatedly as electrons are passed from one component to the next. Recall from [Chapter 5 \"Introduction to Chemical Reactions\"](/chapters/ch-05-introduction-to-chemical-react.md#src-gob-ch05), [Section 5.5 \"Oxidation-Reduction (Redox) Reactions\"](/chapters/ch-05-introduction-to-chemical-react.md#src-gob-ch05-s05), that a compound is reduced when it gains electrons or hydrogen atoms and is oxidized when it loses electrons or hydrogen atoms.
 
-``````````{figure} /images/section_23/9cf7ff37cf74712410a9f4e1d1a82dcd.jpg
+``````````{figure} /images/section_23/9cf7ff37cf74712410a9f4e1d1a82dcd.avif
 :alt: Chemical illustration: Figure 20.14 The Mitochondrial Electron Transport Chain and ATP Synthase
 :name: src-gob-ch20-s04-s03-f01
 
@@ -636,14 +636,14 @@ Electrons can enter the electron transport chain through either complex I or II.
 
 *Oxidation half-reaction*:
 
-``````````{figure} /images/section_23/4bf7835b27234f851d04bc02342e9b0e.jpg
+``````````{figure} /images/section_23/4bf7835b27234f851d04bc02342e9b0e.avif
 :alt: Chemical illustration: Oxidation half-reaction :
 
 ``````````
 
 *Reduction half-reaction*:
 
-``````````{figure} /images/section_23/4d0d704facad73f460278dc3989931f4.jpg
+``````````{figure} /images/section_23/4d0d704facad73f460278dc3989931f4.avif
 :alt: Chemical illustration: Reduction half-reaction :
 
 ``````````
@@ -654,14 +654,14 @@ In the oxidation half-reaction, two hydrogen (H<sup>+</sup>) ions and two electr
 
 *Oxidation half-reaction*:
 
-``````````{figure} /images/section_23/69af5b389423b6f9c8d7029688cd1946.jpg
+``````````{figure} /images/section_23/69af5b389423b6f9c8d7029688cd1946.avif
 :alt: Chemical illustration: Oxidation half-reaction :
 
 ``````````
 
 *Reduction half-reaction*:
 
-``````````{figure} /images/section_23/3f7f827af955b769c9ccb03aea137e39.jpg
+``````````{figure} /images/section_23/3f7f827af955b769c9ccb03aea137e39.avif
 :alt: Chemical illustration: Reduction half-reaction :
 
 ``````````
@@ -706,7 +706,7 @@ Coenzyme Q is also called *ubiquinone* because it is ubiquitous in living system
 
 *Reduction half-reaction*:
 
-``````````{figure} /images/section_23/b1d3800c86e72bb7ba5b8a7b01bef04f.jpg
+``````````{figure} /images/section_23/b1d3800c86e72bb7ba5b8a7b01bef04f.avif
 :alt: Chemical illustration: Reduction half-reaction :
 
 ``````````
@@ -723,7 +723,7 @@ Complexes III and IV include several iron-containing proteins known as cytochrom
 
 O<sub>2</sub> + 4H<sup>+</sup> + 4e<sup>−</sup> → 2H<sub>2</sub>O
 
-``````````{figure} /images/section_23/1149ffae9d7cfcf60dcd323c5fda44fc.jpg
+``````````{figure} /images/section_23/1149ffae9d7cfcf60dcd323c5fda44fc.avif
 :alt: Chemical illustration: Figure 20.15 An Iron Porphyrin
 :name: src-gob-ch20-s04-s03-f02
 
@@ -885,7 +885,7 @@ In stage II of catabolism, the metabolic pathway known as glycolysis[^chem-13] c
 
 The 10 reactions of glycolysis, summarized in [Figure 20.16 \"Glycolysis\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s05-s01-f01), can be divided into two phases. In the first 5 reactions---phase I---glucose is broken down into two molecules of glyceraldehyde 3-phosphate. In the last five reactions---phase II---each glyceraldehyde 3-phosphate is converted into pyruvate, and ATP is generated. Notice that all the intermediates in glycolysis are phosphorylated and contain either six or three carbon atoms.
 
-``````````{figure} /images/section_23/a93306107be86487895e20f0a35417b5.jpg
+``````````{figure} /images/section_23/a93306107be86487895e20f0a35417b5.avif
 :alt: Chemical illustration: Figure 20.16 Glycolysis
 :name: src-gob-ch20-s05-s01-f01
 
@@ -941,7 +941,7 @@ In Type 1 diabetes, insulin-producing cells of the pancreas are destroyed by the
 
 Those who require medication may use oral antidiabetic drugs that stimulate the islet cells to secrete insulin. First-generation antidiabetic drugs stimulated the release of insulin. Newer second-generation drugs, such as glyburide, do as well, but they also increase the sensitivity of cell receptors to insulin. Some individuals with Type 2 diabetes do not produce enough insulin and thus do not respond to these oral medications; they must use insulin. In both Type 1 and Type 2 diabetes, the blood sugar level must be carefully monitored and adjustments made in diet or medication to keep the level as normal as possible (70--120 mg/dL).
 
-``````````{figure} /images/section_23/ec7cb78be625a2e3d4ca6e2ef53660fb.jpg
+``````````{figure} /images/section_23/ec7cb78be625a2e3d4ca6e2ef53660fb.avif
 :alt: Chemical illustration: Those who require medication may use oral antidiabetic drugs that stimulate the islet cells to secrete insulin. First-generation antidiabetic drugs stimulated the release of insulin. Newer second-generation drugs, such as glyburide, do as well, but they also increase the sensitivity of cell receptors to insulin. Some individuals with Type 2 diabete
 
 ``````````
@@ -952,7 +952,7 @@ Those who require medication may use oral antidiabetic drugs that stimulate the 
 
 The presence or absence of oxygen determines the fates of the pyruvate and the NADH produced in glycolysis. When plenty of oxygen is available, pyruvate is completely oxidized to carbon dioxide, with the release of much greater amounts of ATP through the combined actions of the citric acid cycle, the electron transport chain, and oxidative phosphorylation. (For more information about oxidative phosphorylation, see [Section 20.4 \"Stage III of Catabolism\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s04).) However, in the absence of oxygen (that is, under anaerobic conditions), the fate of pyruvate is different in different organisms. In vertebrates, pyruvate is converted to lactate, while other organisms, such as yeast, convert pyruvate to ethanol and carbon dioxide. These possible fates of pyruvate are summarized in [Figure 20.17 \"Metabolic Fates of Pyruvate\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s05-s02-f01). The conversion to lactate or ethanol under anaerobic conditions allows for the reoxidation of NADH to NAD<sup>+</sup> in the absence of oxygen.
 
-``````````{figure} /images/section_23/2a9121eb387ad7a1eaa171cd199e09f9.jpg
+``````````{figure} /images/section_23/2a9121eb387ad7a1eaa171cd199e09f9.avif
 :alt: Chemical illustration: Figure 20.17 Metabolic Fates of Pyruvate
 :name: src-gob-ch20-s05-s02-f01
 
@@ -1159,7 +1159,7 @@ Like glucose, the fatty acids released in the digestion of triglycerides and oth
 
 Fatty acid oxidation is initiated on the outer mitochondrial membrane. There the fatty acids, which like carbohydrates are relatively inert, must first be activated by conversion to an energy-rich fatty acid derivative of coenzyme A called *fatty acyl-coenzyme A* (CoA). The activation is catalyzed by *acyl-CoA synthetase*. For each molecule of fatty acid activated, one molecule of coenzyme A and one molecule of adenosine triphosphate (ATP) are used, equaling a net utilization of the two high-energy bonds in one ATP molecule (which is therefore converted to adenosine monophosphate \[AMP\] rather than adenosine diphosphate \[ADP\]):
 
-``````````{figure} /images/section_23/da550bb9286afbf50859498a5965bda0.jpg
+``````````{figure} /images/section_23/da550bb9286afbf50859498a5965bda0.avif
 :alt: Chemical illustration: Fatty acid oxidation is initiated on the outer mitochondrial membrane. There the fatty acids, which like carbohydrates are relatively inert, must first be activated by conversion to an energy-rich fatty acid derivative of coenzyme A called fatty acyl-coenzyme A (CoA). The activation is catalyzed by acyl-CoA synthetase . For each molecule of fatty a
 
 ``````````
@@ -1170,7 +1170,7 @@ The fatty acyl-CoA diffuses to the inner mitochondrial membrane, where it combin
 
 Further oxidation of the fatty acyl-CoA occurs in the mitochondrial matrix via a sequence of four reactions known collectively as β-oxidation[^chem-15] because the β-carbon undergoes successive oxidations in the progressive removal of two carbon atoms from the carboxyl end of the fatty acyl-CoA ([Figure 20.18 \"Fatty Acid Oxidation\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s06-s01-f01)).
 
-``````````{figure} /images/section_23/dffe79ed4c0fd085f6bd1b0dc928c941.jpg
+``````````{figure} /images/section_23/dffe79ed4c0fd085f6bd1b0dc928c941.avif
 :alt: Chemical illustration: Figure 20.18 Fatty Acid Oxidation
 :name: src-gob-ch20-s06-s01-f01
 
@@ -1195,7 +1195,7 @@ The final reaction is cleavage of the β-ketoacyl-CoA by a molecule of coenzyme 
 
 The shortened fatty acyl-CoA is then degraded by repetitions of these four steps, each time releasing a molecule of acetyl-CoA. The overall equation for the β-oxidation of palmitoyl-CoA (16 carbon atoms) is as follows:
 
-``````````{figure} /images/section_23/9f7995938be976bccfb5d2903953c19e.jpg
+``````````{figure} /images/section_23/9f7995938be976bccfb5d2903953c19e.avif
 :alt: Chemical illustration: The shortened fatty acyl-CoA is then degraded by repetitions of these four steps, each time releasing a molecule of acetyl-CoA. The overall equation for the β-oxidation of palmitoyl-CoA (16 carbon atoms) is as follows:
 
 ``````````
@@ -1212,7 +1212,7 @@ The fate of the acetyl-CoA obtained from fatty acid oxidation depends on the nee
 
 In the liver, most of the acetyl-CoA obtained from fatty acid oxidation is oxidized by the citric acid cycle. However, some of the acetyl-CoA is used to synthesize a group of compounds known as *ketone bodies*: acetoacetate, β-hydroxybutyrate, and acetone. Two acetyl-CoA molecules combine, in a reversal of the final step of β-oxidation, to produce acetoacetyl-CoA. The acetoacetyl-CoA reacts with another molecule of acetyl-CoA and water to form β-hydroxy-β-methylglutaryl-CoA, which is then cleaved to acetoacetate and acetyl-CoA. Most of the acetoacetate is reduced to β-hydroxybutyrate, while a small amount is decarboxylated to carbon dioxide and acetone.
 
-``````````{figure} /images/section_23/4e8c91332ab73460c6e7bbc425cee585.jpg
+``````````{figure} /images/section_23/4e8c91332ab73460c6e7bbc425cee585.avif
 :alt: Chemical illustration: In the liver, most of the acetyl-CoA obtained from fatty acid oxidation is oxidized by the citric acid cycle. However, some of the acetyl-CoA is used to synthesize a group of compounds known as ketone bodies : acetoacetate, β-hydroxybutyrate, and acetone. Two acetyl-CoA molecules combine, in a reversal of the final step of β-oxidation, to produce a
 
 ``````````
@@ -1279,7 +1279,7 @@ The oxidation of fatty acids produces large quantities of water. This water sust
 
 1.  They react with CoA to form fatty acyl-CoA molecules.
 
-2.  ``````````{figure} /images/section_23/55c454831ef7026f73e0f9d1eb44c19e.jpg
+2.  ``````````{figure} /images/section_23/55c454831ef7026f73e0f9d1eb44c19e.avif
     :alt: Chemical illustration: They react with CoA to form fatty acyl-CoA molecules.
     
     
@@ -1297,19 +1297,19 @@ The oxidation of fatty acids produces large quantities of water. This water sust
 
 1.  For each reaction found in β-oxidation, identify the enzyme that catalyzes the reaction and classify the reaction as oxidation-reduction, hydration, or cleavage.
 
-    1.  ``````````{figure} /images/section_23/c6523c0e3653947af1e9d35293071b38.jpg
+    1.  ``````````{figure} /images/section_23/c6523c0e3653947af1e9d35293071b38.avif
         :alt: Chemical illustration: For each reaction found in β-oxidation, identify the enzyme that catalyzes the reaction and classify the reaction as oxidation-reduction, hydration, or cleavage.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_23/503f794194ba8a7288eb9bbb153a27fb.jpg
+    2.  ``````````{figure} /images/section_23/503f794194ba8a7288eb9bbb153a27fb.avif
         :alt: Chemical illustration: For each reaction found in β-oxidation, identify the enzyme that catalyzes the reaction and classify the reaction as oxidation-reduction, hydration, or cleavage.
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_23/b5c22c434431b7d22b9717bcf4ace186.jpg
+    3.  ``````````{figure} /images/section_23/b5c22c434431b7d22b9717bcf4ace186.avif
         :alt: Chemical illustration: For each reaction found in β-oxidation, identify the enzyme that catalyzes the reaction and classify the reaction as oxidation-reduction, hydration, or cleavage.
         
         
@@ -1375,7 +1375,7 @@ The liver is the principal site of amino acid metabolism, but other tissues, suc
 
 Transamination[^chem-16] is an exchange of functional groups between any amino acid (except lysine, proline, and threonine) and an α-keto acid. The amino group is usually transferred to the keto carbon atom of pyruvate, oxaloacetate, or α-ketoglutarate, converting the α-keto acid to alanine, aspartate, or glutamate, respectively. Transamination reactions are catalyzed by specific transaminases (also called aminotransferases), which require pyridoxal phosphate as a coenzyme. (For more information about coenzymes, see [Chapter 18 \"Amino Acids, Proteins, and Enzymes\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18), [Section 18.9 \"Enzyme Cofactors and Vitamins\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s09).)
 
-``````````{figure} /images/section_23/86f209c34d53a690f43da91648e30af5.jpg
+``````````{figure} /images/section_23/86f209c34d53a690f43da91648e30af5.avif
 :alt: Chemical illustration: Transamination An exchange of functional groups between any amino acid and an α-keto acid. is an exchange of functional groups between any amino acid (except lysine, proline, and threonine) and an α-keto acid. The amino group is usually transferred to the keto carbon atom of pyruvate, oxaloacetate, or α-ketoglutarate, converting the α-keto acid to 
 
 ``````````
@@ -1388,7 +1388,7 @@ In an α-keto acid, the carbonyl or keto group is located on the carbon atom adj
 
 ````````````
 
-``````````{figure} /images/section_23/974153c1d34779bf7a3832c593ddf42f.jpg
+``````````{figure} /images/section_23/974153c1d34779bf7a3832c593ddf42f.avif
 :alt: Chemical illustration: Figure 20.19 Two Transamination Reactions
 :name: src-gob-ch20-s07-s01-f01
 
@@ -1401,14 +1401,14 @@ In both reactions, the final acceptor of the amino group is α-ketoglutarate, an
 
 In the breakdown of amino acids for energy, the final acceptor of the α-amino group is α-ketoglutarate, forming glutamate. Glutamate can then undergo oxidative deamination[^chem-17], in which it loses its amino group as an ammonium (NH<sub>4</sub><sup>+</sup>) ion and is oxidized back to α-ketoglutarate (ready to accept another amino group):
 
-``````````{figure} /images/section_23/d7aa7ea255320122f55c1ef0ad3a9c97.jpg
+``````````{figure} /images/section_23/d7aa7ea255320122f55c1ef0ad3a9c97.avif
 :alt: Chemical illustration: In the breakdown of amino acids for energy, the final acceptor of the α-amino group is α-ketoglutarate, forming glutamate. Glutamate can then undergo oxidative deamination A reaction in which glutamate loses its amino group as an ammonium ion and is oxidized back to α-ketoglutarate. , in which it loses its amino group as an ammonium (NH 4 + ) ion a
 
 ``````````
 
 This reaction occurs primarily in liver mitochondria. Most of the NH<sub>4</sub><sup>+</sup> ion formed by oxidative deamination of glutamate is converted to urea and excreted in the urine in a series of reactions known as the urea cycle.
 
-``````````{figure} /images/section_23/8b294f75a9f24cc481baa736c1ec3203.jpg
+``````````{figure} /images/section_23/8b294f75a9f24cc481baa736c1ec3203.avif
 :alt: Chemical illustration: This reaction occurs primarily in liver mitochondria. Most of the NH 4 + ion formed by oxidative deamination of glutamate is converted to urea and excreted in the urine in a series of reactions known as the urea cycle.
 
 ``````````
@@ -1421,7 +1421,7 @@ Any amino acid can be converted into an intermediate of the citric acid cycle. O
 
 Those amino acids that can form any of the intermediates of carbohydrate metabolism can subsequently be converted to glucose via a metabolic pathway known as gluconeogenesis. These amino acids are called glucogenic amino acids[^chem-18]. Amino acids that are converted to acetoacetyl-CoA or acetyl-CoA, which can be used for the synthesis of ketone bodies but not glucose, are called ketogenic amino acids[^chem-19]. Some amino acids fall into both categories. Leucine and lysine are the only amino acids that are exclusively ketogenic. [Figure 20.20 \"Fates of the Carbon Skeletons of Amino Acids\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s07-s03-f01) summarizes the ultimate fates of the carbon skeletons of the 20 amino acids.
 
-``````````{figure} /images/section_23/f6d01449ff4004e7f0a44e104a7a71e5.jpg
+``````````{figure} /images/section_23/f6d01449ff4004e7f0a44e104a7a71e5.avif
 :alt: Chemical illustration: Figure 20.20 Fates of the Carbon Skeletons of Amino Acids
 :name: src-gob-ch20-s07-s03-f01
 
@@ -1454,7 +1454,7 @@ Credit: QuadriviumPress; [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/
 
 ### Answers
 
-1.  1.  ``````````{figure} /images/section_23/c04403c157f2b8267458da65ea8f1e65.jpg
+1.  1.  ``````````{figure} /images/section_23/c04403c157f2b8267458da65ea8f1e65.avif
         :alt: Chemical illustration: Chapter 20: Energy Metabolism
         
         
@@ -1493,7 +1493,7 @@ Credit: QuadriviumPress; [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/
 
 ### Answers
 
-1.  ``````````{figure} /images/section_23/6f40d5fe2d6bf2968a184d396baa07a4.jpg
+1.  ``````````{figure} /images/section_23/6f40d5fe2d6bf2968a184d396baa07a4.avif
     :alt: Chemical illustration: Determine if each amino acid is glucogenic, ketogenic, or both.
     
     
@@ -1592,7 +1592,7 @@ The first step in amino acid catabolism is separation of the amino group from th
 
 6.  
 
-7.  ``````````{figure} /images/section_23/112ef59a1e0ae68d48f5898d6a28d2b8.jpg
+7.  ``````````{figure} /images/section_23/112ef59a1e0ae68d48f5898d6a28d2b8.avif
     :alt: Chemical illustration: Half of the label will be on the second carbon atom of oxaloacetate, while the other half will be on the third carbon atom.
     
     
@@ -1608,7 +1608,7 @@ The first step in amino acid catabolism is separation of the amino group from th
 
 12. 
 
-13. ``````````{figure} /images/section_23/124167c2513a1943be08254f16a5058a.jpg
+13. ``````````{figure} /images/section_23/124167c2513a1943be08254f16a5058a.avif
     :alt: Chemical illustration: FADH 2 is reoxidized back to FAD via the electron transport chain.
     
     

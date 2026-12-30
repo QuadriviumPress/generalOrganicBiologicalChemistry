@@ -47,7 +47,7 @@ Table 14.1 Selected Organic Functional Groups
 
   - R<sub>2</sub>C=CR<sub>2</sub>
 
-  - ``````````{figure} /images/section_17/ba65a60cebc7f5b56c0196b97a8faf04.jpg
+  - ``````````{figure} /images/section_17/ba65a60cebc7f5b56c0196b97a8faf04.avif
     :alt: Chemical illustration: Table 14.1 Selected Organic Functional Groups
     
     
@@ -77,13 +77,13 @@ Table 14.1 Selected Organic Functional Groups
 
 - - aldehyde
 
-  - ``````````{figure} /images/section_17/6edd11b9ad9b08fe020e2622891f4a5f.jpg
+  - ``````````{figure} /images/section_17/6edd11b9ad9b08fe020e2622891f4a5f.avif
     :alt: Chemical illustration: Table 14.1 Selected Organic Functional Groups
     
     
     ``````````
 
-  - ``````````{figure} /images/section_17/05915cbbe7f39cea621c1cc3e14c6f47.jpg
+  - ``````````{figure} /images/section_17/05915cbbe7f39cea621c1cc3e14c6f47.avif
     :alt: Chemical illustration: Table 14.1 Selected Organic Functional Groups
     
     
@@ -93,13 +93,13 @@ Table 14.1 Selected Organic Functional Groups
 
 - - ketone
 
-  - ``````````{figure} /images/section_17/ca175216dec283789054fea218b7f6c3.jpg
+  - ``````````{figure} /images/section_17/ca175216dec283789054fea218b7f6c3.avif
     :alt: Chemical illustration: Table 14.1 Selected Organic Functional Groups
     
     
     ``````````
 
-  - ``````````{figure} /images/section_17/4d28b4516f31978c40f6d2de8bbf3c37.jpg
+  - ``````````{figure} /images/section_17/4d28b4516f31978c40f6d2de8bbf3c37.avif
     :alt: Chemical illustration: Table 14.1 Selected Organic Functional Groups
     
     
@@ -109,13 +109,13 @@ Table 14.1 Selected Organic Functional Groups
 
 - - carboxylic acid
 
-  - ``````````{figure} /images/section_17/eb986810d5a353b5887ff8f9023caa0e.jpg
+  - ``````````{figure} /images/section_17/eb986810d5a353b5887ff8f9023caa0e.avif
     :alt: Chemical illustration: Table 14.1 Selected Organic Functional Groups
     
     
     ``````````
 
-  - ``````````{figure} /images/section_17/651a5e6e4014608f38132c82112717f3.jpg
+  - ``````````{figure} /images/section_17/651a5e6e4014608f38132c82112717f3.avif
     :alt: Chemical illustration: Table 14.1 Selected Organic Functional Groups
     
     
@@ -182,7 +182,7 @@ As we noted in [Chapter 4 \"Covalent Bonding and Simple Molecular Compounds\"](/
 
 Alcohols with one to four carbon atoms are frequently called by common names, in which the name of the alkyl group is followed by the word *alcohol*:
 
-``````````{figure} /images/section_17/274f1207c4cc471823594a45f6bab9e3.jpg
+``````````{figure} /images/section_17/274f1207c4cc471823594a45f6bab9e3.avif
 :alt: Chemical illustration: Alcohols with one to four carbon atoms are frequently called by common names, in which the name of the alkyl group is followed by the word alcohol :
 
 ``````````
@@ -195,7 +195,7 @@ According to the International Union of Pure and Applied Chemistry (IUPAC), alco
 
 [Figure 14.1 \"IUPAC Rules for Alcohols\"](/chapters/ch-14-organic-compounds-of-oxygen.md#src-gob-ch14-s02-s01-f01) shows some examples of the application of these rules.
 
-``````````{figure} /images/section_17/7139a93ee11dccfbed11a54823d3e555.jpg
+``````````{figure} /images/section_17/7139a93ee11dccfbed11a54823d3e555.avif
 :alt: Chemical illustration: Figure 14.1 IUPAC Rules for Alcohols
 :name: src-gob-ch14-s02-s01-f01
 
@@ -208,7 +208,7 @@ The names and structures of some alcohols demonstrate the use of IUPAC rules.
 
 Give the IUPAC name for each compound.
 
-1.  ``````````{figure} /images/section_17/862b9fc90a208eb2743cc24969a78bc4.jpg
+1.  ``````````{figure} /images/section_17/862b9fc90a208eb2743cc24969a78bc4.avif
     :alt: Chemical illustration: Give the IUPAC name for each compound.
     
     
@@ -220,7 +220,7 @@ Solution
 
 1.  Ten carbon atoms in the LCC make the compound a derivative of decane (rule 1), and the OH on the third carbon atom makes it a 3-decanol (rule 2).
 
-    ``````````{figure} /images/section_17/bfd14bfef010dce587a4ad2e18541aaf.jpg
+    ``````````{figure} /images/section_17/bfd14bfef010dce587a4ad2e18541aaf.avif
     :alt: Chemical illustration: Ten carbon atoms in the LCC make the compound a derivative of decane (rule 1), and the OH on the third carbon atom makes it a 3-decanol (rule 2).
     
     
@@ -230,7 +230,7 @@ Solution
 
 2.  Five carbon atoms in the LCC make the compound a derivative of pentane. Two OH groups on the first and fifth carbon atoms make the compound a diol and give the name 1,5-pentanediol (rule 3).
 
-    ``````````{figure} /images/section_17/cedab6e89cdf8f00c18914a2f19514e5.jpg
+    ``````````{figure} /images/section_17/cedab6e89cdf8f00c18914a2f19514e5.avif
     :alt: Chemical illustration: Five carbon atoms in the LCC make the compound a derivative of pentane. Two OH groups on the first and fifth carbon atoms make the compound a diol and give the name 1,5-pentanediol (rule 3).
     
     
@@ -242,7 +242,7 @@ Give the IUPAC name for each compound.
 
 1.   
 
-    ``````````{figure} /images/section_17/18da0ca810b55c395410e1d6308b28de.jpg
+    ``````````{figure} /images/section_17/18da0ca810b55c395410e1d6308b28de.avif
     :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
     
     
@@ -250,7 +250,7 @@ Give the IUPAC name for each compound.
 
 2.   
 
-    ``````````{figure} /images/section_17/9bd956bbb7cacc428218422a7a6478db.jpg
+    ``````````{figure} /images/section_17/9bd956bbb7cacc428218422a7a6478db.avif
     :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
     
     
@@ -269,7 +269,7 @@ Solution
 
     The 2 indicates that the OH group is attached to the second carbon atom.
 
-    ``````````{figure} /images/section_17/f6ee49edf61b98dffd7504b64e5bb631.jpg
+    ``````````{figure} /images/section_17/f6ee49edf61b98dffd7504b64e5bb631.avif
     :alt: Chemical illustration: The 2 indicates that the OH group is attached to the second carbon atom.
     
     
@@ -277,7 +277,7 @@ Solution
 
     Finally, we add enough hydrogen atoms to give each carbon atom four bonds.
 
-    ``````````{figure} /images/section_17/25fbcea9064171b103c4409aea4d9ca5.jpg
+    ``````````{figure} /images/section_17/25fbcea9064171b103c4409aea4d9ca5.avif
     :alt: Chemical illustration: Finally, we add enough hydrogen atoms to give each carbon atom four bonds.
     
     
@@ -289,7 +289,7 @@ Solution
 
     The numbers indicate that there is a methyl (CH<sub>3</sub>) group on the third carbon atom and an OH group on the second carbon atom.
 
-    ``````````{figure} /images/section_17/b42c7ecc2b101a51b53f0f9cb2d18b81.jpg
+    ``````````{figure} /images/section_17/b42c7ecc2b101a51b53f0f9cb2d18b81.avif
     :alt: Chemical illustration: The numbers indicate that there is a methyl (CH 3 ) group on the third carbon atom and an OH group on the second carbon atom.
     
     
@@ -309,28 +309,28 @@ Some of the properties of alcohols depend on the number of carbon atoms attached
 
 - A primary (1°) alcohol[^chem-3] is one in which the carbon atom (in red) with the OH group is attached to *one* other carbon atom (in blue). Its general formula is RCH<sub>2</sub>OH.
 
-``````````{figure} /images/section_17/970dd26f0c4c617a9fa3e46f2bea8f07.jpg
+``````````{figure} /images/section_17/970dd26f0c4c617a9fa3e46f2bea8f07.avif
 :alt: Chemical illustration: Some of the properties of alcohols depend on the number of carbon atoms attached to the specific carbon atom that is attached to the OH group. Alcohols can be grouped into three classes on this basis.
 
 ``````````
 
 - A secondary (2°) alcohol[^chem-4] is one in which the carbon atom (in red) with the OH group is attached to *two* other carbon atoms (in blue). Its general formula is R<sub>2</sub>CHOH.
 
-``````````{figure} /images/section_17/d568248e18c697706c4a6f2f6f07c69d.jpg
+``````````{figure} /images/section_17/d568248e18c697706c4a6f2f6f07c69d.avif
 :alt: Chemical illustration: Some of the properties of alcohols depend on the number of carbon atoms attached to the specific carbon atom that is attached to the OH group. Alcohols can be grouped into three classes on this basis.
 
 ``````````
 
 - A tertiary (3°) alcohol[^chem-5] is one in which the carbon atom (in red) with the OH group is attached to *three* other carbon atoms (in blue). Its general formula is R<sub>3</sub>COH.
 
-``````````{figure} /images/section_17/e91c9a0d1a67ff6b71f645ad9f8bc1f4.jpg
+``````````{figure} /images/section_17/e91c9a0d1a67ff6b71f645ad9f8bc1f4.avif
 :alt: Chemical illustration: Some of the properties of alcohols depend on the number of carbon atoms attached to the specific carbon atom that is attached to the OH group. Alcohols can be grouped into three classes on this basis.
 
 ``````````
 
 [Table 14.2 \"Classification and Nomenclature of Some Alcohols\"](/chapters/ch-14-organic-compounds-of-oxygen.md#src-gob-ch14-s02-s02-t01) names and classifies some of the simpler alcohols. Some of the common names reflect a compound's classification as secondary (*sec*-) or tertiary (*tert*-). These designations are not used in the IUPAC nomenclature system for alcohols. Note that there are four butyl alcohols in the table, corresponding to the four butyl groups: the butyl group (CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>) introduced in [Chapter 12 \"Organic Chemistry: Alkanes and Halogenated Hydrocarbons\"](/chapters/ch-12-organic-chemistry-alkanes-and-.md#src-gob-ch12), [Section 12.5 \"IUPAC Nomenclature\"](/chapters/ch-12-organic-chemistry-alkanes-and-.md#src-gob-ch12-s05), and three others:
 
-``````````{figure} /images/section_17/1513ca8caef2b516dbdf91fe6bc6ef76.jpg
+``````````{figure} /images/section_17/1513ca8caef2b516dbdf91fe6bc6ef76.avif
 :alt: Chemical illustration: Table 14.2 "Classification and Nomenclature of Some Alcohols" names and classifies some of the simpler alcohols. Some of the common names reflect a compound’s classification as secondary ( sec -) or tertiary ( tert -). These designations are not used in the IUPAC nomenclature system for alcohols. Note that there are four butyl alcohols in the table
 
 ``````````
@@ -387,7 +387,7 @@ Table 14.2 Classification and Nomenclature of Some Alcohols
   - *tert*-butyl alcohol
   - 2-methyl-2-propanol
 
-- - ``````````{figure} /images/section_17/5c5ceedc7b462cba5f198fe0f9eb33d7.jpg
+- - ``````````{figure} /images/section_17/5c5ceedc7b462cba5f198fe0f9eb33d7.avif
     :alt: Chemical illustration: Table 14.2 Classification and Nomenclature of Some Alcohols
     
     
@@ -405,7 +405,7 @@ Table 14.2 Classification and Nomenclature of Some Alcohols
 
 1.  Is isobutyl alcohol primary, secondary, or tertiary? Explain.
 
-    ``````````{figure} /images/section_17/4284d4a077ae3a83a09d5bb034c9899c.jpg
+    ``````````{figure} /images/section_17/4284d4a077ae3a83a09d5bb034c9899c.avif
     :alt: Chemical illustration: Is isobutyl alcohol primary, secondary, or tertiary? Explain.
     
     
@@ -432,13 +432,13 @@ Table 14.2 Classification and Nomenclature of Some Alcohols
 
     1.  CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>OH
 
-    2.  ``````````{figure} /images/section_17/fc8017cc3466bc67069ca55a2459848b.jpg
+    2.  ``````````{figure} /images/section_17/fc8017cc3466bc67069ca55a2459848b.avif
         :alt: Chemical illustration: Name each alcohol and classify it as primary, secondary, or tertiary.
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_17/0c1f39fd3982a35e06d50b1038f747e7.jpg
+    3.  ``````````{figure} /images/section_17/0c1f39fd3982a35e06d50b1038f747e7.avif
         :alt: Chemical illustration: Name each alcohol and classify it as primary, secondary, or tertiary.
         
         
@@ -446,19 +446,19 @@ Table 14.2 Classification and Nomenclature of Some Alcohols
 
 2.  Name each alcohol and classify it as primary, secondary, or tertiary.
 
-    1.  ``````````{figure} /images/section_17/92124cf518b4c70e030d546752b1a321.jpg
+    1.  ``````````{figure} /images/section_17/92124cf518b4c70e030d546752b1a321.avif
         :alt: Chemical illustration: Name each alcohol and classify it as primary, secondary, or tertiary.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_17/549bdb68d62ca24bf7f2196b2eade996.jpg
+    2.  ``````````{figure} /images/section_17/549bdb68d62ca24bf7f2196b2eade996.avif
         :alt: Chemical illustration: Name each alcohol and classify it as primary, secondary, or tertiary.
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_17/60f2f6cb67cf4867c2db0a901cd0ad50.jpg
+    3.  ``````````{figure} /images/section_17/60f2f6cb67cf4867c2db0a901cd0ad50.avif
         :alt: Chemical illustration: Name each alcohol and classify it as primary, secondary, or tertiary.
         
         
@@ -484,19 +484,19 @@ Table 14.2 Classification and Nomenclature of Some Alcohols
 
 2.  
 
-3.  1.  ``````````{figure} /images/section_17/e944794985251bffe187c87984dea8c9.jpg
+3.  1.  ``````````{figure} /images/section_17/e944794985251bffe187c87984dea8c9.avif
         :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_17/841bfdcadf854b1ff17d2a816dcd4db0.jpg
+    2.  ``````````{figure} /images/section_17/841bfdcadf854b1ff17d2a816dcd4db0.avif
         :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_17/5d871d27dbe61bc8d0d79bd85bffe0b5.jpg
+    3.  ``````````{figure} /images/section_17/5d871d27dbe61bc8d0d79bd85bffe0b5.avif
         :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
         
         
@@ -515,7 +515,7 @@ Table 14.2 Classification and Nomenclature of Some Alcohols
 
 Alcohols can be considered derivatives of water (H<sub>2</sub>O; also written as HOH).
 
-``````````{figure} /images/section_17/8d4f69214b84a68003701f5110d71b24.jpg
+``````````{figure} /images/section_17/8d4f69214b84a68003701f5110d71b24.avif
 :alt: Chemical illustration: Alcohols can be considered derivatives of water (H 2 O; also written as HOH).
 
 ``````````
@@ -524,7 +524,7 @@ Like the H--O--H bond in water, the R--O--H bond is bent, and alcohol molecules 
 
 Replacing a hydrogen atom from an alkane with an OH group allows the molecules to associate through hydrogen bonding ([Figure 14.2 \"Intermolecular Hydrogen Bonding in Methanol\"](/chapters/ch-14-organic-compounds-of-oxygen.md#src-gob-ch14-s03-f01)). Recall from [Chapter 8 \"Solids, Liquids, and Gases\"](/chapters/ch-08-solids-liquids-and-gases.md#src-gob-ch08) that physical properties are determined to a large extent by the type of intermolecular forces. [Table 14.3 \"Comparison of Boiling Points and Molar Masses\"](/chapters/ch-14-organic-compounds-of-oxygen.md#src-gob-ch14-s03-t01) lists the molar masses and the boiling points of some common compounds. The table shows that substances with similar molar masses can have quite different boiling points. Alkanes are nonpolar and are thus associated only through relatively weak dispersion forces. Alkanes with one to four carbon atoms are gases at room temperature. In contrast, even methanol (with one carbon atom) is a liquid at room temperature. Hydrogen bonding greatly increases the boiling points of alcohols compared to hydrocarbons of comparable molar mass. The boiling point is a rough measure of the amount of energy necessary to separate a liquid molecule from its nearest neighbors. If the molecules interact through hydrogen bonding, a relatively large quantity of energy must be supplied to break those intermolecular attractions. Only then can the molecule escape from the liquid into the gaseous state.
 
-``````````{figure} /images/section_17/860db93e1e4c61548c547a9844d5dc12.jpg
+``````````{figure} /images/section_17/860db93e1e4c61548c547a9844d5dc12.avif
 :alt: Chemical illustration: Figure 14.2 Intermolecular Hydrogen Bonding in Methanol
 :name: src-gob-ch14-s03-f01
 
@@ -581,7 +581,7 @@ Table 14.3 Comparison of Boiling Points and Molar Masses
 
 Alcohols can also engage in hydrogen bonding with water molecules ([Figure 14.3 \"Hydrogen Bonding between Methanol Molecules and Water Molecules\"](/chapters/ch-14-organic-compounds-of-oxygen.md#src-gob-ch14-s03-f02)). Thus, whereas the hydrocarbons are insoluble in water, alcohols with one to three carbon atoms are completely soluble. As the length of the chain increases, however, the solubility of alcohols in water decreases; the molecules become more like hydrocarbons and less like water. The alcohol 1-decanol (CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>OH) is essentially insoluble in water. We frequently find that the borderline of solubility in a family of organic compounds occurs at four or five carbon atoms.
 
-``````````{figure} /images/section_17/39e596e9f342b7fa197bed1a2618ad60.jpg
+``````````{figure} /images/section_17/39e596e9f342b7fa197bed1a2618ad60.avif
 :alt: Chemical illustration: Figure 14.3 Hydrogen Bonding between Methanol Molecules and Water Molecules
 :name: src-gob-ch14-s03-f02
 
@@ -655,14 +655,14 @@ Nearly 2 billion gallons of methanol are produced each year in the United States
 
 Many simple alcohols are made by the hydration of alkenes. (For more information about the hydration of alkenes, see [Chapter 13 \"Unsaturated and Aromatic Hydrocarbons\"](/chapters/ch-13-unsaturated-and-aromatic-hydro.md#src-gob-ch13), [Section 13.4 \"Chemical Properties of Alkenes\"](/chapters/ch-13-unsaturated-and-aromatic-hydro.md#src-gob-ch13-s04).) Ethanol is made by the hydration of ethylene in the presence of a catalyst such as sulfuric acid (H<sub>2</sub>SO<sub>4</sub>).
 
-``````````{figure} /images/section_17/5c8b15b5c9d69e04eafee14a1cf0804d.jpg
+``````````{figure} /images/section_17/5c8b15b5c9d69e04eafee14a1cf0804d.avif
 :alt: Chemical illustration: Many simple alcohols are made by the hydration of alkenes. (For more information about the hydration of alkenes, see Chapter 13 "Unsaturated and Aromatic Hydrocarbons" , Section 13.4 "Chemical Properties of Alkenes" .) Ethanol is made by the hydration of ethylene in the presence of a catalyst such as sulfuric acid (H 2 SO 4 ).
 
 ``````````
 
 In a similar manner, isopropyl alcohol is produced by the addition of water to propene (propylene).
 
-``````````{figure} /images/section_17/a0a69fae5de8a6509ae7f188bd06dff7.jpg
+``````````{figure} /images/section_17/a0a69fae5de8a6509ae7f188bd06dff7.avif
 :alt: Chemical illustration: In a similar manner, isopropyl alcohol is produced by the addition of water to propene (propylene).
 
 ``````````
@@ -681,7 +681,7 @@ Solution
 
 First write the condensed structural formula of 2-butene and indicate that it reacts with water. Then write the condensed structural formula of 2-butanol after the reaction arrow to indicate that it is the product. Finally, write the formula for the catalyst above the arrow.
 
-``````````{figure} /images/section_17/79f7cd546424afaa684a2f4c5d870a48.jpg
+``````````{figure} /images/section_17/79f7cd546424afaa684a2f4c5d870a48.avif
 :alt: Chemical illustration: First write the condensed structural formula of 2-butene and indicate that it reacts with water. Then write the condensed structural formula of 2-butanol after the reaction arrow to indicate that it is the product. Finally, write the formula for the catalyst above the arrow.
 
 ``````````
@@ -694,7 +694,7 @@ First write the condensed structural formula of 2-butene and indicate that it re
 
 Many OH compounds in living systems are formed by alkene hydration. Here is an example that occurs in the Krebs cycle: fumarate is hydrated to form malate. (For more information about the Krebs cycle, see [Chapter 20 \"Energy Metabolism\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20), [Section 20.4 \"Stage III of Catabolism\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s04).)
 
-``````````{figure} /images/section_17/72a22aede85a8a4a024c289690cb4bd8.jpg
+``````````{figure} /images/section_17/72a22aede85a8a4a024c289690cb4bd8.avif
 :alt: Chemical illustration: Many OH compounds in living systems are formed by alkene hydration. Here is an example that occurs in the Krebs cycle: fumarate is hydrated to form malate. (For more information about the Krebs cycle, see Chapter 20 "Energy Metabolism" , Section 20.4 "Stage III of Catabolism" .)
 
 ``````````
@@ -703,7 +703,7 @@ Many OH compounds in living systems are formed by alkene hydration. Here is an e
 
 In addition to its preparation from ethylene, ethanol is made by the fermentation of sugars or starch from various sources (potatoes, corn, wheat, rice, etc.). Fermentation is catalyzed by enzymes found in yeast and proceeds by an elaborate multistep mechanism. We can represent the overall process as follows:
 
-``````````{figure} /images/section_17/19df1f64f815e8afe00de5fd8593852a.jpg
+``````````{figure} /images/section_17/19df1f64f815e8afe00de5fd8593852a.avif
 :alt: Chemical illustration: In addition to its preparation from ethylene, ethanol is made by the fermentation of sugars or starch from various sources (potatoes, corn, wheat, rice, etc.). Fermentation is catalyzed by enzymes found in yeast and proceeds by an elaborate multistep mechanism. We can represent the overall process as follows:
 
 ``````````
@@ -712,7 +712,7 @@ In addition to its preparation from ethylene, ethanol is made by the fermentatio
 
 Methanol is quite poisonous to humans. Ingestion of as little as 15 mL of methanol can cause blindness, and 30 mL (1 oz) can cause death. However, the usual fatal dose is 100 to 150 mL. The main reason for methanol's toxicity is that we have liver enzymes that catalyze its oxidation to formaldehyde, the simplest member of the aldehyde family ([Section 14.9 \"Aldehydes and Ketones: Structure and Names\"](/chapters/ch-14-organic-compounds-of-oxygen.md#src-gob-ch14-s09)):
 
-``````````{figure} /images/section_17/d1547f50e5ac937063925a8cb3a86f76.jpg
+``````````{figure} /images/section_17/d1547f50e5ac937063925a8cb3a86f76.avif
 :alt: Chemical illustration: Methanol is quite poisonous to humans. Ingestion of as little as 15 mL of methanol can cause blindness, and 30 mL (1 oz) can cause death. However, the usual fatal dose is 100 to 150 mL. The main reason for methanol’s toxicity is that we have liver enzymes that catalyze its oxidation to formaldehyde, the simplest member of the aldehyde family ( Sect
 
 ``````````
@@ -729,7 +729,7 @@ Organic and biochemical equations are frequently written showing only the organi
 
 Ethanol is oxidized in the liver to acetaldehyde:
 
-``````````{figure} /images/section_17/2d9a789a4466542d513c2e180fe2ab84.jpg
+``````````{figure} /images/section_17/2d9a789a4466542d513c2e180fe2ab84.avif
 :alt: Chemical illustration: Ethanol is oxidized in the liver to acetaldehyde:
 
 ``````````
@@ -783,7 +783,7 @@ Rubbing alcohol is usually a 70% aqueous solution of isopropyl alcohol. It has a
 
 Chemical reactions in alcohols occur mainly at the functional group, but some involve hydrogen atoms attached to the OH-bearing carbon atom or to an adjacent carbon atom. Of the three major kinds of alcohol reactions, which are summarized in [Figure 14.4 \"Reactions of Alcohols\"](/chapters/ch-14-organic-compounds-of-oxygen.md#src-gob-ch14-s05-f01), two---dehydration and oxidation---are considered here. The third reaction type---esterification---is covered in [Chapter 15 \"Organic Acids and Bases and Some of Their Derivatives\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15), [Section 15.8 \"Preparation of Esters\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15-s08).
 
-``````````{figure} /images/section_17/fb817d14c64052a37cb2343b6d89d777.jpg
+``````````{figure} /images/section_17/fb817d14c64052a37cb2343b6d89d777.avif
 :alt: Chemical illustration: Figure 14.4 Reactions of Alcohols
 :name: src-gob-ch14-s05-f01
 
@@ -796,14 +796,14 @@ Oxidation and dehydration of alcohols are considered here.
 
 As noted in [Figure 14.4 \"Reactions of Alcohols\"](/chapters/ch-14-organic-compounds-of-oxygen.md#src-gob-ch14-s05-f01), an alcohol undergoes dehydration in the presence of a catalyst to form an alkene and water. The reaction removes the OH group from the alcohol carbon atom and a hydrogen atom from an adjacent carbon atom in the same molecule:
 
-``````````{figure} /images/section_17/3dfb6ec5534d9fd53045895cc31565e4.jpg
+``````````{figure} /images/section_17/3dfb6ec5534d9fd53045895cc31565e4.avif
 :alt: Chemical illustration: As noted in Figure 14.4 "Reactions of Alcohols" , an alcohol undergoes dehydration in the presence of a catalyst to form an alkene and water. The reaction removes the OH group from the alcohol carbon atom and a hydrogen atom from an adjacent carbon atom in the same molecule:
 
 ``````````
 
 Under the proper conditions, it is possible for the dehydration to occur between *two* alcohol molecules. The entire OH group of one molecule and only the hydrogen atom of the OH group of the second molecule are removed. The two ethyl groups attached to an oxygen atom form an ether molecule.
 
-``````````{figure} /images/section_17/f7ec50c893a4a2d3cd36eba3525df6ad.jpg
+``````````{figure} /images/section_17/f7ec50c893a4a2d3cd36eba3525df6ad.avif
 :alt: Chemical illustration: Under the proper conditions, it is possible for the dehydration to occur between two alcohol molecules. The entire OH group of one molecule and only the hydrogen atom of the OH group of the second molecule are removed. The two ethyl groups attached to an oxygen atom form an ether molecule.
 
 ``````````
@@ -814,7 +814,7 @@ Under the proper conditions, it is possible for the dehydration to occur between
 
 Both dehydration and hydration reactions occur continuously in cellular metabolism, with enzymes serving as catalysts and at a temperature of about 37°C. (For more information about hydration reactions, see [Chapter 13 \"Unsaturated and Aromatic Hydrocarbons\"](/chapters/ch-13-unsaturated-and-aromatic-hydro.md#src-gob-ch13), [Section 13.4 \"Chemical Properties of Alkenes\"](/chapters/ch-13-unsaturated-and-aromatic-hydro.md#src-gob-ch13-s04).) The following reaction occurs in the Embden--Meyerhof pathway. (For more information about metabolic reactions, see [Chapter 20 \"Energy Metabolism\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20).)
 
-``````````{figure} /images/section_17/7009a06813dec7a670f1fe5d8770803f.jpg
+``````````{figure} /images/section_17/7009a06813dec7a670f1fe5d8770803f.avif
 :alt: Chemical illustration: Both dehydration and hydration reactions occur continuously in cellular metabolism, with enzymes serving as catalysts and at a temperature of about 37°C. (For more information about hydration reactions, see Chapter 13 "Unsaturated and Aromatic Hydrocarbons" , Section 13.4 "Chemical Properties of Alkenes" .) The following reaction occurs in the Embd
 
 ``````````
@@ -827,7 +827,7 @@ Although the participating compounds are complex, the reaction is the same: elim
 
 Primary and secondary alcohols are readily oxidized. We saw earlier how methanol and ethanol are oxidized by liver enzymes to form aldehydes. Because a variety of oxidizing agents can bring about oxidation, we can indicate an oxidizing agent without specifying a particular one by writing an equation with the symbol \[O\] above the arrow. For example, we write the oxidation of ethanol---a primary alcohol---to form acetaldehyde---an aldehyde---as follows:
 
-``````````{figure} /images/section_17/15d5bae8f87d897a01016f53cca18392.jpg
+``````````{figure} /images/section_17/15d5bae8f87d897a01016f53cca18392.avif
 :alt: Chemical illustration: Primary and secondary alcohols are readily oxidized. We saw earlier how methanol and ethanol are oxidized by liver enzymes to form aldehydes. Because a variety of oxidizing agents can bring about oxidation, we can indicate an oxidizing agent without specifying a particular one by writing an equation with the symbol [O] above the arrow. For example,
 
 ``````````
@@ -836,7 +836,7 @@ We shall see (in [Section 14.9 \"Aldehydes and Ketones: Structure and Names\"](/
 
 Secondary alcohols are oxidized to *ketones*. The oxidation of isopropyl alcohol by potassium dichromate (K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>) gives acetone, the simplest ketone:
 
-``````````{figure} /images/section_17/a7eb488be44267068a5e4f5a01a1af6f.jpg
+``````````{figure} /images/section_17/a7eb488be44267068a5e4f5a01a1af6f.avif
 :alt: Chemical illustration: Secondary alcohols are oxidized to ketones . The oxidation of isopropyl alcohol by potassium dichromate (K 2 Cr 2 O 7 ) gives acetone, the simplest ketone:
 
 ``````````
@@ -849,7 +849,7 @@ Note that in oxidation of both primary (RCH<sub>2</sub>OH) and secondary (R<sub>
 
 These reactions can also be carried out in the laboratory with chemical oxidizing agents. One such oxidizing agent is potassium dichromate. The balanced equation (showing only the species involved in the reaction) in this case is as follows:
 
-``````````{figure} /images/section_17/1a94ce3af8b522f07f5a69166ab2f4d9.jpg
+``````````{figure} /images/section_17/1a94ce3af8b522f07f5a69166ab2f4d9.avif
 :alt: Chemical illustration: These reactions can also be carried out in the laboratory with chemical oxidizing agents. One such oxidizing agent is potassium dichromate. The balanced equation (showing only the species involved in the reaction) in this case is as follows:
 
 ``````````
@@ -858,7 +858,7 @@ These reactions can also be carried out in the laboratory with chemical oxidizin
 
 Alcohol oxidation is important in living organisms. Enzyme-controlled oxidation reactions provide the energy cells need to do useful work. One step in the metabolism of carbohydrates involves the oxidation of the secondary alcohol group in isocitric acid to a ketone group:
 
-``````````{figure} /images/section_17/429214267f7f78a692ee9d272b5332df.jpg
+``````````{figure} /images/section_17/429214267f7f78a692ee9d272b5332df.avif
 :alt: Chemical illustration: Alcohol oxidation is important in living organisms. Enzyme-controlled oxidation reactions provide the energy cells need to do useful work. One step in the metabolism of carbohydrates involves the oxidation of the secondary alcohol group in isocitric acid to a ketone group:
 
 ``````````
@@ -873,13 +873,13 @@ Write an equation for the oxidation of each alcohol. Use \[O\] above the arrow t
 
 1.  CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>OH
 
-2.  ``````````{figure} /images/section_17/78586956bab5d97afd3e9044fe3918e7.jpg
+2.  ``````````{figure} /images/section_17/78586956bab5d97afd3e9044fe3918e7.avif
     :alt: Chemical illustration: Write an equation for the oxidation of each alcohol. Use [O] above the arrow to indicate an oxidizing agent. If no reaction occurs, write “no reaction” after the arrow.
     
     
     ``````````
 
-3.  ``````````{figure} /images/section_17/8d2eb68f3fbc3f2b91b3aaf0bfb29d74.jpg
+3.  ``````````{figure} /images/section_17/8d2eb68f3fbc3f2b91b3aaf0bfb29d74.avif
     :alt: Chemical illustration: Write an equation for the oxidation of each alcohol. Use [O] above the arrow to indicate an oxidizing agent. If no reaction occurs, write “no reaction” after the arrow.
     
     
@@ -891,7 +891,7 @@ The first step is to recognize the class of each alcohol as primary, secondary, 
 
 1.  This alcohol has the OH group on a carbon atom that is attached to only *one* other carbon atom, so it is a primary alcohol. Oxidation forms first an aldehyde and further oxidation forms a carboxylic acid.
 
-    ``````````{figure} /images/section_17/eb4b0b5478d0a651f861a9f523dd24b0.jpg
+    ``````````{figure} /images/section_17/eb4b0b5478d0a651f861a9f523dd24b0.avif
     :alt: Chemical illustration: This alcohol has the OH group on a carbon atom that is attached to only one other carbon atom, so it is a primary alcohol. Oxidation forms first an aldehyde and further oxidation forms a carboxylic acid.
     
     
@@ -899,7 +899,7 @@ The first step is to recognize the class of each alcohol as primary, secondary, 
 
 2.  This alcohol has the OH group on a carbon atom that is attached to three other carbon atoms, so it is a tertiary alcohol. No reaction occurs.
 
-    ``````````{figure} /images/section_17/439fe9754258558486b3c521009d59fe.jpg
+    ``````````{figure} /images/section_17/439fe9754258558486b3c521009d59fe.avif
     :alt: Chemical illustration: This alcohol has the OH group on a carbon atom that is attached to three other carbon atoms, so it is a tertiary alcohol. No reaction occurs.
     
     
@@ -907,7 +907,7 @@ The first step is to recognize the class of each alcohol as primary, secondary, 
 
 3.  This alcohol has the OH group on a carbon atom that is attached to two other carbon atoms, so it is a secondary alcohol; oxidation gives a ketone.
 
-    ``````````{figure} /images/section_17/3438852f2d7de00a29827c14cea2da29.jpg
+    ``````````{figure} /images/section_17/3438852f2d7de00a29827c14cea2da29.avif
     :alt: Chemical illustration: This alcohol has the OH group on a carbon atom that is attached to two other carbon atoms, so it is a secondary alcohol; oxidation gives a ketone.
     
     
@@ -919,7 +919,7 @@ Write an equation for the oxidation of each alcohol. Use \[O\] above the arrow t
 
 1.   
 
-    ``````````{figure} /images/section_17/4d52c464c7b74631ff467489035603bc.jpg
+    ``````````{figure} /images/section_17/4d52c464c7b74631ff467489035603bc.avif
     :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
     
     
@@ -927,7 +927,7 @@ Write an equation for the oxidation of each alcohol. Use \[O\] above the arrow t
 
 2.   
 
-    ``````````{figure} /images/section_17/34a1c9a4303792571a731c3a701e0a4d.jpg
+    ``````````{figure} /images/section_17/34a1c9a4303792571a731c3a701e0a4d.avif
     :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
     
     
@@ -935,7 +935,7 @@ Write an equation for the oxidation of each alcohol. Use \[O\] above the arrow t
 
 3.   
 
-    ``````````{figure} /images/section_17/8789a35879627a452713753254103aed.jpg
+    ``````````{figure} /images/section_17/8789a35879627a452713753254103aed.avif
     :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
     
     
@@ -970,13 +970,13 @@ Write an equation for the oxidation of each alcohol. Use \[O\] above the arrow t
 
 3.  Draw the structure of the product for each reaction.
 
-    1.  ``````````{figure} /images/section_17/8e647d8e0c851f292b83450c6e62ae8e.jpg
+    1.  ``````````{figure} /images/section_17/8e647d8e0c851f292b83450c6e62ae8e.avif
         :alt: Chemical illustration: Draw the structure of the product for each reaction.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_17/5f7b9114f210a1803f87ad72da0b41d8.jpg
+    2.  ``````````{figure} /images/section_17/5f7b9114f210a1803f87ad72da0b41d8.avif
         :alt: Chemical illustration: Draw the structure of the product for each reaction.
         
         
@@ -984,13 +984,13 @@ Write an equation for the oxidation of each alcohol. Use \[O\] above the arrow t
 
 4.  Draw the structure of the product for each reaction.
 
-    1.  ``````````{figure} /images/section_17/286795048894b3431ee100af2ae31fc8.jpg
+    1.  ``````````{figure} /images/section_17/286795048894b3431ee100af2ae31fc8.avif
         :alt: Chemical illustration: Draw the structure of the product for each reaction.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_17/ffd615d6af9376bf1cccbe3344adf175.jpg
+    2.  ``````````{figure} /images/section_17/ffd615d6af9376bf1cccbe3344adf175.avif
         :alt: Chemical illustration: Draw the structure of the product for each reaction.
         
         
@@ -1009,13 +1009,13 @@ Write an equation for the oxidation of each alcohol. Use \[O\] above the arrow t
 
 2.  
 
-3.  1.  ``````````{figure} /images/section_17/83aac2d3c0461c19ccbf47a3d5452ad8.jpg
+3.  1.  ``````````{figure} /images/section_17/83aac2d3c0461c19ccbf47a3d5452ad8.avif
         :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_17/50648792f99b541a8dac0466788ff9f1.jpg
+    2.  ``````````{figure} /images/section_17/50648792f99b541a8dac0466788ff9f1.avif
         :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
         
         
@@ -1038,21 +1038,21 @@ Write an equation for the oxidation of each alcohol. Use \[O\] above the arrow t
 
 Alcohols with two OH groups on adjacent carbon atoms are commonly known as glycols[^chem-6]. The most important of these is 1,2-ethanediol (the common name is ethylene glycol), a sweet, colorless, somewhat viscous liquid.
 
-``````````{figure} /images/section_17/191ae402a56372ad2c94e130982c7dce.jpg
+``````````{figure} /images/section_17/191ae402a56372ad2c94e130982c7dce.avif
 :alt: Chemical illustration: Alcohols with two OH groups on adjacent carbon atoms are commonly known as glycols. The most important of these is 1,2-ethanediol (the common name is ethylene glycol), a sweet, colorless, somewhat viscous liquid.
 
 ``````````
 
 Another common glycol, 1,2-propanediol, is commonly called propylene glycol. Its physical properties are quite similar to those of ethylene glycol.
 
-``````````{figure} /images/section_17/d2bfd1ed1b8629878cdd7de425cc0df5.jpg
+``````````{figure} /images/section_17/d2bfd1ed1b8629878cdd7de425cc0df5.avif
 :alt: Chemical illustration: Another common glycol, 1,2-propanediol, is commonly called propylene glycol. Its physical properties are quite similar to those of ethylene glycol.
 
 ``````````
 
 Commonly called glycerol or glycerin, 1,2,3-propanetriol is the most important trihydroxy alcohol. Like the two glycols, it is a sweet, syrupy liquid. Glycerol is a product of the hydrolysis of fats and oils. (For more information about fats and oils, see [Chapter 17 \"Lipids\"](/chapters/ch-17-lipids.md#src-gob-ch17), [Section 17.2 \"Fats and Oils\"](/chapters/ch-17-lipids.md#src-gob-ch17-s02).)
 
-``````````{figure} /images/section_17/2a9238e470147f5687ee11e826b0e40f.jpg
+``````````{figure} /images/section_17/2a9238e470147f5687ee11e826b0e40f.avif
 :alt: Chemical illustration: Commonly called glycerol or glycerin, 1,2,3-propanetriol is the most important trihydroxy alcohol. Like the two glycols, it is a sweet, syrupy liquid. Glycerol is a product of the hydrolysis of fats and oils. (For more information about fats and oils, see Chapter 17 "Lipids" , Section 17.2 "Fats and Oils" .)
 
 ``````````
@@ -1063,7 +1063,7 @@ Ethylene glycol is the main ingredient in many antifreeze mixtures for automobil
 
 Ethylene glycol is quite toxic. Because it is sweet, pets often lap up spills of leaked antifreeze from a garage floor or driveway. Sometimes people, especially children, drink it. As with methanol, its toxicity is due to a metabolite. Liver enzymes oxidize ethylene glycol to oxalate ion.
 
-``````````{figure} /images/section_17/996a4bdd7fc16d56527cb409d6dd1667.jpg
+``````````{figure} /images/section_17/996a4bdd7fc16d56527cb409d6dd1667.avif
 :alt: Chemical illustration: Ethylene glycol is quite toxic. Because it is sweet, pets often lap up spills of leaked antifreeze from a garage floor or driveway. Sometimes people, especially children, drink it. As with methanol, its toxicity is due to a metabolite. Liver enzymes oxidize ethylene glycol to oxalate ion.
 
 ``````````
@@ -1076,7 +1076,7 @@ These crystals cause renal damage and can lead to kidney failure and death.
 
 Although propylene glycol has physical properties much like those of ethylene glycol, its physiological properties are quite different. Propylene glycol is essentially nontoxic, and it can be used as a solvent for drugs and as a moisturizing agent for foods. Like other alcohols, propylene glycol is oxidized by liver enzymes.
 
-``````````{figure} /images/section_17/ec12c1b219899ac46d6a703b367cea89.jpg
+``````````{figure} /images/section_17/ec12c1b219899ac46d6a703b367cea89.avif
 :alt: Chemical illustration: Although propylene glycol has physical properties much like those of ethylene glycol, its physiological properties are quite different. Propylene glycol is essentially nontoxic, and it can be used as a solvent for drugs and as a moisturizing agent for foods. Like other alcohols, propylene glycol is oxidized by liver enzymes.
 
 ``````````
@@ -1130,7 +1130,7 @@ Glycerol, a product of fat metabolism, is essentially nontoxic.
 
 3.  1.  HOCH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>OH
 
-    2.  ``````````{figure} /images/section_17/30a7dc6a60ff0d8050b5faa558966f1c.jpg
+    2.  ``````````{figure} /images/section_17/30a7dc6a60ff0d8050b5faa558966f1c.avif
         :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
         
         
@@ -1152,7 +1152,7 @@ ArOH(aq) + NaOH(aq) → ArONa(aq) + H<sub>2</sub>O
 
 The parent compound, C<sub>6</sub>H<sub>5</sub>OH, is itself called phenol. (An old name, emphasizing its slight acidity, was *carbolic acid*.) Phenol is a white crystalline compound that has a distinctive ("hospital smell") odor.
 
-``````````{figure} /images/section_17/cc16b0adeb216d7e53284f6b8e131faf.jpg
+``````````{figure} /images/section_17/cc16b0adeb216d7e53284f6b8e131faf.avif
 :alt: Chemical illustration: The parent compound, C 6 H 5 OH, is itself called phenol. (An old name, emphasizing its slight acidity, was carbolic acid .) Phenol is a white crystalline compound that has a distinctive (“hospital smell”) odor.
 
 ``````````
@@ -1197,13 +1197,13 @@ Credit: QuadriviumPress; [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/
 
 1.  Name each compound.
 
-    1.  ``````````{figure} /images/section_17/a799da6bdee347e2c40c2a5f54dfbe49.jpg
+    1.  ``````````{figure} /images/section_17/a799da6bdee347e2c40c2a5f54dfbe49.avif
         :alt: Chemical illustration: Name each compound.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_17/c8fac41c5d8ae50dfd3a1b70e5cc627b.jpg
+    2.  ``````````{figure} /images/section_17/c8fac41c5d8ae50dfd3a1b70e5cc627b.avif
         :alt: Chemical illustration: Name each compound.
         
         
@@ -1211,13 +1211,13 @@ Credit: QuadriviumPress; [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/
 
 2.  Name each compound.
 
-    1.  ``````````{figure} /images/section_17/42ad82cc780601ea8780bc377ebd4cc8.jpg
+    1.  ``````````{figure} /images/section_17/42ad82cc780601ea8780bc377ebd4cc8.avif
         :alt: Chemical illustration: Name each compound.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_17/009684d45782673e84c37f10747c81a1.jpg
+    2.  ``````````{figure} /images/section_17/009684d45782673e84c37f10747c81a1.avif
         :alt: Chemical illustration: Name each compound.
         
         
@@ -1240,13 +1240,13 @@ Credit: QuadriviumPress; [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/
 
 2.  
 
-3.  1.  ``````````{figure} /images/section_17/cf3f6944e8ba6b15bdf61d16e2417ff6.jpg
+3.  1.  ``````````{figure} /images/section_17/cf3f6944e8ba6b15bdf61d16e2417ff6.avif
         :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_17/f67ac31ab400a20a355548753efbe4a6.jpg
+    2.  ``````````{figure} /images/section_17/f67ac31ab400a20a355548753efbe4a6.avif
         :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
         
         
@@ -1325,7 +1325,7 @@ What is the common name for each ether?
 
 1.  CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OCH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>
 
-2.  ``````````{figure} /images/section_17/e23b1e7fc08a53e3fef654cb471a210f.jpg
+2.  ``````````{figure} /images/section_17/e23b1e7fc08a53e3fef654cb471a210f.avif
     :alt: Chemical illustration: What is the common name for each ether?
     
     
@@ -1344,7 +1344,7 @@ What is the common name for each ether?
 
 2.   
 
-    ``````````{figure} /images/section_17/26bd36eb9e5c88e972e5d1dd169f6cb3.jpg
+    ``````````{figure} /images/section_17/26bd36eb9e5c88e972e5d1dd169f6cb3.avif
     :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
     
     
@@ -1354,7 +1354,7 @@ What is the common name for each ether?
 
 A *general anesthetic* acts on the brain to produce unconsciousness and a general insensitivity to feeling or pain. Diethyl ether (CH<sub>3</sub>CH<sub>2</sub>OCH<sub>2</sub>CH<sub>3</sub>) was the first general anesthetic to be used.
 
-``````````{figure} /images/section_17/50cc254bd6e087deccc698d05ada736c.jpg
+``````````{figure} /images/section_17/50cc254bd6e087deccc698d05ada736c.avif
 :alt: Chemical illustration: A general anesthetic acts on the brain to produce unconsciousness and a general insensitivity to feeling or pain. Diethyl ether (CH 3 CH 2 OCH 2 CH 3 ) was the first general anesthetic to be used.
 
 William Morton, a Boston dentist, introduced diethyl ether into surgical practice in 1846. This painting shows an operation in Boston in 1846 in which diethyl ether was used as an anesthetic. Inhalation of ether vapor produces unconsciousness by depressing the activity of the central nervous system.
@@ -1364,7 +1364,7 @@ Credit: Ernest Board (circa 1920), via Wellcome / Wikimedia Commons; [Public dom
 
 Diethyl ether is relatively safe because there is a fairly wide gap between the dose that produces an effective level of anesthesia and the lethal dose. However, because it is highly flammable and has the added disadvantage of causing nausea, it has been replaced by newer inhalant anesthetics, including the fluorine-containing compounds halothane, enflurane, and isoflurane. Unfortunately, the safety of these compounds for operating room personnel has been questioned. For example, female operating room workers exposed to halothane suffer a higher rate of miscarriages than women in the general population.
 
-``````````{figure} /images/section_17/b7d49fe062a08e004b189f7c3a6f5e6d.jpg
+``````````{figure} /images/section_17/b7d49fe062a08e004b189f7c3a6f5e6d.avif
 :alt: Chemical illustration: Diethyl ether is relatively safe because there is a fairly wide gap between the dose that produces an effective level of anesthesia and the lethal dose. However, because it is highly flammable and has the added disadvantage of causing nausea, it has been replaced by newer inhalant anesthetics, including the fluorine-containing compounds halothane, 
 
 These three modern, inhalant, halogen-containing, anesthetic compounds are less flammable than diethyl ether.
@@ -1402,7 +1402,7 @@ These three modern, inhalant, halogen-containing, anesthetic compounds are less 
 
     1.  CH<sub>3</sub>OCH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>
 
-    2.  ``````````{figure} /images/section_17/be77ef3468c162bdf5b421f7c1ea7509.jpg
+    2.  ``````````{figure} /images/section_17/be77ef3468c162bdf5b421f7c1ea7509.avif
         :alt: Chemical illustration: Name each compound.
         
         
@@ -1436,7 +1436,7 @@ These three modern, inhalant, halogen-containing, anesthetic compounds are less 
 
 5.  1.  CH<sub>3</sub>OCH<sub>2</sub>CH<sub>3</sub>
 
-    2.  ``````````{figure} /images/section_17/5c89d7fa80fec31a4074ec46f98c3019.jpg
+    2.  ``````````{figure} /images/section_17/5c89d7fa80fec31a4074ec46f98c3019.avif
         :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
         
         
@@ -1458,7 +1458,7 @@ These three modern, inhalant, halogen-containing, anesthetic compounds are less 
 
 The next functional group we consider, the carbonyl group[^chem-9], has a carbon-to-oxygen double bond.
 
-``````````{figure} /images/section_17/c99afd71e60c6d951c0a506e18d676e2.jpg
+``````````{figure} /images/section_17/c99afd71e60c6d951c0a506e18d676e2.avif
 :alt: Chemical illustration: The next functional group we consider, the carbonyl group A compound with a carbon-to-oxygen double bond. , has a carbon-to-oxygen double bond.
 
 ``````````
@@ -1473,21 +1473,21 @@ The carbonyl group is ubiquitous in biological compounds. It is found in carbohy
 
 In a ketone[^chem-10], two carbon groups are attached to the carbonyl carbon atom. The following general formulas, in which R represents an alkyl group and Ar stands for an aryl group, represent ketones.
 
-``````````{figure} /images/section_17/3a2c2bc1cdf2ee3389d8e891bd649eb1.jpg
+``````````{figure} /images/section_17/3a2c2bc1cdf2ee3389d8e891bd649eb1.avif
 :alt: Chemical illustration: In a ketone An organic compound whose molecules have a carbonyl functional group between two hydrocarbon groups. , two carbon groups are attached to the carbonyl carbon atom. The following general formulas, in which R represents an alkyl group and Ar stands for an aryl group, represent ketones.
 
 ``````````
 
 In an aldehyde[^chem-11], at least one of the attached groups must be a hydrogen atom. The following compounds are aldehydes:
 
-``````````{figure} /images/section_17/aea4705b99aaa721f6011c448cb1e67d.jpg
+``````````{figure} /images/section_17/aea4705b99aaa721f6011c448cb1e67d.avif
 :alt: Chemical illustration: In an aldehyde An organic compound with a carbonyl functional group that has a hydrogen atom attached and either a hydrocarbon group or a second hydrogen atom. , at least one of the attached groups must be a hydrogen atom. The following compounds are aldehydes:
 
 ``````````
 
 In condensed formulas, we use CHO to identify an aldehyde rather than COH, which might be confused with an alcohol. This follows the general rule that in condensed structural formulas H comes after the atom it is attached to (usually C, N, or O).
 
-``````````{figure} /images/section_17/4b27089fc7763d264d34c0dcd4c13dd6.jpg
+``````````{figure} /images/section_17/4b27089fc7763d264d34c0dcd4c13dd6.avif
 :alt: Chemical illustration: In condensed formulas, we use CHO to identify an aldehyde rather than COH, which might be confused with an alcohol. This follows the general rule that in condensed structural formulas H comes after the atom it is attached to (usually C, N, or O).
 
 ``````````
@@ -1500,7 +1500,7 @@ Because they contain the same functional group, aldehydes and ketones share many
 
 Both common and International Union of Pure and Applied Chemistry (IUPAC) names are frequently used for aldehydes and ketones, with common names predominating for the lower homologs. The common names of aldehydes are taken from the names of the acids into which the aldehydes can be converted by oxidation. (For more information about carboxylic acids, see [Chapter 15 \"Organic Acids and Bases and Some of Their Derivatives\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15), [Section 15.2 \"Carboxylic Acids: Structures and Names\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15-s02) through [Section 15.4 \"Physical Properties of Carboxylic Acids\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15-s04).)
 
-``````````{figure} /images/section_17/a4342afac9b9fa33eef54dbef9827067.jpg
+``````````{figure} /images/section_17/a4342afac9b9fa33eef54dbef9827067.avif
 :alt: Chemical illustration: Both common and International Union of Pure and Applied Chemistry (IUPAC) names are frequently used for aldehydes and ketones, with common names predominating for the lower homologs. The common names of aldehydes are taken from the names of the acids into which the aldehydes can be converted by oxidation. (For more information about carboxylic acid
 
 ``````````
@@ -1518,14 +1518,14 @@ The stems for the common names of the first four aldehydes are as follows:
 
 Because the carbonyl group in a ketone must be attached to two carbon groups, the simplest ketone has three carbon atoms. It is widely known as *acetone*, a unique name unrelated to other common names for ketones.
 
-``````````{figure} /images/section_17/e2edc94ebd7f46df06b99e74ed3bd654.jpg
+``````````{figure} /images/section_17/e2edc94ebd7f46df06b99e74ed3bd654.avif
 :alt: Chemical illustration: Because the carbonyl group in a ketone must be attached to two carbon groups, the simplest ketone has three carbon atoms. It is widely known as acetone , a unique name unrelated to other common names for ketones.
 
 ``````````
 
 Generally, the common names of ketones consist of the names of the groups attached to the carbonyl group, followed by the word *ketone*. (Note the similarity to the naming of ethers.) Another name for acetone, then, is *dimethyl ketone.* The ketone with four carbon atoms is ethyl methyl ketone.
 
-``````````{figure} /images/section_17/b6b55f1bdf24ab08ba511096637efd9f.jpg
+``````````{figure} /images/section_17/b6b55f1bdf24ab08ba511096637efd9f.avif
 :alt: Chemical illustration: Generally, the common names of ketones consist of the names of the groups attached to the carbonyl group, followed by the word ketone . (Note the similarity to the naming of ethers.) Another name for acetone, then, is dimethyl ketone. The ketone with four carbon atoms is ethyl methyl ketone.
 
 ``````````
@@ -1534,19 +1534,19 @@ Generally, the common names of ketones consist of the names of the groups attach
 
 Classify each compound as an aldehyde or a ketone. Give the common name for each ketone.
 
-1.  ``````````{figure} /images/section_17/936d06564f4a5e15df10dc4018a6d4b8.jpg
+1.  ``````````{figure} /images/section_17/936d06564f4a5e15df10dc4018a6d4b8.avif
     :alt: Chemical illustration: Classify each compound as an aldehyde or a ketone. Give the common name for each ketone.
     
     
     ``````````
 
-2.  ``````````{figure} /images/section_17/5a3e5cf375b47a091fd1db2c837b30f2.jpg
+2.  ``````````{figure} /images/section_17/5a3e5cf375b47a091fd1db2c837b30f2.avif
     :alt: Chemical illustration: Classify each compound as an aldehyde or a ketone. Give the common name for each ketone.
     
     
     ``````````
 
-3.  ``````````{figure} /images/section_17/d3d0cb767cda253ed0e3a6d63b3b1219.jpg
+3.  ``````````{figure} /images/section_17/d3d0cb767cda253ed0e3a6d63b3b1219.avif
     :alt: Chemical illustration: Classify each compound as an aldehyde or a ketone. Give the common name for each ketone.
     
     
@@ -1564,7 +1564,7 @@ Classify each compound as an aldehyde or a ketone. Give the common name for each
 
 1.   
 
-    ``````````{figure} /images/section_17/d564bb3d2391b00c9de1b892938ffa84.jpg
+    ``````````{figure} /images/section_17/d564bb3d2391b00c9de1b892938ffa84.avif
     :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
     
     
@@ -1572,7 +1572,7 @@ Classify each compound as an aldehyde or a ketone. Give the common name for each
 
 2.   
 
-    ``````````{figure} /images/section_17/5a5a2ed8e7caf01167dad9765e57218f.jpg
+    ``````````{figure} /images/section_17/5a5a2ed8e7caf01167dad9765e57218f.avif
     :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
     
     
@@ -1580,7 +1580,7 @@ Classify each compound as an aldehyde or a ketone. Give the common name for each
 
 3.   
 
-    ``````````{figure} /images/section_17/60e1bd998fac7ad65662551494071e4b.jpg
+    ``````````{figure} /images/section_17/60e1bd998fac7ad65662551494071e4b.avif
     :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
     
     
@@ -1598,19 +1598,19 @@ Here are some simple IUPAC rules for naming aldehydes and ketones:
 
 Give the IUPAC name for each compound.
 
-1.  ``````````{figure} /images/section_17/f8433f746ceda879e02ec31aa113bfe8.jpg
+1.  ``````````{figure} /images/section_17/f8433f746ceda879e02ec31aa113bfe8.avif
     :alt: Chemical illustration: Give the IUPAC name for each compound.
     
     
     ``````````
 
-2.  ``````````{figure} /images/section_17/c3c5aa121cd09ded3ad9cecd905903a6.jpg
+2.  ``````````{figure} /images/section_17/c3c5aa121cd09ded3ad9cecd905903a6.avif
     :alt: Chemical illustration: Give the IUPAC name for each compound.
     
     
     ``````````
 
-3.  ``````````{figure} /images/section_17/7552c41ec3ff1d2181167793498bfffa.jpg
+3.  ``````````{figure} /images/section_17/7552c41ec3ff1d2181167793498bfffa.avif
     :alt: Chemical illustration: Give the IUPAC name for each compound.
     
     
@@ -1628,7 +1628,7 @@ Give the IUPAC name for each compound.
 
 1.   
 
-    ``````````{figure} /images/section_17/9d30dbb9670be9cabfbfd913d977def4.jpg
+    ``````````{figure} /images/section_17/9d30dbb9670be9cabfbfd913d977def4.avif
     :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
     
     
@@ -1636,7 +1636,7 @@ Give the IUPAC name for each compound.
 
 2.   
 
-    ``````````{figure} /images/section_17/85e8f3cbaefd3cf6c6bce9bacc4ff59a.jpg
+    ``````````{figure} /images/section_17/85e8f3cbaefd3cf6c6bce9bacc4ff59a.avif
     :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
     
     
@@ -1644,7 +1644,7 @@ Give the IUPAC name for each compound.
 
 3.   
 
-    ``````````{figure} /images/section_17/27452d4f63aa775eeb5f1df9964f74ba.jpg
+    ``````````{figure} /images/section_17/27452d4f63aa775eeb5f1df9964f74ba.avif
     :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
     
     
@@ -1661,7 +1661,7 @@ Solution
 
 1.  The *octan*- part of the name tells us that the LCC has eight carbon atoms. There is a chlorine (Cl) atom on the seventh carbon atom; numbering from the carbonyl group and counting the carbonyl carbon atom as C1, we place the Cl atom on the seventh carbon atom.
 
-    ``````````{figure} /images/section_17/4899969d52c9566dc6cbb8f70dd6daf5.jpg
+    ``````````{figure} /images/section_17/4899969d52c9566dc6cbb8f70dd6daf5.avif
     :alt: Chemical illustration: The octan - part of the name tells us that the LCC has eight carbon atoms. There is a chlorine (Cl) atom on the seventh carbon atom; numbering from the carbonyl group and counting the carbonyl carbon atom as C1, we place the Cl atom on the seventh carbon atom.
     
     
@@ -1669,7 +1669,7 @@ Solution
 
 2.  The *hexan*- part of the name tells us that the LCC has six carbon atoms. The 3 means that the carbonyl carbon atom is C3 in this chain, and the 4 tells us that there is a methyl (CH<sub>3</sub>) group at C4:
 
-    ``````````{figure} /images/section_17/e0e0b6646c77c00b6d0ed135bab4ee70.jpg
+    ``````````{figure} /images/section_17/e0e0b6646c77c00b6d0ed135bab4ee70.avif
     :alt: Chemical illustration: The hexan - part of the name tells us that the LCC has six carbon atoms. The 3 means that the carbonyl carbon atom is C3 in this chain, and the 4 tells us that there is a methyl (CH 3 ) group at C4:
     
     
@@ -1691,7 +1691,7 @@ Draw the structure for each compound.
 
 ### Answers
 
-1.  ``````````{figure} /images/section_17/bc2b0cb1f17c1603e740de01133323da.jpg
+1.  ``````````{figure} /images/section_17/bc2b0cb1f17c1603e740de01133323da.avif
     :alt: Chemical illustration: Give the IUPAC name for glyceraldehyde, (HOCH 2 CHOHCHO). (Hint: as a substituent, the OH group is named hydroxy .)
     
     
@@ -1713,25 +1713,25 @@ Draw the structure for each compound.
 
 1.  Name each compound.
 
-    1.  ``````````{figure} /images/section_17/bd64e64065c94085add603c7fc3ab2ba.jpg
+    1.  ``````````{figure} /images/section_17/bd64e64065c94085add603c7fc3ab2ba.avif
         :alt: Chemical illustration: Name each compound.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_17/0ac2f53674f4c92ae9a8eef18176655e.jpg
+    2.  ``````````{figure} /images/section_17/0ac2f53674f4c92ae9a8eef18176655e.avif
         :alt: Chemical illustration: Name each compound.
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_17/6ed52ed5a4a54e078ebba5cfde29c762.jpg
+    3.  ``````````{figure} /images/section_17/6ed52ed5a4a54e078ebba5cfde29c762.avif
         :alt: Chemical illustration: Name each compound.
         
         
         ``````````
 
-    4.  ``````````{figure} /images/section_17/03b4397e4abb45d0c9356467eb29dd69.jpg
+    4.  ``````````{figure} /images/section_17/03b4397e4abb45d0c9356467eb29dd69.avif
         :alt: Chemical illustration: Name each compound.
         
         
@@ -1739,7 +1739,7 @@ Draw the structure for each compound.
 
 2.  Name each compound.
 
-    1.  ``````````{figure} /images/section_17/ed36a6841de3477f8b5e07456373b3b0.jpg
+    1.  ``````````{figure} /images/section_17/ed36a6841de3477f8b5e07456373b3b0.avif
         :alt: Chemical illustration: Name each compound.
         
         
@@ -1747,13 +1747,13 @@ Draw the structure for each compound.
 
     2.  CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CHO
 
-    3.  ``````````{figure} /images/section_17/5064ff38d05009c294b307515447db91.jpg
+    3.  ``````````{figure} /images/section_17/5064ff38d05009c294b307515447db91.avif
         :alt: Chemical illustration: Name each compound.
         
         
         ``````````
 
-    4.  ``````````{figure} /images/section_17/73bcecc59a7ad954d081f51adf180268.jpg
+    4.  ``````````{figure} /images/section_17/73bcecc59a7ad954d081f51adf180268.avif
         :alt: Chemical illustration: Name each compound.
         
         
@@ -1782,13 +1782,13 @@ Draw the structure for each compound.
 
 3.  1.  CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CHO
 
-    2.  ``````````{figure} /images/section_17/0ad48e399f118d7177538d85bf71369b.jpg
+    2.  ``````````{figure} /images/section_17/0ad48e399f118d7177538d85bf71369b.avif
         :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_17/344612c37ec764a0368a9c285949059f.jpg
+    3.  ``````````{figure} /images/section_17/344612c37ec764a0368a9c285949059f.avif
         :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
         
         
@@ -1809,7 +1809,7 @@ Draw the structure for each compound.
 
 The carbon-to-oxygen double bond is quite polar, more polar than a carbon-to-oxygen single bond. The electronegative oxygen atom has a much greater attraction for the bonding electron pairs than does the carbon atom. The carbon atom has a partial positive charge, and the oxygen atom has a partial negative charge:
 
-``````````{figure} /images/section_17/58ea0d57df7f366b352622bd4b80a265.jpg
+``````````{figure} /images/section_17/58ea0d57df7f366b352622bd4b80a265.avif
 :alt: Chemical illustration: The carbon-to-oxygen double bond is quite polar, more polar than a carbon-to-oxygen single bond. The electronegative oxygen atom has a much greater attraction for the bonding electron pairs than does the carbon atom. The carbon atom has a partial positive charge, and the oxygen atom has a partial negative charge:
 
 ``````````
@@ -1861,7 +1861,7 @@ Although the lower members of the homologous series have pungent odors, many hig
 
 The oxygen atom of the carbonyl group engages in hydrogen bonding with a water molecule.
 
-``````````{figure} /images/section_17/67ef3f75b30b7d71c7fcdaf8369e1f8e.jpg
+``````````{figure} /images/section_17/67ef3f75b30b7d71c7fcdaf8369e1f8e.avif
 :alt: Chemical illustration: The oxygen atom of the carbonyl group engages in hydrogen bonding with a water molecule.
 
 ``````````
@@ -1872,7 +1872,7 @@ The solubility of aldehydes is therefore about the same as that of alcohols and 
 
 Aldehydes and ketones are much alike in many of their reactions, owing to the presence of the carbonyl functional group in both. They differ greatly, however, in one most important type of reaction: oxidation. Aldehydes are readily oxidized to carboxylic acids, whereas ketones resist oxidation.
 
-``````````{figure} /images/section_17/61c2d3d1312605185eefa886a053e8a1.jpg
+``````````{figure} /images/section_17/61c2d3d1312605185eefa886a053e8a1.avif
 :alt: Chemical illustration: Aldehydes and ketones are much alike in many of their reactions, owing to the presence of the carbonyl functional group in both. They differ greatly, however, in one most important type of reaction: oxidation. Aldehydes are readily oxidized to carboxylic acids, whereas ketones resist oxidation.
 
 ``````````
@@ -1887,7 +1887,7 @@ H<sub>3</sub>N---Ag<sup>+</sup>---NH<sub>3</sub>
 
 When Tollens' reagent oxidizes an aldehyde, the Ag<sup>+</sup> ion is reduced to free silver (Ag).
 
-``````````{figure} /images/section_17/1479df7adc0ae9d26b2ab2b65772ce35.jpg
+``````````{figure} /images/section_17/1479df7adc0ae9d26b2ab2b65772ce35.avif
 :alt: Chemical illustration: When Tollens’ reagent oxidizes an aldehyde, the Ag + ion is reduced to free silver (Ag).
 
 ``````````
@@ -1922,7 +1922,7 @@ The odor of green leaves is due in part to a carbonyl compound, *cis*-3-hexenal,
 
 ````````````
 
-``````````{figure} /images/section_17/278e04f01753badd77fdc2366ba4b4be.jpg
+``````````{figure} /images/section_17/278e04f01753badd77fdc2366ba4b4be.avif
 :alt: Chemical illustration: Figure 14.6 Some Interesting Aldehydes
 :name: src-gob-ch14-s10-s02-f01
 
@@ -1939,7 +1939,7 @@ Acetone is formed in the human body as a by-product of lipid metabolism. (For mo
 
 Ketones are also the active components of other familiar substances, some of which are noted in the accompanying figure.
 
-``````````{figure} /images/section_17/50220ede7ae442566a48b8a11f1cc945.jpg
+``````````{figure} /images/section_17/50220ede7ae442566a48b8a11f1cc945.avif
 :alt: Chemical illustration: Ketones are also the active components of other familiar substances, some of which are noted in the accompanying figure.
 
 Some ketones have interesting properties: (a) Butter flavoring comes from 2,3-butanedione; (b) β-ionone is responsible for the odor of violets; (c) muscone is musk oil, an ingredient in perfumes; and (d) camphor is used in some insect repellents.
@@ -2011,13 +2011,13 @@ Certain steroid hormones have the ketone functional group as a part of their str
 
 2.  
 
-3.  1.  ``````````{figure} /images/section_17/7c09ef5e758d96ce0e805dcda7976e59.jpg
+3.  1.  ``````````{figure} /images/section_17/7c09ef5e758d96ce0e805dcda7976e59.avif
         :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_17/e8aa2f2f9f1dc5d86740daefe20cbdf1.jpg
+    2.  ``````````{figure} /images/section_17/e8aa2f2f9f1dc5d86740daefe20cbdf1.avif
         :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
         
         
@@ -2169,19 +2169,19 @@ A **thiol** is a compound with an SH functional group.
 
     1.  CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH
 
-    2.  ``````````{figure} /images/section_17/5082198149bb6556e538198d17ee37b9.jpg
+    2.  ``````````{figure} /images/section_17/5082198149bb6556e538198d17ee37b9.avif
         :alt: Chemical illustration: Identify each compound as an alcohol, a phenol, or an ether. Classify any alcohols as primary (1°), secondary (2°), or tertiary (3°).
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_17/176934fdd1385e84d47ee0f9e52f18ba.jpg
+    3.  ``````````{figure} /images/section_17/176934fdd1385e84d47ee0f9e52f18ba.avif
         :alt: Chemical illustration: Identify each compound as an alcohol, a phenol, or an ether. Classify any alcohols as primary (1°), secondary (2°), or tertiary (3°).
         
         
         ``````````
 
-    4.  ``````````{figure} /images/section_17/a40a57bd9b6be1fe3c870ca896fbf722.jpg
+    4.  ``````````{figure} /images/section_17/a40a57bd9b6be1fe3c870ca896fbf722.avif
         :alt: Chemical illustration: Identify each compound as an alcohol, a phenol, or an ether. Classify any alcohols as primary (1°), secondary (2°), or tertiary (3°).
         
         
@@ -2191,19 +2191,19 @@ A **thiol** is a compound with an SH functional group.
 
     1.  CH<sub>3</sub>CH<sub>2</sub>OCH<sub>2</sub>CH<sub>3</sub>
 
-    2.  ``````````{figure} /images/section_17/b4546eb1f49e30b5818735f0c31c4d5e.jpg
+    2.  ``````````{figure} /images/section_17/b4546eb1f49e30b5818735f0c31c4d5e.avif
         :alt: Chemical illustration: Identify each compound as an alcohol, a phenol, or an ether. Classify any alcohols as primary, secondary, or tertiary.
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_17/3c01adc09fd642999850a098daf9b33d.jpg
+    3.  ``````````{figure} /images/section_17/3c01adc09fd642999850a098daf9b33d.avif
         :alt: Chemical illustration: Identify each compound as an alcohol, a phenol, or an ether. Classify any alcohols as primary, secondary, or tertiary.
         
         
         ``````````
 
-    4.  ``````````{figure} /images/section_17/fa3a2fcf565220f27741c05c2cff6514.jpg
+    4.  ``````````{figure} /images/section_17/fa3a2fcf565220f27741c05c2cff6514.avif
         :alt: Chemical illustration: Identify each compound as an alcohol, a phenol, or an ether. Classify any alcohols as primary, secondary, or tertiary.
         
         
@@ -2211,19 +2211,19 @@ A **thiol** is a compound with an SH functional group.
 
 18. Tell whether each compound forms an acidic, a basic, or a neutral solution in water.
 
-    1.  ``````````{figure} /images/section_17/eb059ecc6ac55764db7562ffc67c50b9.jpg
+    1.  ``````````{figure} /images/section_17/eb059ecc6ac55764db7562ffc67c50b9.avif
         :alt: Chemical illustration: Tell whether each compound forms an acidic, a basic, or a neutral solution in water.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_17/6537a6258fbe3c492fab29bb5138a76c.jpg
+    2.  ``````````{figure} /images/section_17/6537a6258fbe3c492fab29bb5138a76c.avif
         :alt: Chemical illustration: Tell whether each compound forms an acidic, a basic, or a neutral solution in water.
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_17/920ba1901346217080d508acd2affa3d.jpg
+    3.  ``````````{figure} /images/section_17/920ba1901346217080d508acd2affa3d.avif
         :alt: Chemical illustration: Tell whether each compound forms an acidic, a basic, or a neutral solution in water.
         
         
@@ -2244,7 +2244,7 @@ A **thiol** is a compound with an SH functional group.
 
 23. Menthol is an ingredient in mentholated cough drops and nasal sprays. It produces a cooling, refreshing sensation when rubbed on the skin and so is used in shaving lotions and cosmetics. Thymol, the aromatic equivalent of menthol, is the flavoring constituent of thyme.
 
-    ``````````{figure} /images/section_17/e129532b529c6c8a7aaa2885694e3238.jpg
+    ``````````{figure} /images/section_17/e129532b529c6c8a7aaa2885694e3238.avif
     :alt: Chemical illustration: Menthol is an ingredient in mentholated cough drops and nasal sprays. It produces a cooling, refreshing sensation when rubbed on the skin and so is used in shaving lotions and cosmetics. Thymol, the aromatic equivalent of menthol, is the flavoring constituent of thyme.
     
     
@@ -2263,7 +2263,7 @@ A **thiol** is a compound with an SH functional group.
 
 28. Tetrahydrocannabinol is the principal active ingredient in marijuana. What functional groups are present in this molecule?
 
-    ``````````{figure} /images/section_17/f9c7cc0eaba46567de086eefe2175641.jpg
+    ``````````{figure} /images/section_17/f9c7cc0eaba46567de086eefe2175641.avif
     :alt: Chemical illustration: Tetrahydrocannabinol is the principal active ingredient in marijuana. What functional groups are present in this molecule?
     
     
@@ -2289,7 +2289,7 @@ A **thiol** is a compound with an SH functional group.
 
 8.  
 
-9.  ``````````{figure} /images/section_17/175d08ba517233c60bee6bd100d10bd8.jpg
+9.  ``````````{figure} /images/section_17/175d08ba517233c60bee6bd100d10bd8.avif
     :alt: Chemical illustration: Methanol is oxidized in the body to toxic formaldehyde; ethanol is oxidized to the less toxic acetaldehyde.
     
     
@@ -2301,7 +2301,7 @@ A **thiol** is a compound with an SH functional group.
 
 12. 
 
-13. ``````````{figure} /images/section_17/0a2ff2e91244ad19cc40395d72212d66.jpg
+13. ``````````{figure} /images/section_17/0a2ff2e91244ad19cc40395d72212d66.avif
     :alt: Chemical illustration: C 6 H 5 OH + H 2 O → C 6 H 5 O − + H 3 O +
     
     
@@ -2327,7 +2327,7 @@ A **thiol** is a compound with an SH functional group.
 
 20. 
 
-21. ``````````{figure} /images/section_17/56003e269a3d5b709f0b841b0279b22b.jpg
+21. ``````````{figure} /images/section_17/56003e269a3d5b709f0b841b0279b22b.avif
     :alt: Chemical illustration: Chapter 14: Organic Compounds of Oxygen
     
     

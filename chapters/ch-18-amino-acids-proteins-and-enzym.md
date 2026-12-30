@@ -88,7 +88,7 @@ Two more amino acids have been found in limited quantities in proteins. Selenocy
 
 The amino acids are colorless, nonvolatile, crystalline solids, melting and decomposing at temperatures above 200°C. These melting temperatures are more like those of inorganic salts than those of amines or organic acids and indicate that the structures of the amino acids in the solid state and in neutral solution are best represented as having both a negatively charged group and a positively charged group. Such a species is known as a zwitterion[^chem-4].
 
-``````````{figure} /images/section_21/6ce67a97fa28a44e9983fa12939b196a.jpg
+``````````{figure} /images/section_21/6ce67a97fa28a44e9983fa12939b196a.avif
 :alt: Chemical illustration: The amino acids are colorless, nonvolatile, crystalline solids, melting and decomposing at temperatures above 200°C. These melting temperatures are more like those of inorganic salts than those of amines or organic acids and indicate that the structures of the amino acids in the solid state and in neutral solution are best represented as having bot
 
 ``````````
@@ -120,7 +120,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - gly (G)
 
-  - ``````````{figure} /images/section_21/7fe184bc1edcb8cf40851bb62cfb7182.jpg
+  - ``````````{figure} /images/section_21/7fe184bc1edcb8cf40851bb62cfb7182.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -134,7 +134,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - ala (A)
 
-  - ``````````{figure} /images/section_21/f0327ddd85f14253ec7c3e902077adcc.jpg
+  - ``````````{figure} /images/section_21/f0327ddd85f14253ec7c3e902077adcc.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -148,7 +148,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - val (V)
 
-  - ``````````{figure} /images/section_21/da1aa9e6507b67f16936a98ab3e062c1.jpg
+  - ``````````{figure} /images/section_21/da1aa9e6507b67f16936a98ab3e062c1.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -162,7 +162,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - leu (L)
 
-  - ``````````{figure} /images/section_21/7feae33da978f4e4d15b8a47e9e8be46.jpg
+  - ``````````{figure} /images/section_21/7feae33da978f4e4d15b8a47e9e8be46.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -176,7 +176,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - ile (I)
 
-  - ``````````{figure} /images/section_21/016c5c25430dd25bfdd64db5a18282ad.jpg
+  - ``````````{figure} /images/section_21/016c5c25430dd25bfdd64db5a18282ad.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -190,7 +190,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - phe (F)
 
-  - ``````````{figure} /images/section_21/ea72e274624f3ddfb3d2553f710714e3.jpg
+  - ``````````{figure} /images/section_21/ea72e274624f3ddfb3d2553f710714e3.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -204,7 +204,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - trp (W)
 
-  - ``````````{figure} /images/section_21/0179041c9d7240954fedc2914a9acd6e.jpg
+  - ``````````{figure} /images/section_21/0179041c9d7240954fedc2914a9acd6e.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -218,7 +218,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - met (M)
 
-  - ``````````{figure} /images/section_21/0fa1e5f19c0783df3708095168b30a05.jpg
+  - ``````````{figure} /images/section_21/0fa1e5f19c0783df3708095168b30a05.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -232,7 +232,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - pro (P)
 
-  - ``````````{figure} /images/section_21/cb08ea4ca52c16e52f1c1a95d9088f47.jpg
+  - ``````````{figure} /images/section_21/cb08ea4ca52c16e52f1c1a95d9088f47.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -252,7 +252,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - ser (S)
 
-  - ``````````{figure} /images/section_21/63848af5c32997eb781c2825ef7b146e.jpg
+  - ``````````{figure} /images/section_21/63848af5c32997eb781c2825ef7b146e.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -266,7 +266,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - thr (T)
 
-  - ``````````{figure} /images/section_21/ce4f6352d122b852daabf06990887c35.jpg
+  - ``````````{figure} /images/section_21/ce4f6352d122b852daabf06990887c35.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -280,7 +280,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - cys (C)
 
-  - ``````````{figure} /images/section_21/e50d80c23bf23cf172825879cce34c4b.jpg
+  - ``````````{figure} /images/section_21/e50d80c23bf23cf172825879cce34c4b.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -294,7 +294,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - tyr (Y)
 
-  - ``````````{figure} /images/section_21/7209f7a3ae9adfa439347cdcb8ea7fd5.jpg
+  - ``````````{figure} /images/section_21/7209f7a3ae9adfa439347cdcb8ea7fd5.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -308,7 +308,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - asn (N)
 
-  - ``````````{figure} /images/section_21/2eeebc4421b578fd768f3c89ed753971.jpg
+  - ``````````{figure} /images/section_21/2eeebc4421b578fd768f3c89ed753971.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -322,7 +322,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - gln (Q)
 
-  - ``````````{figure} /images/section_21/c786e6a0db62b979a69a4b9e768cdce1.jpg
+  - ``````````{figure} /images/section_21/c786e6a0db62b979a69a4b9e768cdce1.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -342,7 +342,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - asp (D)
 
-  - ``````````{figure} /images/section_21/daea79b248b5e0710ef85691aae2d2a9.jpg
+  - ``````````{figure} /images/section_21/daea79b248b5e0710ef85691aae2d2a9.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -356,7 +356,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - glu (E)
 
-  - ``````````{figure} /images/section_21/d5f6aea2aff13631e7ab0de2e293833b.jpg
+  - ``````````{figure} /images/section_21/d5f6aea2aff13631e7ab0de2e293833b.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -376,7 +376,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - his (H)
 
-  - ``````````{figure} /images/section_21/f18c38bbc19d1bc05232e74d0e7e9f25.jpg
+  - ``````````{figure} /images/section_21/f18c38bbc19d1bc05232e74d0e7e9f25.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -390,7 +390,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - lys (K)
 
-  - ``````````{figure} /images/section_21/965e267b9d5ba8e56a6e913503113bf4.jpg
+  - ``````````{figure} /images/section_21/965e267b9d5ba8e56a6e913503113bf4.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -404,7 +404,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
   - arg (R)
 
-  - ``````````{figure} /images/section_21/4857f12bc44f0966b40c0abdb4bd7f5e.jpg
+  - ``````````{figure} /images/section_21/4857f12bc44f0966b40c0abdb4bd7f5e.avif
     :alt: Chemical illustration: Table 18.2 Common Amino Acids Found in Proteins
     
     
@@ -418,7 +418,7 @@ Table 18.2 Common Amino Acids Found in Proteins
 
 The first amino acid to be isolated was asparagine in 1806. It was obtained from protein found in asparagus juice (hence the name). Glycine, the major amino acid found in gelatin, was named for its sweet taste (Greek *glykys*, meaning "sweet"). In some cases an amino acid found in a protein is actually a derivative of one of the common 20 amino acids (one such derivative is hydroxyproline). The modification occurs *after* the amino acid has been assembled into a protein.
 
-``````````{figure} /images/section_21/a3f6da5e3fea8fb194d5fdfe7696e43f.jpg
+``````````{figure} /images/section_21/a3f6da5e3fea8fb194d5fdfe7696e43f.avif
 :alt: Chemical illustration: The first amino acid to be isolated was asparagine in 1806. It was obtained from protein found in asparagus juice (hence the name). Glycine, the major amino acid found in gelatin, was named for its sweet taste (Greek glykys , meaning “sweet”). In some cases an amino acid found in a protein is actually a derivative of one of the common 20 amino acid
 
 ``````````
@@ -427,7 +427,7 @@ The first amino acid to be isolated was asparagine in 1806. It was obtained from
 
 Notice in [Table 18.2 \"Common Amino Acids Found in Proteins\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s01-s01-t01) that glycine is the only amino acid whose α-carbon is *not* chiral. Therefore, with the exception of glycine, the amino acids could theoretically exist in either the D- or the L-enantiomeric form and rotate plane-polarized light. As with sugars, chemists use glyceraldehyde as the reference compound for the assignment of configuration to amino acids. (For more information about stereoisomers and configuration, see [Chapter 16 \"Carbohydrates\"](/chapters/ch-16-carbohydrates.md#src-gob-ch16), [Section 16.2 \"Classes of Monosaccharides\"](/chapters/ch-16-carbohydrates.md#src-gob-ch16-s02).) Its structure closely resembles an amino acid structure except that in the latter, an amino group takes the place of the OH group on the chiral carbon of the sugar.
 
-``````````{figure} /images/section_21/b306017d8c8aad1f7d8748992c51dc76.jpg
+``````````{figure} /images/section_21/b306017d8c8aad1f7d8748992c51dc76.avif
 :alt: Chemical illustration: Notice in Table 18.2 "Common Amino Acids Found in Proteins" that glycine is the only amino acid whose α-carbon is not chiral. Therefore, with the exception of glycine, the amino acids could theoretically exist in either the D- or the L-enantiomeric form and rotate plane-polarized light. As with sugars, chemists use glyceraldehyde as the reference c
 
 ``````````
@@ -446,7 +446,7 @@ We learned in [Chapter 16 \"Carbohydrates\"](/chapters/ch-16-carbohydrates.md#sr
 
 ### Answers
 
-1.  ``````````{figure} /images/section_21/32ec767b03ba868e7690790471981c37.jpg
+1.  ``````````{figure} /images/section_21/32ec767b03ba868e7690790471981c37.avif
     :alt: Chemical illustration: Identify the amino acid that fits each description.
     
     
@@ -505,13 +505,13 @@ We learned in [Chapter 16 \"Carbohydrates\"](/chapters/ch-16-carbohydrates.md#sr
 
 1.  1.  CH<sub>2</sub>OH<sup>−</sup>
 
-    2.  ``````````{figure} /images/section_21/6eaea3a832a142af78264b67975dddd6.jpg
+    2.  ``````````{figure} /images/section_21/6eaea3a832a142af78264b67975dddd6.avif
         :alt: Chemical illustration: Chapter 18: Amino Acids, Proteins, and Enzymes
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_21/cdaad45a04a0232a53eedabdc67e97e5.jpg
+    3.  ``````````{figure} /images/section_21/cdaad45a04a0232a53eedabdc67e97e5.avif
         :alt: Chemical illustration: Chapter 18: Amino Acids, Proteins, and Enzymes
         
         
@@ -519,19 +519,19 @@ We learned in [Chapter 16 \"Carbohydrates\"](/chapters/ch-16-carbohydrates.md#sr
 
 2.  
 
-3.  1.  ``````````{figure} /images/section_21/0b299efbd6cd00e04031007490bf5c0e.jpg
+3.  1.  ``````````{figure} /images/section_21/0b299efbd6cd00e04031007490bf5c0e.avif
         :alt: Chemical illustration: Chapter 18: Amino Acids, Proteins, and Enzymes
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_21/efec0b62a45280fb47d7890299d45c57.jpg
+    2.  ``````````{figure} /images/section_21/efec0b62a45280fb47d7890299d45c57.avif
         :alt: Chemical illustration: Chapter 18: Amino Acids, Proteins, and Enzymes
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_21/ad4985cc7c681c9b489dc0abea1c1e45.jpg
+    3.  ``````````{figure} /images/section_21/ad4985cc7c681c9b489dc0abea1c1e45.avif
         :alt: Chemical illustration: Chapter 18: Amino Acids, Proteins, and Enzymes
         
         
@@ -555,7 +555,7 @@ We learned in [Chapter 16 \"Carbohydrates\"](/chapters/ch-16-carbohydrates.md#sr
 
 The structure of an amino acid allows it to act as both an acid and a base. An amino acid has this ability because at a certain pH value (different for each amino acid) nearly all the amino acid molecules exist as zwitterions. If acid is added to a solution containing the zwitterion, the carboxylate group captures a hydrogen (H<sup>+</sup>) ion, and the amino acid becomes positively charged. If base is added, removal of the H<sup>+</sup> ion from the amino group of the zwitterion produces a negatively charged amino acid. In both circumstances, the amino acid acts to maintain the pH of the system---that is, to remove the added acid (H<sup>+</sup>) or base (OH<sup>−</sup>) from solution.
 
-``````````{figure} /images/section_21/ec4991fcc176fcfc73905e203570504e.jpg
+``````````{figure} /images/section_21/ec4991fcc176fcfc73905e203570504e.avif
 :alt: Chemical illustration: The structure of an amino acid allows it to act as both an acid and a base. An amino acid has this ability because at a certain pH value (different for each amino acid) nearly all the amino acid molecules exist as zwitterions. If acid is added to a solution containing the zwitterion, the carboxylate group captures a hydrogen (H + ) ion, and the ami
 
 ``````````
@@ -569,7 +569,7 @@ Solution
 
 1.  The base removes H<sup>+</sup> from the protonated amine group.
 
-    ``````````{figure} /images/section_21/70b1c37e1481a9c9722d60b57a3400ec.jpg
+    ``````````{figure} /images/section_21/70b1c37e1481a9c9722d60b57a3400ec.avif
     :alt: Chemical illustration: The base removes H + from the protonated amine group.
     
     
@@ -577,7 +577,7 @@ Solution
 
 2.  The acid adds H<sup>+</sup> to the carboxylate group.
 
-    ``````````{figure} /images/section_21/a951cb6209eeb790e728058752ab8b11.jpg
+    ``````````{figure} /images/section_21/a951cb6209eeb790e728058752ab8b11.avif
     :alt: Chemical illustration: The acid adds H + to the carboxylate group.
     
     
@@ -658,13 +658,13 @@ Credit: QuadriviumPress; [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/
 1.  1.  an electrically neutral compound that contains both negatively and positively charged groups
     2.  the pH at which a given amino acid exists in solution as a zwitterion
 
-2.  ``````````{figure} /images/section_21/d37c429cd9db2e7cd4bf8214eeb13e6e.jpg
+2.  ``````````{figure} /images/section_21/d37c429cd9db2e7cd4bf8214eeb13e6e.avif
     :alt: Chemical illustration: Chapter 18: Amino Acids, Proteins, and Enzymes
     
     
     ``````````
 
-3.  ``````````{figure} /images/section_21/b4c84ccb1f8d3f5a2be724b557d59929.jpg
+3.  ``````````{figure} /images/section_21/b4c84ccb1f8d3f5a2be724b557d59929.avif
     :alt: Chemical illustration: Chapter 18: Amino Acids, Proteins, and Enzymes
     
     
@@ -693,19 +693,19 @@ Credit: QuadriviumPress; [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/
 
 ### Answer
 
-1.  1.  ``````````{figure} /images/section_21/c82b071735370e5853e45ead953ada18.jpg
+1.  1.  ``````````{figure} /images/section_21/c82b071735370e5853e45ead953ada18.avif
         :alt: Chemical illustration: Chapter 18: Amino Acids, Proteins, and Enzymes
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_21/f79eaa3f548da3d7481c6cbb6cd0d3b0.jpg
+    2.  ``````````{figure} /images/section_21/f79eaa3f548da3d7481c6cbb6cd0d3b0.avif
         :alt: Chemical illustration: Chapter 18: Amino Acids, Proteins, and Enzymes
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_21/a4a388ef6c68d37174394d4c0d32aefd.jpg
+    3.  ``````````{figure} /images/section_21/a4a388ef6c68d37174394d4c0d32aefd.avif
         :alt: Chemical illustration: Chapter 18: Amino Acids, Proteins, and Enzymes
         
         
@@ -726,21 +726,21 @@ Credit: QuadriviumPress; [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/
 
 Two or more amino acids can join together into chains called peptides. In [Chapter 15 \"Organic Acids and Bases and Some of Their Derivatives\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15), [Section 15.16 \"Formation of Amides\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15-s16), we discussed the reaction between ammonia and a carboxylic acid to form an amide. In a similar reaction, the amino group on one amino acid molecule reacts with the carboxyl group on another, releasing a molecule of water and forming an amide linkage:
 
-``````````{figure} /images/section_21/dc2b9c0a2720a543097192d3a1584b40.jpg
+``````````{figure} /images/section_21/dc2b9c0a2720a543097192d3a1584b40.avif
 :alt: Chemical illustration: Two or more amino acids can join together into chains called peptides. In Chapter 15 "Organic Acids and Bases and Some of Their Derivatives" , Section 15.16 "Formation of Amides" , we discussed the reaction between ammonia and a carboxylic acid to form an amide. In a similar reaction, the amino group on one amino acid molecule reacts with the carbo
 
 ``````````
 
 An amide bond joining two amino acid units is called a peptide bond[^chem-6]. Note that the product molecule still has a reactive amino group on the left and a reactive carboxyl group on the right. These can react with additional amino acids to lengthen the peptide. The process can continue until thousands of units have joined, resulting in large proteins.
 
-``````````{figure} /images/section_21/845e1892447f21d1b0abbece7930f344.jpg
+``````````{figure} /images/section_21/845e1892447f21d1b0abbece7930f344.avif
 :alt: Chemical illustration: An amide bond joining two amino acid units is called a peptide bond The amide bond joining two amino acid units in a peptide or protein. . Note that the product molecule still has a reactive amino group on the left and a reactive carboxyl group on the right. These can react with additional amino acids to lengthen the peptide. The process can contin
 
 ``````````
 
 A chain consisting of only two amino acid units is called a *dipeptide*; a chain consisting of three is a *tripeptide*. By convention, peptide and protein structures are depicted with the amino acid whose amino group is free (the N-terminal end) on the left and the amino acid with a free carboxyl group (the C-terminal end) to the right.
 
-``````````{figure} /images/section_21/e8fee7b1e9c1c1cff3447816e529e10f.jpg
+``````````{figure} /images/section_21/e8fee7b1e9c1c1cff3447816e529e10f.avif
 :alt: Chemical illustration: A chain consisting of only two amino acid units is called a dipeptide ; a chain consisting of three is a tripeptide . By convention, peptide and protein structures are depicted with the amino acid whose amino group is free (the N-terminal end) on the left and the amino acid with a free carboxyl group (the C-terminal end) to the right.
 
 ``````````
@@ -797,13 +797,13 @@ Just as millions of different words are spelled with our 26-letter English alpha
 
 ### Answers
 
-1.  1.  ``````````{figure} /images/section_21/11673f1d38b19a90480d2e4f44636525.jpg
+1.  1.  ``````````{figure} /images/section_21/11673f1d38b19a90480d2e4f44636525.avif
         :alt: Chemical illustration: Chapter 18: Amino Acids, Proteins, and Enzymes
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_21/8e5098390ccb1ec2ad6ae60f20028300.jpg
+    2.  ``````````{figure} /images/section_21/8e5098390ccb1ec2ad6ae60f20028300.avif
         :alt: Chemical illustration: Chapter 18: Amino Acids, Proteins, and Enzymes
         
         
@@ -838,7 +838,7 @@ Globular proteins[^chem-9], the other major class, are soluble in aqueous media.
 
 The structure of proteins is generally described as having four organizational levels. The first of these is the primary structure[^chem-10], which is the number and sequence of amino acids in a protein's polypeptide chain or chains, beginning with the free amino group and maintained by the peptide bonds connecting each amino acid to the next. The primary structure of insulin, composed of 51 amino acids, is shown in [Figure 18.2 \"Primary Structure of Human Insulin\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s04-s01-f01).
 
-``````````{figure} /images/section_21/1c0cf9b4785df1547a24bd9c3a27a867.jpg
+``````````{figure} /images/section_21/1c0cf9b4785df1547a24bd9c3a27a867.avif
 :alt: Chemical illustration: Figure 18.2 Primary Structure of Human Insulin
 :name: src-gob-ch18-s04-s01-f01
 
@@ -849,7 +849,7 @@ Human insulin, whose amino acid sequence is shown here, is a hormone that is req
 
 A protein molecule is not a random tangle of polypeptide chains. Instead, the chains are arranged in unique but specific conformations. The term secondary structure[^chem-11] refers to the fixed arrangement of the polypeptide backbone. On the basis of X ray studies, Linus Pauling and Robert Corey postulated that certain proteins or portions of proteins twist into a spiral or a helix. This helix is stabilized by *intrachain* hydrogen bonding between the carbonyl oxygen atom of one amino acid and the amide hydrogen atom four amino acids up the chain (located on the next turn of the helix) and is known as a right-handed α-helix. X ray data indicate that this helix makes one turn for every 3.6 amino acids, and the side chains of these amino acids project outward from the coiled backbone ([Figure 18.3 \"A Ball-and-Stick Model of an α-Helix\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s04-s01-f02)). The α-keratins, found in hair and wool, are exclusively α-helical in conformation. Some proteins, such as gamma globulin, chymotrypsin, and cytochrome c, have little or no helical structure. Others, such as hemoglobin and myoglobin, are helical in certain regions but not in others.
 
-``````````{figure} /images/section_21/79bb1c5101fce9ea91eaa84016a73e2f.jpg
+``````````{figure} /images/section_21/79bb1c5101fce9ea91eaa84016a73e2f.avif
 :alt: Chemical illustration: Figure 18.3 A Ball-and-Stick Model of an α-Helix
 :name: src-gob-ch18-s04-s01-f02
 
@@ -860,7 +860,7 @@ This ball-and-stick model shows the intrachain hydrogen bonding between carbonyl
 
 Another common type of secondary structure, called the *β-pleated sheet conformation*, is a sheetlike arrangement in which two or more extended polypeptide chains (or separate regions on the same chain) are aligned side by side. The aligned segments can run either parallel or antiparallel---that is, the N-terminals can face in the same direction on adjacent chains or in different directions---and are connected by *interchain* hydrogen bonding ([Figure 18.4 \"A Ball-and-Stick Model of the β-Pleated Sheet Structure in Proteins\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s04-s01-f03)). The β-pleated sheet is particularly important in structural proteins, such as silk fibroin. It is also seen in portions of many enzymes, such as carboxypeptidase A and lysozyme.
 
-``````````{figure} /images/section_21/51229446d0888134f4a9856b8213c864.jpg
+``````````{figure} /images/section_21/51229446d0888134f4a9856b8213c864.avif
 :alt: Chemical illustration: Figure 18.4 A Ball-and-Stick Model of the β-Pleated Sheet Structure in Proteins
 :name: src-gob-ch18-s04-s01-f03
 
@@ -871,7 +871,7 @@ The side chains extend above or below the sheet and alternate along the chain. T
 
 Tertiary structure[^chem-12] refers to the unique three-dimensional shape of the protein as a whole, which results from the folding and bending of the protein backbone. The tertiary structure is intimately tied to the proper biochemical functioning of the protein. [Figure 18.5 \"A Ribbon Model of the Three-Dimensional Structure of Insulin\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s04-s01-f04) shows a depiction of the three-dimensional structure of insulin.
 
-``````````{figure} /images/section_21/cc0d7b0cf19a3f672b5deba0fc56b44f.jpg
+``````````{figure} /images/section_21/cc0d7b0cf19a3f672b5deba0fc56b44f.avif
 :alt: Chemical illustration: Figure 18.5 A Ribbon Model of the Three-Dimensional Structure of Insulin
 :name: src-gob-ch18-s04-s01-f04
 
@@ -888,14 +888,14 @@ Four major types of attractive interactions determine the shape and stability of
 
 3\. Disulfide linkages[^chem-15]. Two cysteine amino acid units may be brought close together as the protein molecule folds. Subsequent oxidation and linkage of the sulfur atoms in the highly reactive sulfhydryl (SH) groups leads to the formation of cystine (part (c) of [Figure 18.6 \"Tertiary Protein Structure Interactions\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s04-s01-f05)). Intrachain disulfide linkages are found in many proteins, including insulin (yellow bars in [Figure 18.2 \"Primary Structure of Human Insulin\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s04-s01-f01)) and have a strong stabilizing effect on the tertiary structure.
 
-``````````{figure} /images/section_21/c02399a4fba322ebf86aa960bd158f0d.jpg
+``````````{figure} /images/section_21/c02399a4fba322ebf86aa960bd158f0d.avif
 :alt: Chemical illustration: 3. Disulfide linkages A covalent bond that forms by the oxidation and linkage of two sulfur atoms from the side chains of two cysteine residues. . Two cysteine amino acid units may be brought close together as the protein molecule folds. Subsequent oxidation and linkage of the sulfur atoms in the highly reactive sulfhydryl (SH) groups leads to the 
 
 ``````````
 
 4\. Dispersion forces[^chem-16]. Dispersion forces arise when a normally nonpolar atom becomes momentarily polar due to an uneven distribution of electrons, leading to an instantaneous dipole that induces a shift of electrons in a neighboring nonpolar atom. Dispersion forces are weak but can be important when other types of interactions are either missing or minimal (part (d) of [Figure 18.6 \"Tertiary Protein Structure Interactions\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s04-s01-f05)). This is the case with fibroin, the major protein in silk, in which a high proportion of amino acids in the protein have nonpolar side chains. The term *hydrophobic interaction* is often misused as a synonym for dispersion forces. Hydrophobic interactions arise because water molecules engage in hydrogen bonding with other water molecules (or groups in proteins capable of hydrogen bonding). Because nonpolar groups cannot engage in hydrogen bonding, the protein folds in such a way that these groups are buried in the interior part of the protein structure, minimizing their contact with water.
 
-``````````{figure} /images/section_21/4bcc36743f97d8194661279d48f87367.jpg
+``````````{figure} /images/section_21/4bcc36743f97d8194661279d48f87367.avif
 :alt: Chemical illustration: Figure 18.6 Tertiary Protein Structure Interactions
 :name: src-gob-ch18-s04-s01-f05
 
@@ -918,7 +918,7 @@ Hemoglobin contains four globin subunits, each with a heme group. This conceptua
 Credit: QuadriviumPress; [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). [Source](https://github.com/QuadriviumPress/generalOrganicBiologicalChemistry/blob/main/scripts/render_figures.py).
 ``````````
 
-``````````{figure} /images/section_21/6d9b4af09c98e66f071eb9560fd984ef.jpg
+``````````{figure} /images/section_21/6d9b4af09c98e66f071eb9560fd984ef.avif
 :alt: Chemical illustration: Figure 18.8 Levels of Structure in Proteins
 :name: src-gob-ch18-s04-s01-f07
 
@@ -953,7 +953,7 @@ Table 18.4 Protein Denaturation Methods
 
 Anyone who has fried an egg has observed denaturation. The clear egg white turns opaque as the albumin denatures and coagulates. No one has yet reversed that process. However, given the proper circumstances and enough time, a protein that has unfolded under sufficiently gentle conditions can refold and may again exhibit biological activity ([Figure 18.9 \"Denaturation and Renaturation of a Protein\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s04-s02-f01)). Such evidence suggests that, at least for these proteins, the primary structure determines the secondary and tertiary structure. A given sequence of amino acids seems to adopt its particular three-dimensional arrangement naturally if conditions are right.
 
-``````````{figure} /images/section_21/9e024c11709a6bb80a04338d399c3a20.jpg
+``````````{figure} /images/section_21/9e024c11709a6bb80a04338d399c3a20.avif
 :alt: Chemical illustration: Figure 18.9 Denaturation and Renaturation of a Protein
 :name: src-gob-ch18-s04-s02-f01
 
@@ -1125,7 +1125,7 @@ Table 18.6 Assignment of an Enzyme Classification Number
 
 - - Reaction catalyzed:
 
-  - ``````````{figure} /images/section_21/d7cba09ae63bb89a4d3fcc32a4fe15a6.jpg
+  - ``````````{figure} /images/section_21/d7cba09ae63bb89a4d3fcc32a4fe15a6.avif
     :alt: Chemical illustration: Reaction catalyzed:
     
     
@@ -1205,7 +1205,7 @@ S + E → E--S E--S → P + E
 
 Hydrogen bonding and other electrostatic interactions hold the enzyme and substrate together in the complex. The structural features or functional groups on the enzyme that participate in these interactions are located in a cleft or pocket on the enzyme surface. This pocket, where the enzyme combines with the substrate and transforms the substrate to product, is called the active site[^chem-22] of the enzyme ([Figure 18.10 \"Substrate Binding to the Active Site of an Enzyme\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s06-f01)). It possesses a unique conformation (including correctly positioned bonding groups) that is complementary to the structure of the substrate, so that the enzyme and substrate molecules fit together in much the same manner as a key fits into a tumbler lock. In fact, an early model describing the formation of the enzyme-substrate complex was called the lock-and-key model[^chem-23] ([Figure 18.11 \"The Lock-and-Key Model of Enzyme Action\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s06-f02)). This model portrayed the enzyme as conformationally rigid and able to bond only to substrates that exactly fit the active site.
 
-``````````{figure} /images/section_21/11aacd29092c2bf6edd10e57800cb799.jpg
+``````````{figure} /images/section_21/11aacd29092c2bf6edd10e57800cb799.avif
 :alt: Chemical illustration: Figure 18.10 Substrate Binding to the Active Site of an Enzyme
 :name: src-gob-ch18-s06-f01
 
@@ -1214,7 +1214,7 @@ Hydrogen bonding and other electrostatic interactions hold the enzyme and substr
 The enzyme dihydrofolate reductase is shown with one of its substrates: NADP<sup>+</sup> (a) unbound and (b) bound. The NADP<sup>+</sup> (shown in red) binds to a pocket that is complementary to it in shape and ionic properties.
 ``````````
 
-``````````{figure} /images/section_21/494a8e8421b688f627e00d62c7fd6522.jpg
+``````````{figure} /images/section_21/494a8e8421b688f627e00d62c7fd6522.avif
 :alt: Chemical illustration: Figure 18.11 The Lock-and-Key Model of Enzyme Action
 :name: src-gob-ch18-s06-f02
 
@@ -1225,7 +1225,7 @@ The enzyme dihydrofolate reductase is shown with one of its substrates: NADP<sup
 
 Working out the precise three-dimensional structures of numerous enzymes has enabled chemists to refine the original lock-and-key model of enzyme actions. They discovered that the binding of a substrate often leads to a large conformational change in the enzyme, as well as to changes in the structure of the substrate or substrates. The current theory, known as the induced-fit model[^chem-24], says that enzymes can undergo a change in conformation when they bind substrate molecules, and the active site has a shape complementary to that of the substrate only *after* the substrate is bound, as shown for hexokinase in [Figure 18.12 \"The Induced-Fit Model of Enzyme Action\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s06-f03). After catalysis, the enzyme resumes its original structure.
 
-``````````{figure} /images/section_21/a3d4da672e302a0ef8ad2105d595a340.jpg
+``````````{figure} /images/section_21/a3d4da672e302a0ef8ad2105d595a340.avif
 :alt: Chemical illustration: Figure 18.12 The Induced-Fit Model of Enzyme Action
 :name: src-gob-ch18-s06-f03
 
@@ -1254,7 +1254,7 @@ Solution
 
 One characteristic that distinguishes an enzyme from all other types of catalysts is its *substrate specificity*. An inorganic acid such as sulfuric acid can be used to increase the reaction rates of many different reactions, such as the hydrolysis of disaccharides, polysaccharides, lipids, and proteins, with complete impartiality. In contrast, enzymes are much more specific. Some enzymes act on a single substrate, while other enzymes act on any of a group of related molecules containing a similar functional group or chemical bond. Some enzymes even distinguish between D- and L-stereoisomers, binding one stereoisomer but not the other. Urease, for example, is an enzyme that catalyzes the hydrolysis of a single substrate---urea---but not the closely related compounds methyl urea, thiourea, or biuret. The enzyme carboxypeptidase, on the other hand, is far less specific. It catalyzes the removal of nearly any amino acid from the carboxyl end of any peptide or protein.
 
-``````````{figure} /images/section_21/fde72914c160e46248abb55348300ca2.jpg
+``````````{figure} /images/section_21/fde72914c160e46248abb55348300ca2.avif
 :alt: Chemical illustration: One characteristic that distinguishes an enzyme from all other types of catalysts is its substrate specificity . An inorganic acid such as sulfuric acid can be used to increase the reaction rates of many different reactions, such as the hydrolysis of disaccharides, polysaccharides, lipids, and proteins, with complete impartiality. In contrast, enzy
 
 ``````````
@@ -1331,7 +1331,7 @@ The single most important property of enzymes is the ability to increase the rat
 
 In the presence of a given amount of enzyme, the rate of an enzymatic reaction increases as the substrate concentration increases until a limiting rate is reached, after which further increase in the substrate concentration produces no significant change in the reaction rate (part (a) of [Figure 18.13 \"Concentration versus Reaction Rate\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s07-s01-f01)). At this point, so much substrate is present that essentially all of the enzyme active sites have substrate bound to them. In other words, the enzyme molecules are saturated with substrate. The excess substrate molecules cannot react until the substrate already bound to the enzymes has reacted and been released (or been released without reacting).
 
-``````````{figure} /images/section_21/fdd62bfd8ace9333c101b82f6dce23dc.jpg
+``````````{figure} /images/section_21/fdd62bfd8ace9333c101b82f6dce23dc.avif
 :alt: Chemical illustration: Figure 18.13 Concentration versus Reaction Rate
 :name: src-gob-ch18-s07-s01-f01
 
@@ -1350,7 +1350,7 @@ When the concentration of the enzyme is significantly lower than the concentrati
 
 A general rule of thumb for most chemical reactions is that a temperature rise of 10°C approximately doubles the reaction rate. To some extent, this rule holds for all enzymatic reactions. After a certain point, however, an increase in temperature causes a decrease in the reaction rate, due to denaturation of the protein structure and disruption of the active site (part (a) of [Figure 18.14 \"Temperature and pH versus Concentration\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s07-s03-f01)). For many proteins, denaturation occurs between 45°C and 55°C. Furthermore, even though an enzyme may appear to have a maximum reaction rate between 40°C and 50°C, most biochemical reactions are carried out at lower temperatures because enzymes are not stable at these higher temperatures and will denature after a few minutes.
 
-``````````{figure} /images/section_21/9de13b61d3f051cfd2e49c1abea2ab46.jpg
+``````````{figure} /images/section_21/9de13b61d3f051cfd2e49c1abea2ab46.avif
 :alt: Chemical illustration: Figure 18.14 Temperature and pH versus Concentration
 :name: src-gob-ch18-s07-s03-f01
 
@@ -1444,7 +1444,7 @@ Table 18.7 Poisons as Enzyme Inhibitors
 
 - - diisopropylfluoro-phosphate (DIFP; a nerve poison)
 
-  - ``````````{figure} /images/section_21/b546f6da32af9673ffab55380e23be99.jpg
+  - ``````````{figure} /images/section_21/b546f6da32af9673ffab55380e23be99.avif
     :alt: Chemical illustration: Table 18.7 Poisons as Enzyme Inhibitors
     
     
@@ -1460,7 +1460,7 @@ Table 18.7 Poisons as Enzyme Inhibitors
 
 An irreversible inhibitor[^chem-26] inactivates an enzyme by bonding covalently to a particular group at the active site. The inhibitor-enzyme bond is so strong that the inhibition cannot be reversed by the addition of excess substrate. The nerve gases, especially DIFP, irreversibly inhibit biological systems by forming an enzyme-inhibitor complex with a specific OH group of serine situated at the active sites of certain enzymes. The peptidases trypsin and chymotrypsin contain serine groups at the active site and are inhibited by DIFP.
 
-``````````{figure} /images/section_21/5323c1d53012bce02bdc5417cd5c7dd9.jpg
+``````````{figure} /images/section_21/5323c1d53012bce02bdc5417cd5c7dd9.avif
 :alt: Chemical illustration: An irreversible inhibitor A substance that inactivates an enzyme by bonding covalently to a specific group at the active site. inactivates an enzyme by bonding covalently to a particular group at the active site. The inhibitor-enzyme bond is so strong that the inhibition cannot be reversed by the addition of excess substrate. The nerve gases, espec
 
 ``````````
@@ -1475,7 +1475,7 @@ Studies of competitive inhibition have provided helpful information about certai
 
 A classic example of competitive inhibition is the effect of malonate on the enzyme activity of succinate dehydrogenase ([Figure 18.15 \"Competitive Inhibition\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s08-s02-f01)). Malonate and succinate are the anions of dicarboxylic acids and contain three and four carbon atoms, respectively. The malonate molecule binds to the active site because the spacing of its carboxyl groups is not greatly different from that of succinate. However, no catalytic reaction occurs because malonate does not have a CH<sub>2</sub>CH<sub>2</sub> group to convert to CH=CH. This reaction will also be discussed in connection with the Krebs cycle and energy production. (For more information about the Krebs cycle, see [Chapter 20 \"Energy Metabolism\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20), [Section 20.4 \"Stage III of Catabolism\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20-s04).)
 
-``````````{figure} /images/section_21/c4856898d875b151ce6627716c8a6dc3.jpg
+``````````{figure} /images/section_21/c4856898d875b151ce6627716c8a6dc3.avif
 :alt: Chemical illustration: Figure 18.15 Competitive Inhibition
 :name: src-gob-ch18-s08-s02-f01
 
@@ -1498,7 +1498,7 @@ Several naturally occurring penicillins have been isolated. They are distinguish
 
 The penicillins are effective against gram-positive bacteria (bacteria capable of being stained by Gram's stain) and a few gram-negative bacteria (including the intestinal bacterium *Escherichia coli*). They are effective in the treatment of diphtheria, gonorrhea, pneumonia, syphilis, many pus infections, and certain types of boils. Penicillin G was the earliest penicillin to be used on a wide scale. However, it cannot be administered orally because it is quite unstable; the acidic pH of the stomach converts it to an inactive derivative. The major oral penicillins---penicillin V, ampicillin, and amoxicillin---on the other hand, are acid stable.
 
-``````````{figure} /images/section_21/007428424c06bf2f67ee3d2115a156b8.jpg
+``````````{figure} /images/section_21/007428424c06bf2f67ee3d2115a156b8.avif
 :alt: Chemical illustration: The penicillins are effective against gram-positive bacteria (bacteria capable of being stained by Gram’s stain) and a few gram-negative bacteria (including the intestinal bacterium Escherichia coli ). They are effective in the treatment of diphtheria, gonorrhea, pneumonia, syphilis, many pus infections, and certain types of boils. Penicillin G was
 
 ``````````
@@ -1515,7 +1515,7 @@ Some reversible inhibitors are noncompetitive. A noncompetitive inhibitor[^chem-
 
 Feedback inhibition[^chem-30] is a normal biochemical process that makes use of noncompetitive inhibitors to control some enzymatic activity. In this process, the final product inhibits the enzyme that catalyzes the first step in a series of reactions. Feedback inhibition is used to regulate the synthesis of many amino acids. For example, bacteria synthesize isoleucine from threonine in a series of five enzyme-catalyzed steps. As the concentration of isoleucine increases, some of it binds as a noncompetitive inhibitor to the first enzyme of the series (threonine deaminase), thus bringing about a decrease in the amount of isoleucine being formed ([Figure 18.16 \"Feedback Inhibition of Threonine Deaminase by Isoleucine\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s08-s02-f02)).
 
-``````````{figure} /images/section_21/9734a011dd765df8c8c6de30c7af2eee.jpg
+``````````{figure} /images/section_21/9734a011dd765df8c8c6de30c7af2eee.avif
 :alt: Chemical illustration: Figure 18.16 Feedback Inhibition of Threonine Deaminase by Isoleucine
 :name: src-gob-ch18-s08-s02-f02
 
@@ -1801,7 +1801,7 @@ Simple enzymes consist entirely of one or more amino acid chains. Complex enzyme
 
     1.  the enzyme that catalyzes the removal of a carboxyl group from pyruvate to form acetate
 
-        ``````````{figure} /images/section_21/6b0b24797cd918241fe64bebdce23020.jpg
+        ``````````{figure} /images/section_21/6b0b24797cd918241fe64bebdce23020.avif
         :alt: Chemical illustration: the enzyme that catalyzes the removal of a carboxyl group from pyruvate to form acetate
         
         
@@ -1809,7 +1809,7 @@ Simple enzymes consist entirely of one or more amino acid chains. Complex enzyme
 
     2.  the enzyme that catalyzes the rearrangement of 3-phosphoglycerate to form 2-phosphoglycerate
 
-        ``````````{figure} /images/section_21/144efc51460976550d593ee891a73d24.jpg
+        ``````````{figure} /images/section_21/144efc51460976550d593ee891a73d24.avif
         :alt: Chemical illustration: the enzyme that catalyzes the rearrangement of 3-phosphoglycerate to form 2-phosphoglycerate
         
         
@@ -1830,7 +1830,7 @@ Simple enzymes consist entirely of one or more amino acid chains. Complex enzyme
 
 ### Answers
 
-1.  ``````````{figure} /images/section_21/2ee003d119a1ce96c3b2b9987e48809a.jpg
+1.  ``````````{figure} /images/section_21/2ee003d119a1ce96c3b2b9987e48809a.avif
     :alt: Chemical illustration: Using your knowledge of factors that influence enzyme activity, describe what happens when milk is pasteurized.
     
     
@@ -1840,7 +1840,7 @@ Simple enzymes consist entirely of one or more amino acid chains. Complex enzyme
 
 2.  
 
-3.  ``````````{figure} /images/section_21/314e46bc804ee7c8726e79d3b01f4907.jpg
+3.  ``````````{figure} /images/section_21/314e46bc804ee7c8726e79d3b01f4907.avif
     :alt: Chemical illustration: This amino acid would not be found in proteins because it is not an α-amino acid.
     
     
@@ -1848,7 +1848,7 @@ Simple enzymes consist entirely of one or more amino acid chains. Complex enzyme
 
 4.  
 
-5.  ``````````{figure} /images/section_21/d17b4665241d7410aecc8e906b9f59e8.jpg
+5.  ``````````{figure} /images/section_21/d17b4665241d7410aecc8e906b9f59e8.avif
     :alt: Chemical illustration: This amino acid would not be found in proteins because it is not an α-amino acid.
     
     

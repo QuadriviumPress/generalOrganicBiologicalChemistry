@@ -12,7 +12,7 @@ Besides producing cholesterol, we also ingest some whenever we eat meat or other
 
 Most medical professionals recommend diets that minimize the amount of ingested cholesterol as a way of preventing heart attacks and strokes. Tests are available to measure cholesterol in the blood, and there are several drugs capable of lowering cholesterol levels.
 
-``````````{figure} /images/section_07/d8acfd9426a42fc5f38affef7435f9c0.jpg
+``````````{figure} /images/section_07/d8acfd9426a42fc5f38affef7435f9c0.avif
 :alt: Chemical illustration: Figure 4.1 A Molecular Model of Cholesterol
 :name: src-gob-ch04-f01
 
@@ -41,14 +41,14 @@ You have already seen examples of substances that contain covalent bonds. One su
 
 This concept can be illustrated by using two hydrogen atoms, each of which has a single electron in its valence shell. (For small atoms such as hydrogen atoms, the valence shell will be the first shell, which holds only two electrons.) We can represent the two individual hydrogen atoms as follows:
 
-``````````{figure} /images/section_07/53859a050fd8ae291d44ea991720c00f.jpg
+``````````{figure} /images/section_07/53859a050fd8ae291d44ea991720c00f.avif
 :alt: Chemical illustration: This concept can be illustrated by using two hydrogen atoms, each of which has a single electron in its valence shell. (For small atoms such as hydrogen atoms, the valence shell will be the first shell, which holds only two electrons.) We can represent the two individual hydrogen atoms as follows:
 
 ``````````
 
 In contrast, when two hydrogen atoms get close enough together to share their electrons, they can be represented as follows:
 
-``````````{figure} /images/section_07/8af74d0a50a40384b12e41497db77e77.jpg
+``````````{figure} /images/section_07/8af74d0a50a40384b12e41497db77e77.avif
 :alt: Chemical illustration: In contrast, when two hydrogen atoms get close enough together to share their electrons, they can be represented as follows:
 
 ``````````
@@ -57,21 +57,21 @@ By sharing their valence electrons, both hydrogen atoms now have two electrons i
 
 Chemists frequently use Lewis diagrams to represent covalent bonding in molecular substances. For example, the Lewis diagrams of two separate hydrogen atoms are as follows:
 
-``````````{figure} /images/section_07/ec5f47749bfa8fdb4ff15ad9b5ebf4db.jpg
+``````````{figure} /images/section_07/ec5f47749bfa8fdb4ff15ad9b5ebf4db.avif
 :alt: Chemical illustration: Chemists frequently use Lewis diagrams to represent covalent bonding in molecular substances. For example, the Lewis diagrams of two separate hydrogen atoms are as follows:
 
 ``````````
 
 The Lewis diagram of two hydrogen atoms sharing electrons looks like this:
 
-``````````{figure} /images/section_07/401c52580cf1eb2f5454ad945c3682d9.jpg
+``````````{figure} /images/section_07/401c52580cf1eb2f5454ad945c3682d9.avif
 :alt: Chemical illustration: The Lewis diagram of two hydrogen atoms sharing electrons looks like this:
 
 ``````````
 
 This depiction of molecules is simplified further by using a dash to represent a covalent bond. The hydrogen molecule is then represented as follows:
 
-``````````{figure} /images/section_07/36a110d6a2b14077de9c9c92abba221b.jpg
+``````````{figure} /images/section_07/36a110d6a2b14077de9c9c92abba221b.avif
 :alt: Chemical illustration: This depiction of molecules is simplified further by using a dash to represent a covalent bond. The hydrogen molecule is then represented as follows:
 
 ``````````
@@ -82,21 +82,21 @@ The bond in a hydrogen molecule, measured as the distance between the two nuclei
 
 Fluorine is another element whose atoms bond together in pairs to form *diatomic* (two-atom) molecules. Two separate fluorine atoms have the following electron dot diagrams:
 
-``````````{figure} /images/section_07/f676dbe0c37ec2ca9f34ff93967dc5cb.jpg
+``````````{figure} /images/section_07/f676dbe0c37ec2ca9f34ff93967dc5cb.avif
 :alt: Chemical illustration: Fluorine is another element whose atoms bond together in pairs to form diatomic (two-atom) molecules. Two separate fluorine atoms have the following electron dot diagrams:
 
 ``````````
 
 Each fluorine atom contributes one valence electron, making a single bond and giving each atom a complete valence shell, which fulfills the octet rule:
 
-``````````{figure} /images/section_07/2c959bbfad372b34620eda65aec99986.jpg
+``````````{figure} /images/section_07/2c959bbfad372b34620eda65aec99986.avif
 :alt: Chemical illustration: Each fluorine atom contributes one valence electron, making a single bond and giving each atom a complete valence shell, which fulfills the octet rule:
 
 ``````````
 
 The circles show that each fluorine atom has eight electrons around it. As with hydrogen, we can represent the fluorine molecule with a dash in place of the bonding electrons:
 
-``````````{figure} /images/section_07/15d1db7579f69915a8a3a024fe2de826.jpg
+``````````{figure} /images/section_07/15d1db7579f69915a8a3a024fe2de826.avif
 :alt: Chemical illustration: The circles show that each fluorine atom has eight electrons around it. As with hydrogen, we can represent the fluorine molecule with a dash in place of the bonding electrons:
 
 ``````````
@@ -107,14 +107,14 @@ Each fluorine atom has six electrons, or three pairs of electrons, that are not 
 
 Now that we have looked at electron sharing between atoms of the same element, let us look at covalent bond formation between atoms of different elements. Consider a molecule composed of one hydrogen atom and one fluorine atom:
 
-``````````{figure} /images/section_07/ad18f007334f4dbe0631add49d10a3b3.jpg
+``````````{figure} /images/section_07/ad18f007334f4dbe0631add49d10a3b3.avif
 :alt: Chemical illustration: Now that we have looked at electron sharing between atoms of the same element, let us look at covalent bond formation between atoms of different elements. Consider a molecule composed of one hydrogen atom and one fluorine atom:
 
 ``````````
 
 Each atom needs one additional electron to complete its valence shell. By each contributing one electron, they make the following molecule:
 
-``````````{figure} /images/section_07/6a2525cedd105614a96c0c655e1b851a.jpg
+``````````{figure} /images/section_07/6a2525cedd105614a96c0c655e1b851a.avif
 :alt: Chemical illustration: Each atom needs one additional electron to complete its valence shell. By each contributing one electron, they make the following molecule:
 
 ``````````
@@ -132,7 +132,7 @@ Solution
 
 1.  Chlorine has the same valence shell electron configuration as fluorine, so the Lewis diagram for a molecule composed of two chlorine atoms is similar to the one for fluorine:
 
-    ``````````{figure} /images/section_07/eed7b08d19c1da1224af51bcbc452bec.jpg
+    ``````````{figure} /images/section_07/eed7b08d19c1da1224af51bcbc452bec.avif
     :alt: Chemical illustration: Chlorine has the same valence shell electron configuration as fluorine, so the Lewis diagram for a molecule composed of two chlorine atoms is similar to the one for fluorine:
     
     
@@ -140,7 +140,7 @@ Solution
 
 2.  Bromine has the same valence shell electron configuration as fluorine, so the Lewis diagram for a molecule composed of a hydrogen atom and a bromine atom is similar to that for hydrogen and fluorine:
 
-    ``````````{figure} /images/section_07/7da9829527d58f51bf5d2a09804637a8.jpg
+    ``````````{figure} /images/section_07/7da9829527d58f51bf5d2a09804637a8.avif
     :alt: Chemical illustration: Bromine has the same valence shell electron configuration as fluorine, so the Lewis diagram for a molecule composed of a hydrogen atom and a bromine atom is similar to that for hydrogen and fluorine:
     
     
@@ -156,14 +156,14 @@ Draw the Lewis diagram for each compound.
 
 Larger molecules are constructed in a similar fashion, with some atoms participating in more than one covalent bond. For example, water, with two hydrogen atoms and one oxygen atom, and methane (CH<sub>4</sub>), with one carbon atom and four hydrogen atoms, can be represented as follows:
 
-``````````{figure} /images/section_07/6943594c038dd3a2da09bb899ed7bd7e.jpg
+``````````{figure} /images/section_07/6943594c038dd3a2da09bb899ed7bd7e.avif
 :alt: Chemical illustration: Larger molecules are constructed in a similar fashion, with some atoms participating in more than one covalent bond. For example, water, with two hydrogen atoms and one oxygen atom, and methane (CH 4 ), with one carbon atom and four hydrogen atoms, can be represented as follows:
 
 ``````````
 
 Atoms typically form a characteristic number of covalent bonds in compounds. [Figure 4.2 \"How Many Covalent Bonds Are Formed?\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04-s01-s02-f01) shows the number of covalent bonds various atoms typically form.
 
-``````````{figure} /images/section_07/22482417b6e48c4dad42b65bc7df6335.jpg
+``````````{figure} /images/section_07/22482417b6e48c4dad42b65bc7df6335.avif
 :alt: Chemical illustration: Figure 4.2 How Many Covalent Bonds Are Formed?
 :name: src-gob-ch04-s01-s02-f01
 
@@ -234,7 +234,7 @@ In molecules, there is a pattern to the number of covalent bonds that different 
 
 2.  
 
-3.  ``````````{figure} /images/section_07/11e792b5e5ae5392d8e8ef9cfa01a65f.jpg
+3.  ``````````{figure} /images/section_07/11e792b5e5ae5392d8e8ef9cfa01a65f.avif
     :alt: Chemical illustration: A covalent bond is formed when two atoms share electrons.
     
     
@@ -242,7 +242,7 @@ In molecules, there is a pattern to the number of covalent bonds that different 
 
 4.  
 
-5.  ``````````{figure} /images/section_07/c9813bfc8791306efe5c8f057cfee159.jpg
+5.  ``````````{figure} /images/section_07/c9813bfc8791306efe5c8f057cfee159.avif
     :alt: Chemical illustration: A covalent bond is formed when two atoms share electrons.
     
     
@@ -254,7 +254,7 @@ In molecules, there is a pattern to the number of covalent bonds that different 
 
 8.  
 
-9.  ``````````{figure} /images/section_07/5fe557d9da4fdda4eeacadcc7b1ea637.jpg
+9.  ``````````{figure} /images/section_07/5fe557d9da4fdda4eeacadcc7b1ea637.avif
     :alt: Chemical illustration: A molecule is a discrete combination of atoms; a formula unit is the lowest ratio of ions in a crystal.
     
     
@@ -264,7 +264,7 @@ In molecules, there is a pattern to the number of covalent bonds that different 
 
 10. 
 
-11. ``````````{figure} /images/section_07/4eca5d32adae81361b7ce0bdc4ddc51d.jpg
+11. ``````````{figure} /images/section_07/4eca5d32adae81361b7ce0bdc4ddc51d.avif
     :alt: Chemical illustration: bonding electrons: 4; nonbonding electrons: 4
     
     
@@ -299,7 +299,7 @@ In molecules, there is a pattern to the number of covalent bonds that different 
 
 What elements make covalent bonds? Covalent bonds form when two or more nonmetals combine. For example, both hydrogen and oxygen are nonmetals, and when they combine to make water, they do so by forming covalent bonds. Nonmetal atoms in polyatomic ions are joined by covalent bonds, but the ion as a whole participates in ionic bonding. For example, ammonium chloride has ionic bonds between a polyatomic ion, NH<sub>4</sub><sup>+</sup>, and Cl<sup>−</sup> ions, but within the ammonium ion, the nitrogen and hydrogen atoms are connected by covalent bonds:
 
-``````````{figure} /images/section_07/cdbb825f61fd187a32f41ebcf8eb82fc.jpg
+``````````{figure} /images/section_07/cdbb825f61fd187a32f41ebcf8eb82fc.avif
 :alt: Chemical illustration: What elements make covalent bonds? Covalent bonds form when two or more nonmetals combine. For example, both hydrogen and oxygen are nonmetals, and when they combine to make water, they do so by forming covalent bonds. Nonmetal atoms in polyatomic ions are joined by covalent bonds, but the ion as a whole participates in ionic bonding.
 
 ``````````
@@ -575,7 +575,7 @@ Methane is the simplest organic compound[^chem-8]. Organic compounds are compoun
 
 In many molecules, the octet rule would not be satisfied if each pair of bonded atoms shares two electrons. Consider carbon dioxide (CO<sub>2</sub>). If each oxygen atom shares one electron with the carbon atom, we get the following:
 
-``````````{figure} /images/section_07/280f81067fbf60045f150434958d95e0.jpg
+``````````{figure} /images/section_07/280f81067fbf60045f150434958d95e0.avif
 :alt: Chemical illustration: In many molecules, the octet rule would not be satisfied if each pair of bonded atoms shares two electrons. Consider carbon dioxide (CO 2 ). If each oxygen atom shares one electron with the carbon atom, we get the following:
 
 ``````````
@@ -584,21 +584,21 @@ This does not give the carbon atom a complete octet; you will find only six elec
 
 Sometimes more than one pair of electrons must be shared between two atoms for both atoms to have an octet. In carbon dioxide, a second electron from each oxygen atom is also shared with the central carbon atom, and the carbon atom shares one more electron with each oxygen atom:
 
-``````````{figure} /images/section_07/ec9805c66f326694ce318682f1d1cad8.jpg
+``````````{figure} /images/section_07/ec9805c66f326694ce318682f1d1cad8.avif
 :alt: Chemical illustration: Sometimes more than one pair of electrons must be shared between two atoms for both atoms to have an octet. In carbon dioxide, a second electron from each oxygen atom is also shared with the central carbon atom, and the carbon atom shares one more electron with each oxygen atom:
 
 ``````````
 
 In this arrangement, the carbon atom shares four electrons (two pairs) with the oxygen atom on the left and four electrons with the oxygen atom on the right. There are now eight electrons around each atom. Two pairs of electrons shared between two atoms make a double bond[^chem-9] between the atoms, which is represented by a double dash:
 
-``````````{figure} /images/section_07/9d06701edbe255e214cb9a2ce9003531.jpg
+``````````{figure} /images/section_07/9d06701edbe255e214cb9a2ce9003531.avif
 :alt: Chemical illustration: In this arrangement, the carbon atom shares four electrons (two pairs) with the oxygen atom on the left and four electrons with the oxygen atom on the right. There are now eight electrons around each atom. Two pairs of electrons shared between two atoms make a double bond between the atoms, which is represented by a double dash:
 
 ``````````
 
 Some molecules contain triple bonds[^chem-10], covalent bonds in which *three* pairs of electrons are shared by two atoms. A simple compound that has a triple bond is acetylene (C<sub>2</sub>H<sub>2</sub>), whose Lewis diagram is as follows:
 
-``````````{figure} /images/section_07/d0933412cceac72020a327dded8fd804.jpg
+``````````{figure} /images/section_07/d0933412cceac72020a327dded8fd804.avif
 :alt: Chemical illustration: Some molecules contain triple bonds, covalent bonds in which three pairs of electrons are shared by two atoms. A simple compound that has a triple bond is acetylene (C 2 H 2 ), whose Lewis diagram is as follows:
 
 ``````````
@@ -614,7 +614,7 @@ Solution
 
 1.  The bond between the two nitrogen atoms is a triple bond. The Lewis diagram for N<sub>2</sub> is as follows:
 
-    ``````````{figure} /images/section_07/7ee2e7f80b0867e2007952aefc89f327.jpg
+    ``````````{figure} /images/section_07/7ee2e7f80b0867e2007952aefc89f327.avif
     :alt: Chemical illustration: The bond between the two nitrogen atoms is a triple bond. The Lewis diagram for N 2 is as follows:
     
     
@@ -622,7 +622,7 @@ Solution
 
 2.  In CH<sub>2</sub>O, the central atom is surrounded by two different types of atoms. The Lewis diagram that fills each atom's valence electron shell is as follows:
 
-    ``````````{figure} /images/section_07/26767d460241c67552135369cdbeb601.jpg
+    ``````````{figure} /images/section_07/26767d460241c67552135369cdbeb601.avif
     :alt: Chemical illustration: In CH 2 O, the central atom is surrounded by two different types of atoms. The Lewis diagram that fills each atom’s valence electron shell is as follows:
     
     
@@ -676,19 +676,19 @@ Draw the Lewis diagram for each molecule.
 
 ### Answers
 
-1.  1.  ``````````{figure} /images/section_07/cf8030a489ed7229e976864510dddeda.jpg
+1.  1.  ``````````{figure} /images/section_07/cf8030a489ed7229e976864510dddeda.avif
         :alt: Chemical illustration: Chapter 4: Covalent Bonding and Simple Molecular Compounds
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_07/eb3d52a3b0cd89249c6f7580d2f1012f.jpg
+    2.  ``````````{figure} /images/section_07/eb3d52a3b0cd89249c6f7580d2f1012f.avif
         :alt: Chemical illustration: Chapter 4: Covalent Bonding and Simple Molecular Compounds
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_07/4456c380780e30a15e5ddb0e1a6e3606.jpg
+    3.  ``````````{figure} /images/section_07/4456c380780e30a15e5ddb0e1a6e3606.avif
         :alt: Chemical illustration: Chapter 4: Covalent Bonding and Simple Molecular Compounds
         
         
@@ -792,7 +792,7 @@ Table 4.3 Comparison of Bond Lengths for Single and Multiple Bonds
 
 Although we defined covalent bonding as electron sharing, the electrons in a covalent bond are not always shared equally by the two bonded atoms. Unless the bond connects two atoms of the same element, there will always be one atom that attracts the electrons in the bond more strongly than the other atom does, as shown in [Figure 4.3 \"Polar versus Nonpolar Covalent Bonds\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04-s04-s02-f01). When such an imbalance occurs, there is a resulting buildup of some negative charge (called a partial negative charge and designated δ−) on one side of the bond and some positive charge (designated δ+) on the other side of the bond. A covalent bond that has an unequal sharing of electrons, as in part (b) of [Figure 4.3 \"Polar versus Nonpolar Covalent Bonds\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04-s04-s02-f01), is called a polar covalent bond[^chem-11]. A covalent bond that has an equal sharing of electrons (part (a) of [Figure 4.3 \"Polar versus Nonpolar Covalent Bonds\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04-s04-s02-f01)) is called a nonpolar covalent bond[^chem-12].
 
-``````````{figure} /images/section_07/a63736e6eabf6300d625e2438ddfeaa7.jpg
+``````````{figure} /images/section_07/a63736e6eabf6300d625e2438ddfeaa7.avif
 :alt: Chemical illustration: Figure 4.3 Polar versus Nonpolar Covalent Bonds
 :name: src-gob-ch04-s04-s02-f01
 
@@ -803,7 +803,7 @@ Although we defined covalent bonding as electron sharing, the electrons in a cov
 
 Any covalent bond between atoms of different elements is a polar bond, but the degree of polarity varies widely. Some bonds between different elements are only minimally polar, while others are strongly polar. Ionic bonds can be considered the ultimate in polarity, with electrons being transferred rather than shared. To judge the relative polarity of a covalent bond, chemists use electronegativity[^chem-13], which is a relative measure of how strongly an atom attracts electrons when it forms a covalent bond. There are various numerical scales for rating electronegativity. [Figure 4.4 \"Electronegativities of Various Elements\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04-s04-s02-f02) shows one of the most popular---the Pauling scale. The polarity of a covalent bond can be judged by determining the difference in the electronegativities of the two atoms making the bond. The greater the difference in electronegativities, the greater the imbalance of electron sharing in the bond. Although there are no hard and fast rules, the general rule is if the difference in electronegativities is less than about 0.4, the bond is considered nonpolar; if the difference is greater than 0.4, the bond is considered polar. If the difference in electronegativities is large enough (generally greater than about 1.8), the resulting compound is considered ionic rather than covalent. An electronegativity difference of zero, of course, indicates a nonpolar covalent bond.
 
-``````````{figure} /images/section_07/0b3884eacaf2db8be97ff0dc7ccaaae1.jpg
+``````````{figure} /images/section_07/0b3884eacaf2db8be97ff0dc7ccaaae1.avif
 :alt: Chemical illustration: Figure 4.4 Electronegativities of Various Elements
 :name: src-gob-ch04-s04-s02-f02
 
@@ -861,7 +861,7 @@ Describe the electronegativity difference between each pair of atoms and the res
 
 When a molecule's bonds are polar, the molecule as a whole can display an uneven distribution of charge, depending on how the individual bonds are oriented. For example, the orientation of the two O--H bonds in a water molecule ([Figure 4.5 \"Physical Properties and Polarity\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04-s04-s02-f03)) is bent: one end of the molecule has a partial positive charge, and the other end has a partial negative charge. In short, the molecule itself is polar. The polarity of water has an enormous impact on its physical and chemical properties. (For example, the boiling point of water \[100°C\] is high for such a small molecule and is due to the fact that polar molecules attract each other strongly.) In contrast, while the two C=O bonds in carbon dioxide are polar, they lie directly opposite each other and so cancel each other's effects. Thus, carbon dioxide molecules are nonpolar overall. This lack of polarity influences some of carbon dioxide's properties. (For example, carbon dioxide becomes a gas at −77°C, almost 200° lower than the temperature at which water boils.)
 
-``````````{figure} /images/section_07/b193ab90ae5f7a8078b804c00b2f57f3.jpg
+``````````{figure} /images/section_07/b193ab90ae5f7a8078b804c00b2f57f3.avif
 :alt: Chemical illustration: Figure 4.5 Physical Properties and Polarity
 :name: src-gob-ch04-s04-s02-f03
 
@@ -1092,14 +1092,14 @@ What is the molecular mass of each covalent compound?
 
 Unlike ionic compounds, with their extended crystal lattices, covalent molecules are discrete units with specific three-dimensional shapes. The shape of a molecule is determined by the fact that covalent bonds, which are composed of negatively charged electrons, tend to repel one another. This concept is called the valence shell electron pair repulsion (VSEPR)[^chem-15] theory. For example, the two covalent bonds in BeCl<sub>2</sub> stay as far from each other as possible, ending up 180° apart from each other. The result is a linear molecule:
 
-``````````{figure} /images/section_07/81c99548c102d66297c59c22993151a1.jpg
+``````````{figure} /images/section_07/81c99548c102d66297c59c22993151a1.avif
 :alt: Chemical illustration: Unlike ionic compounds, with their extended crystal lattices, covalent molecules are discrete units with specific three-dimensional shapes. The shape of a molecule is determined by the fact that covalent bonds, which are composed of negatively charged electrons, tend to repel one another. This concept is called the valence shell electron pair repulsion (VSEPR) theory.
 
 ``````````
 
 The three covalent bonds in BF<sub>3</sub> repel each other to form 120° angles in a plane, in a shape called *trigonal planar*:
 
-``````````{figure} /images/section_07/93d0820a6443c399306e728fdcf3999b.jpg
+``````````{figure} /images/section_07/93d0820a6443c399306e728fdcf3999b.avif
 :alt: Chemical illustration: The three covalent bonds in BF 3 repel each other to form 120° angles in a plane, in a shape called trigonal planar :
 
 ``````````
@@ -1114,21 +1114,21 @@ Try sticking three toothpicks into a marshmallow or a gumdrop and see if you can
 
 The four covalent bonds in CCl<sub>4</sub> arrange themselves three dimensionally, pointing toward the corner of a tetrahedron and making bond angles of 109.5°:
 
-``````````{figure} /images/section_07/f6e3d55ee543588cea3e59fb3ebeadd8.jpg
+``````````{figure} /images/section_07/f6e3d55ee543588cea3e59fb3ebeadd8.avif
 :alt: Chemical illustration: The four covalent bonds in CCl 4 arrange themselves three dimensionally, pointing toward the corner of a tetrahedron and making bond angles of 109.5°:
 
 ``````````
 
 Molecules with lone electron pairs around the central atom have a shape based on the position of the atoms, not the electron pairs. For example, NH<sub>3</sub> has one lone electron pair and three bonded electron pairs. These four electron pairs repel each other and adopt a tetrahedral arrangement:
 
-``````````{figure} /images/section_07/f5536ccbb929b7594426caca71d57e60.jpg
+``````````{figure} /images/section_07/f5536ccbb929b7594426caca71d57e60.avif
 :alt: Chemical illustration: Molecules with lone electron pairs around the central atom have a shape based on the position of the atoms, not the electron pairs. For example, NH 3 has one lone electron pair and three bonded electron pairs. These four electron pairs repel each other and adopt a tetrahedral arrangement:
 
 ``````````
 
 However, the shape of the molecule is described in terms of the positions of the atoms, not the lone electron pairs. Thus, NH<sub>3</sub> is said to have a pyramidal shape, not a tetrahedral one. Similarly, H<sub>2</sub>O has two lone pairs of electrons around the central oxygen atom, in addition to the two bonded pairs:
 
-``````````{figure} /images/section_07/ec012e52ba7333c1d21b6df08a71165f.jpg
+``````````{figure} /images/section_07/ec012e52ba7333c1d21b6df08a71165f.avif
 :alt: Chemical illustration: However, the shape of the molecule is described in terms of the positions of the atoms, not the lone electron pairs. Thus, NH 3 is said to have a pyramidal shape, not a tetrahedral one. Similarly, H 2 O has two lone pairs of electrons around the central oxygen atom, in addition to the two bonded pairs:
 
 ``````````
@@ -1137,7 +1137,7 @@ Although the four electron pairs adopt a tetrahedral arrangement due to repulsio
 
 In determining the shapes of molecules, it is useful to first determine the Lewis diagram for a molecule. The shapes of molecules with multiple bonds are determined by treating the multiple bonds as one bond. Thus, CH<sub>2</sub>O has a shape similar to that of BF<sub>3</sub>:
 
-``````````{figure} /images/section_07/3a94aeae081dcbd084d95ed40386bcb9.jpg
+``````````{figure} /images/section_07/3a94aeae081dcbd084d95ed40386bcb9.avif
 :alt: Chemical illustration: In determining the shapes of molecules, it is useful to first determine the Lewis diagram for a molecule. The shapes of molecules with multiple bonds are determined by treating the multiple bonds as one bond. Thus, CH 2 O has a shape similar to that of BF 3 :
 
 ``````````
@@ -1153,7 +1153,7 @@ Solution
 
 1.  The Lewis diagram for PCl<sub>3</sub> is as follows:
 
-    ``````````{figure} /images/section_07/455567ffc247811ffd5dd93f16ff3064.jpg
+    ``````````{figure} /images/section_07/455567ffc247811ffd5dd93f16ff3064.avif
     :alt: Chemical illustration: The Lewis diagram for PCl 3 is as follows:
     
     
@@ -1163,7 +1163,7 @@ Solution
 
 2.  The Lewis diagram for CO<sub>2</sub> is as follows:
 
-    ``````````{figure} /images/section_07/6326e60937f243cfebaabd7a00bd2b4d.jpg
+    ``````````{figure} /images/section_07/6326e60937f243cfebaabd7a00bd2b4d.avif
     :alt: Chemical illustration: The Lewis diagram for CO 2 is as follows:
     
     
@@ -1282,7 +1282,7 @@ Most organic chemicals are covalent compounds, which is why we introduce organic
 
 The simplest organic compounds are the hydrocarbons[^chem-17], compounds composed of carbon and hydrogen atoms only. Some hydrocarbons have only single bonds and appear as a chain (which can be a straight chain or can have branches) of carbon atoms also bonded to hydrogen atoms. These hydrocarbons are called alkanes (saturated hydrocarbons)[^chem-18]. Each alkane has a characteristic, systematic name depending on the number of carbon atoms in the molecule. These names consist of a stem that indicates the number of carbon atoms in the chain plus the ending -*ane*. The stem *meth*- means one carbon atom, so methane is an alkane with one carbon atom. Similarly, the stem *eth*- means two carbon atoms; ethane is an alkane with two carbon atoms. Continuing, the stem *prop*- means three carbon atoms, so propane is an alkane with three carbon atoms. [Figure 4.6 \"Formulas and Molecular Models of the Three Simplest Alkanes\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04-s06-f01) gives the formulas and the molecular models of the three simplest alkanes. (For more information about alkanes, see [Chapter 12 \"Organic Chemistry: Alkanes and Halogenated Hydrocarbons\"](/chapters/ch-12-organic-chemistry-alkanes-and-.md#src-gob-ch12).)
 
-``````````{figure} /images/section_07/92cfa5ee0e72208794d60b47a81733ea.jpg
+``````````{figure} /images/section_07/92cfa5ee0e72208794d60b47a81733ea.avif
 :alt: Chemical illustration: Figure 4.6 Formulas and Molecular Models of the Three Simplest Alkanes
 :name: src-gob-ch04-s06-f01
 
@@ -1293,7 +1293,7 @@ The three smallest alkanes are methane, ethane, and propane.
 
 Some hydrocarbons have one or more carbon--carbon double bonds (denoted C=C). These hydrocarbons are called alkenes[^chem-19]. [Figure 4.7 \"Formulas and Molecular Models of the Two Simplest Alkenes\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04-s06-f02) shows the formulas and the molecular models of the two simplest alkenes. Note that the names of alkenes have the same stem as the alkane with the same number of carbon atoms in its chain but have the ending -*ene*. Thus, ethene is an alkene with two carbon atoms per molecule, and propene is a compound with three carbon atoms and one double bond.
 
-``````````{figure} /images/section_07/388292d2cba1612531fc7ce68f3329a3.jpg
+``````````{figure} /images/section_07/388292d2cba1612531fc7ce68f3329a3.avif
 :alt: Chemical illustration: Figure 4.7 Formulas and Molecular Models of the Two Simplest Alkenes
 :name: src-gob-ch04-s06-f02
 
@@ -1304,7 +1304,7 @@ Ethene is commonly called ethylene, while propene is commonly called propylene.
 
 Alkynes[^chem-20] are hydrocarbons with a carbon--carbon triple bond (denoted C≡C) as part of their carbon skeleton. [Figure 4.8 \"Formulas and Molecular Models of the Two Simplest Alkynes\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04-s06-f03) shows the formulas and the molecular models of the two simplest alkynes and their systematic names. The names for alkynes have the same stems as for alkanes but with the ending -*yne*. (For more information about alkenes and alkynes, see [Chapter 13 \"Unsaturated and Aromatic Hydrocarbons\"](/chapters/ch-13-unsaturated-and-aromatic-hydro.md#src-gob-ch13).)
 
-``````````{figure} /images/section_07/44d0f85d59419c94e39e71feed3baa54.jpg
+``````````{figure} /images/section_07/44d0f85d59419c94e39e71feed3baa54.avif
 :alt: Chemical illustration: Figure 4.8 Formulas and Molecular Models of the Two Simplest Alkynes
 :name: src-gob-ch04-s06-f03
 
@@ -1331,7 +1331,7 @@ Recently, certain fats called trans fats have been implicated in the presence of
 
 Since 1992, the US Department of Agriculture has been promoting a food pyramid that gives a simple, visual picture of how much of what kind of foods make up a good, balanced diet. It recommends eating as few fats as possible. Although nutritionists recognize that some fat is necessary (and largely unavoidable, even by strict vegetarians), they emphasize that a large proportion of any fat, saturated or unsaturated, in the diet is unhealthy. Even so, a difference as simple as the difference between a single and double carbon--carbon bond can have a significant impact on health.
 
-``````````{figure} /images/section_07/fe38a48d92e0f2367280277cb454b09c.jpg
+``````````{figure} /images/section_07/fe38a48d92e0f2367280277cb454b09c.avif
 :alt: Chemical illustration: Since 1992, the US Department of Agriculture has been promoting a food pyramid that gives a simple, visual picture of how much of what kind of foods make up a good, balanced diet. It recommends eating as few fats as possible. Although nutritionists recognize that some fat is necessary (and largely unavoidable, even by strict vegetarians), they emph
 
 The food pyramid has suggestions for the number of daily servings of each type of food.
@@ -1345,7 +1345,7 @@ The carbon--carbon double and triple bonds are examples of functional groups[^ch
 
 If an OH group (also called a hydroxyl group) is substituted for a hydrogen atom in a hydrocarbon molecule, the compound is an alcohol[^chem-22]. Alcohols are named using the parent hydrocarbon name but with the final -*e* dropped and the suffix -*ol* attached. The two simplest alcohols are methanol and ethanol. [Figure 4.9 \"The Two Simplest Organic Alcohol Compounds\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04-s06-f04) shows their formulas along with a molecular model of each.
 
-``````````{figure} /images/section_07/df0037bec7a798b1168f544b4499340d.jpg
+``````````{figure} /images/section_07/df0037bec7a798b1168f544b4499340d.avif
 :alt: Chemical illustration: Figure 4.9 The Two Simplest Organic Alcohol Compounds
 :name: src-gob-ch04-s06-f04
 
@@ -1368,7 +1368,7 @@ Ethanol (also called ethyl alcohol) is the alcohol in alcoholic beverages. Other
 
 Another important family of organic compounds has a carboxyl group[^chem-23], in which a carbon atom is double-bonded to an oxygen atom and to an OH group. Compounds with a carboxyl functional group are called carboxylic acids[^chem-24], and their names end in -*oic acid*. [Figure 4.10 \"The Two Smallest Organic Acids\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04-s06-f05) shows the formulas and the molecular models of the two simplest carboxylic acids, perhaps best known by the common names formic acid and acetic acid. The carboxyl group is sometimes written in molecules as COOH.
 
-``````````{figure} /images/section_07/e7fb6ec74a9613f4e9df9890d48bb4a0.jpg
+``````````{figure} /images/section_07/e7fb6ec74a9613f4e9df9890d48bb4a0.avif
 :alt: Chemical illustration: Figure 4.10 The Two Smallest Organic Acids
 :name: src-gob-ch04-s06-f05
 
@@ -1385,19 +1385,19 @@ Identify the functional group(s) in each molecule as a double bond, a triple bon
 
 1.  CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>OH
 
-2.  ``````````{figure} /images/section_07/b398bf617efc6276f4d064ff67fdb9b2.jpg
+2.  ``````````{figure} /images/section_07/b398bf617efc6276f4d064ff67fdb9b2.avif
     :alt: Chemical illustration: Identify the functional group(s) in each molecule as a double bond, a triple bond, an alcohol, or a carboxyl.
     
     
     ``````````
 
-3.  ``````````{figure} /images/section_07/6ff3ed44437ff5d4a8dcbdd44b659351.jpg
+3.  ``````````{figure} /images/section_07/6ff3ed44437ff5d4a8dcbdd44b659351.avif
     :alt: Chemical illustration: Identify the functional group(s) in each molecule as a double bond, a triple bond, an alcohol, or a carboxyl.
     
     
     ``````````
 
-4.  ``````````{figure} /images/section_07/2eed86ef8d47f868931068ffc54450a9.jpg
+4.  ``````````{figure} /images/section_07/2eed86ef8d47f868931068ffc54450a9.avif
     :alt: Chemical illustration: Identify the functional group(s) in each molecule as a double bond, a triple bond, an alcohol, or a carboxyl.
     
     
@@ -1416,7 +1416,7 @@ Identify the functional group(s) in each molecule as a double bond, a triple bon
 
 1.   
 
-    ``````````{figure} /images/section_07/3802941d5534289b0a97beca854a6343.jpg
+    ``````````{figure} /images/section_07/3802941d5534289b0a97beca854a6343.avif
     :alt: Chemical illustration: Chapter 4: Covalent Bonding and Simple Molecular Compounds
     
     
@@ -1424,7 +1424,7 @@ Identify the functional group(s) in each molecule as a double bond, a triple bon
 
 2.   
 
-    ``````````{figure} /images/section_07/64d0f95b65074c869bbf6a862099c22d.jpg
+    ``````````{figure} /images/section_07/64d0f95b65074c869bbf6a862099c22d.avif
     :alt: Chemical illustration: Chapter 4: Covalent Bonding and Simple Molecular Compounds
     
     
@@ -1432,7 +1432,7 @@ Identify the functional group(s) in each molecule as a double bond, a triple bon
 
 3.   
 
-    ``````````{figure} /images/section_07/ddfd6b94addb3a7fa255a46a0875061c.jpg
+    ``````````{figure} /images/section_07/ddfd6b94addb3a7fa255a46a0875061c.avif
     :alt: Chemical illustration: Chapter 4: Covalent Bonding and Simple Molecular Compounds
     
     
@@ -1440,7 +1440,7 @@ Identify the functional group(s) in each molecule as a double bond, a triple bon
 
 4.   
 
-    ``````````{figure} /images/section_07/8e994eaf896cb72e423625e76471b41b.jpg
+    ``````````{figure} /images/section_07/8e994eaf896cb72e423625e76471b41b.avif
     :alt: Chemical illustration: Chapter 4: Covalent Bonding and Simple Molecular Compounds
     
     
@@ -1483,25 +1483,25 @@ Another aspect of a forensic chemist's job is testifying in court. Judges and ju
 
 3.  Identify the type of hydrocarbon in each structure.
 
-    1.  ``````````{figure} /images/section_07/b58c4e1c2bebf52822af71ad89aafed8.jpg
+    1.  ``````````{figure} /images/section_07/b58c4e1c2bebf52822af71ad89aafed8.avif
         :alt: Chemical illustration: Identify the type of hydrocarbon in each structure.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_07/c6e4a40b76b8c22c1e70b2fe335b7df8.jpg
+    2.  ``````````{figure} /images/section_07/c6e4a40b76b8c22c1e70b2fe335b7df8.avif
         :alt: Chemical illustration: Identify the type of hydrocarbon in each structure.
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_07/7733dbbcdb5d44dd6915124fff901e99.jpg
+    3.  ``````````{figure} /images/section_07/7733dbbcdb5d44dd6915124fff901e99.avif
         :alt: Chemical illustration: Identify the type of hydrocarbon in each structure.
         
         
         ``````````
 
-    4.  ``````````{figure} /images/section_07/4ee9c304271e80446e9588a8c17a7ad7.jpg
+    4.  ``````````{figure} /images/section_07/4ee9c304271e80446e9588a8c17a7ad7.avif
         :alt: Chemical illustration: Identify the type of hydrocarbon in each structure.
         
         
@@ -1509,25 +1509,25 @@ Another aspect of a forensic chemist's job is testifying in court. Judges and ju
 
 4.  Identify the type of hydrocarbon in each structure.
 
-    1.  ``````````{figure} /images/section_07/c88ed6bb56a33246a45c5dafa3567ae3.jpg
+    1.  ``````````{figure} /images/section_07/c88ed6bb56a33246a45c5dafa3567ae3.avif
         :alt: Chemical illustration: Identify the type of hydrocarbon in each structure.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_07/8c102bc6b826571563f43f82f298df69.jpg
+    2.  ``````````{figure} /images/section_07/8c102bc6b826571563f43f82f298df69.avif
         :alt: Chemical illustration: Identify the type of hydrocarbon in each structure.
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_07/19711784f729d53f416220da791cd97f.jpg
+    3.  ``````````{figure} /images/section_07/19711784f729d53f416220da791cd97f.avif
         :alt: Chemical illustration: Identify the type of hydrocarbon in each structure.
         
         
         ``````````
 
-    4.  ``````````{figure} /images/section_07/28cf1da37c0547e63e10a40b2bf3fab7.jpg
+    4.  ``````````{figure} /images/section_07/28cf1da37c0547e63e10a40b2bf3fab7.avif
         :alt: Chemical illustration: Identify the type of hydrocarbon in each structure.
         
         
@@ -1535,25 +1535,25 @@ Another aspect of a forensic chemist's job is testifying in court. Judges and ju
 
 5.  Identify the functional group(s) in each molecule.
 
-    1.  ``````````{figure} /images/section_07/14b05e7e95f733fd2e2a0a422b994d4f.jpg
+    1.  ``````````{figure} /images/section_07/14b05e7e95f733fd2e2a0a422b994d4f.avif
         :alt: Chemical illustration: Identify the functional group(s) in each molecule.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_07/1cf2d67dc542e4014b1c5cda37cd35b4.jpg
+    2.  ``````````{figure} /images/section_07/1cf2d67dc542e4014b1c5cda37cd35b4.avif
         :alt: Chemical illustration: Identify the functional group(s) in each molecule.
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_07/edd227c793f861cc9b94d1ea7e4222f9.jpg
+    3.  ``````````{figure} /images/section_07/edd227c793f861cc9b94d1ea7e4222f9.avif
         :alt: Chemical illustration: Identify the functional group(s) in each molecule.
         
         
         ``````````
 
-    4.  ``````````{figure} /images/section_07/c349e369f883916c09ca07ed30a42778.jpg
+    4.  ``````````{figure} /images/section_07/c349e369f883916c09ca07ed30a42778.avif
         :alt: Chemical illustration: Identify the functional group(s) in each molecule.
         
         
@@ -1561,25 +1561,25 @@ Another aspect of a forensic chemist's job is testifying in court. Judges and ju
 
 6.  Identify the functional group(s) in each molecule.
 
-    1.  ``````````{figure} /images/section_07/2759f948bec3023eda3c8d4c9c986fd0.jpg
+    1.  ``````````{figure} /images/section_07/2759f948bec3023eda3c8d4c9c986fd0.avif
         :alt: Chemical illustration: Identify the functional group(s) in each molecule.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_07/188c3699b616d3aed430f828a5326999.jpg
+    2.  ``````````{figure} /images/section_07/188c3699b616d3aed430f828a5326999.avif
         :alt: Chemical illustration: Identify the functional group(s) in each molecule.
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_07/9c82c99b443244af717f813dc4a88883.jpg
+    3.  ``````````{figure} /images/section_07/9c82c99b443244af717f813dc4a88883.avif
         :alt: Chemical illustration: Identify the functional group(s) in each molecule.
         
         
         ``````````
 
-    4.  ``````````{figure} /images/section_07/55913bc245b5e841bce28b79c54383b4.jpg
+    4.  ``````````{figure} /images/section_07/55913bc245b5e841bce28b79c54383b4.avif
         :alt: Chemical illustration: Identify the functional group(s) in each molecule.
         
         
@@ -1647,7 +1647,7 @@ The mass of a molecule is called its **molecular mass** and is the sum of the ma
 
 5.  Acetic acid has the following structure:
 
-    ``````````{figure} /images/section_07/84022604cdbd3d05aa5c5b6641d70445.jpg
+    ``````````{figure} /images/section_07/84022604cdbd3d05aa5c5b6641d70445.avif
     :alt: Chemical illustration: Acetic acid has the following structure:
     
     
@@ -1655,7 +1655,7 @@ The mass of a molecule is called its **molecular mass** and is the sum of the ma
 
     This molecule can lose a hydrogen ion (H<sup>+</sup>) and the resulting anion can combine with other cations, such as Na<sup>+</sup>:
 
-    ``````````{figure} /images/section_07/12dffecc94602cc432ca30d1e1ee25f4.jpg
+    ``````````{figure} /images/section_07/12dffecc94602cc432ca30d1e1ee25f4.avif
     :alt: Chemical illustration: This molecule can lose a hydrogen ion (H + ) and the resulting anion can combine with other cations, such as Na + :
     
     
@@ -1679,7 +1679,7 @@ The mass of a molecule is called its **molecular mass** and is the sum of the ma
 
 13. Acetaminophen, a popular painkiller, has the following structure:
 
-    ``````````{figure} /images/section_07/d619293cd90f70d2afaffd23c5cccf08.jpg
+    ``````````{figure} /images/section_07/d619293cd90f70d2afaffd23c5cccf08.avif
     :alt: Chemical illustration: Acetaminophen, a popular painkiller, has the following structure:
     
     
@@ -1689,7 +1689,7 @@ The mass of a molecule is called its **molecular mass** and is the sum of the ma
 
 14. Glutamic acid is the parent compound of monosodium glutamate (known as MSG), which is used as a flavor enhancer. Glutamic acid has the following structure:
 
-    ``````````{figure} /images/section_07/53843688ab5a00387b2f1402247279ab.jpg
+    ``````````{figure} /images/section_07/53843688ab5a00387b2f1402247279ab.avif
     :alt: Chemical illustration: Glutamic acid is the parent compound of monosodium glutamate (known as MSG), which is used as a flavor enhancer. Glutamic acid has the following structure:
     
     

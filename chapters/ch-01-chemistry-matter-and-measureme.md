@@ -29,7 +29,7 @@ Chemistry is one branch of science. Science[^chem-3] is the process by which we 
 
 Although we divide science into different fields, there is much overlap among them. For example, some biologists and chemists work in both fields so much that their work is called biochemistry. Similarly, geology and chemistry overlap in the field called geochemistry. [Figure 1.1 \"The Relationships between Some of the Major Branches of Science\"](/chapters/ch-01-chemistry-matter-and-measureme.md#src-gob-ch01-s01-f01) shows how many of the individual fields of science are related.
 
-``````````{figure} /images/section_04/b46db0ddd0d06ea33f2d1b59a9a2c240.jpg
+``````````{figure} /images/section_04/b46db0ddd0d06ea33f2d1b59a9a2c240.avif
 :alt: Chemical illustration: Figure 1.1 The Relationships between Some of the Major Branches of Science
 :name: src-gob-ch01-s01-f01
 
@@ -89,7 +89,7 @@ Which fields of study are branches of science?
 
 How do scientists work? Generally, they follow a process called the scientific method. The scientific method[^chem-4] is an organized procedure for learning answers to questions. To find the answer to a question (for example, "Why do birds fly toward Earth's equator during the cold months?"), a scientist goes through the following steps, which are also illustrated in [Figure 1.2 \"The General Steps of the Scientific Method\"](/chapters/ch-01-chemistry-matter-and-measureme.md#src-gob-ch01-s01-f02):
 
-``````````{figure} /images/section_04/c85b3cd363e754679a778e5e69858637.jpg
+``````````{figure} /images/section_04/c85b3cd363e754679a778e5e69858637.avif
 :alt: Chemical illustration: Figure 1.2 The General Steps of the Scientific Method
 :name: src-gob-ch01-s01-f02
 
@@ -236,7 +236,7 @@ Sometimes the word *pure* is added to substance, but this is not absolutely nece
 
 The smallest part of an element that maintains the identity of that element is called an atom[^chem-12]. Atoms are extremely tiny; to make a line 1 inch long, you would need 217 million iron atoms. The smallest part of a compound that maintains the identity of that compound is called a molecule[^chem-13]. Molecules are composed of atoms that are attached together and behave as a unit. Scientists usually work with millions and millions of atoms and molecules at a time. When a scientist is working with large numbers of atoms or molecules at a time, the scientist is studying the macroscopic[^chem-14] view of the universe. However, scientists can also describe chemical events on the level of individual atoms or molecules, which is referred to as the microscopic[^chem-15] viewpoint. We will see examples of both macroscopic and microscopic viewpoints throughout this book ([Figure 1.3 \"How Many Particles Are Needed for a Period in a Sentence?\"](/chapters/ch-01-chemistry-matter-and-measureme.md#src-gob-ch01-s02-s02-f01)).
 
-``````````{figure} /images/section_04/010d3e3bda6c93ae6fe9256356faa82f.jpg
+``````````{figure} /images/section_04/010d3e3bda6c93ae6fe9256356faa82f.avif
 :alt: Chemical illustration: Figure 1.3 How Many Particles Are Needed for a Period in a Sentence?
 :name: src-gob-ch01-s02-s02-f01
 
@@ -305,7 +305,7 @@ Table 1.1 Phase Changes
 
 ````````
 
-``````````{figure} /images/replacements/fig-1-1c.jpg
+``````````{figure} /images/replacements/fig-1-1c.avif
 :alt: A kettle emitting a visible cloud of condensed water droplets.
 :name: src-gob-ch01-s02-s04-f01
 
@@ -318,7 +318,7 @@ Credit: Daderot; [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en
 
 [Figure 1.5 \"The Classification of Matter\"](/chapters/ch-01-chemistry-matter-and-measureme.md#src-gob-ch01-s02-s04-f02) illustrates the relationships between the different ways matter can be classified.
 
-``````````{figure} /images/section_04/2fd16f223c1825c17309b0ccbbf18bed.jpg
+``````````{figure} /images/section_04/2fd16f223c1825c17309b0ccbbf18bed.avif
 :alt: Chemical illustration: Figure 1.5 The Classification of Matter
 :name: src-gob-ch01-s02-s04-f02
 
@@ -564,7 +564,7 @@ Scientific notation[^chem-24] is a system for expressing very large or very smal
 
 Let us look first at large numbers. Suppose a spacecraft is 1,500,000 miles from Mars. The number 1,500,000 can be thought of as follows:
 
-``````````{figure} /images/section_04/365be7eeaf200975efd50c3b7359356e.jpg
+``````````{figure} /images/section_04/365be7eeaf200975efd50c3b7359356e.avif
 :alt: Chemical illustration: Let us look first at large numbers. Suppose a spacecraft is 1,500,000 miles from Mars. The number 1,500,000 can be thought of as follows:
 :name: src-fwk-gob-eq01-006
 
@@ -586,7 +586,7 @@ and so forth
 
 The convention for expressing numbers in scientific notation is to write a single nonzero first digit, a decimal point, and the rest of the digits, excluding any trailing zeros. This figure is followed by a multiplication sign and then by 10 raised to the power necessary to reproduce the original number. For example, although 1,500,000 can also be written as 15. × 10<sup>5</sup> (which would be 15. × 100,000), the convention is to have only one digit before the decimal point. How do we know to what power 10 is raised? The power is the number of places you have to move the decimal point to the left to make it follow the first digit, so that the number being multiplied is between 1 and 10:
 
-``````````{figure} /images/section_04/97110e66b0e6a0a36114655ff446030b.jpg
+``````````{figure} /images/section_04/97110e66b0e6a0a36114655ff446030b.avif
 :alt: Chemical illustration: The convention for expressing numbers in scientific notation is to write a single nonzero first digit, a decimal point, and the rest of the digits, excluding any trailing zeros. This figure is followed by a multiplication sign and then by 10 raised to the power necessary to reproduce the original number. For example, although 1,500,000 can also be 
 :name: src-fwk-gob-eq01-001
 
@@ -640,7 +640,7 @@ Express each number in standard, or nonscientific, notation.
 
 We can also use scientific notation to express numbers whose magnitudes are less than 1. For example, the number 0.006 can be expressed as follows:
 
-``````````{figure} /images/section_04/3d188f6f728a6ee0c4f7006ced95f7bb.jpg
+``````````{figure} /images/section_04/3d188f6f728a6ee0c4f7006ced95f7bb.avif
 :alt: Chemical illustration: We can also use scientific notation to express numbers whose magnitudes are less than 1. For example, the number 0.006 can be expressed as follows:
 :name: src-fwk-gob-eq01-007
 
@@ -660,7 +660,7 @@ and so forth
 
 We use a negative number as the power to indicate the number of places we have to move the decimal point to the right to follow the first nonzero digit. This is illustrated as follows:
 
-``````````{figure} /images/section_04/3665fb1bb73180c7c433889394fd8478.jpg
+``````````{figure} /images/section_04/3665fb1bb73180c7c433889394fd8478.avif
 :alt: Chemical illustration: We use a negative number as the power to indicate the number of places we have to move the decimal point to the right to follow the first nonzero digit. This is illustrated as follows:
 :name: src-fwk-gob-eq01-002
 
@@ -915,7 +915,7 @@ It is important to be aware of significant figures when you are mathematically m
 
 For addition or subtraction, the rule is to stack all the numbers with their decimal points aligned and then limit the answer's significant figures to the rightmost column for which all the numbers have significant figures. Consider the following:
 
-``````````{figure} /images/section_04/3ca2688666a20b83903a9849073f45f6.jpg
+``````````{figure} /images/section_04/3ca2688666a20b83903a9849073f45f6.avif
 :alt: Chemical illustration: For addition or subtraction, the rule is to stack all the numbers with their decimal points aligned and then limit the answer’s significant figures to the rightmost column for which all the numbers have significant figures. Consider the following:
 :name: src-fwk-gob-eq01-003
 
@@ -925,7 +925,7 @@ The arrow points to the rightmost column in which all the numbers have significa
 
 For multiplication or division, the rule is to count the number of significant figures in each number being multiplied or divided and then limit the significant figures in the answer to the lowest count. An example is as follows:
 
-``````````{figure} /images/section_04/9792d282efb40072b663d42c52e7e7b6.jpg
+``````````{figure} /images/section_04/9792d282efb40072b663d42c52e7e7b6.avif
 :alt: Chemical illustration: For multiplication or division, the rule is to count the number of significant figures in each number being multiplied or divided and then limit the significant figures in the answer to the lowest count. An example is as follows:
 :name: src-fwk-gob-eq01-004
 
@@ -1240,7 +1240,7 @@ Volume is an important quantity that uses a derived unit. Volume[^chem-30] is th
 
 1 mL = 1 cm<sup>3</sup>
 
-``````````{figure} /images/section_04/f518bcbbd8794791d9b795073263662a.jpg
+``````````{figure} /images/section_04/f518bcbbd8794791d9b795073263662a.avif
 :alt: Chemical illustration: Figure 1.9 The Liter
 :name: src-gob-ch01-s06-s02-f01
 
@@ -1457,7 +1457,7 @@ $$\frac{\text{100~cm}}{1\,\text{m}} = \frac{1\,\text{m}}{1\,\text{m}}$$
 
 As long as we perform the same operation on both sides of the equals sign, the expression remains an equality. Look at the right side of the equation; it now has the same quantity in the numerator (the top) as it has in the denominator (the bottom). Any fraction that has the same quantity in the numerator and the denominator has a value of 1:
 
-``````````{figure} /images/section_04/f1a3bef422a87d8ca6b1cb9862bfaf7a.jpg
+``````````{figure} /images/section_04/f1a3bef422a87d8ca6b1cb9862bfaf7a.avif
 :alt: Chemical illustration: As long as we perform the same operation on both sides of the equals sign, the expression remains an equality. Look at the right side of the equation; it now has the same quantity in the numerator (the top) as it has in the denominator (the bottom). Any fraction that has the same quantity in the numerator and the denominator has a value of 1:
 :name: src-fwk-gob-eq01-005
 
@@ -1489,7 +1489,7 @@ $$3.55\text{~m} \times \frac{\text{1~m}}{\text{100~cm}} = 0.0355\,\,\frac{\text{
 
 For the answer to be meaningful, we have to *construct the conversion factor in a form that causes the original unit to cancel out*. [Figure 1.10 \"A Concept Map for Conversions\"](/chapters/ch-01-chemistry-matter-and-measureme.md#src-gob-ch01-s07-s01-f01) shows a concept map for constructing a proper conversion. The steps for doing a unit conversion problem are summarized in the margin.
 
-``````````{figure} /images/section_04/568e09f2caa8caafc0cac963b3369d24.jpg
+``````````{figure} /images/section_04/568e09f2caa8caafc0cac963b3369d24.avif
 :alt: Chemical illustration: Figure 1.10 A Concept Map for Conversions
 :name: src-gob-ch01-s07-s01-f01
 

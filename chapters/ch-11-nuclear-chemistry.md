@@ -14,7 +14,7 @@ When particles of smoke from a fire enter the smoke detector, they interfere wit
 
 Although radioactive, the americium in a smoke detector is embedded in plastic and is not harmful unless the plastic package is taken apart, which is unlikely. Although many people experience an unfounded fear of radioactivity, smoke detectors provide an application of radioactivity that saves thousands of lives every year.
 
-``````````{figure} /images/replacements/smoke-alarm.jpg
+``````````{figure} /images/replacements/smoke-alarm.avif
 :alt: The interior of an ionization smoke alarm showing its circuit board and battery.
 
 Some smoke detectors use a small radioactive source in an ionization chamber to help detect smoke.
@@ -262,7 +262,7 @@ Whether or not a given isotope is radioactive is a characteristic of that partic
 
 Consider the following example. Suppose we have 100.0 g of <sup>3</sup>H (tritium, a radioactive isotope of hydrogen). It has a half-life of 12.3 y. After 12.3 y, half of the sample will have decayed to <sup>3</sup>He by emitting a beta particle, so that only 50.0 g of the original <sup>3</sup>H remains. After another 12.3 y---making a total of 24.6 y---another half of the remaining <sup>3</sup>H will have decayed, leaving 25.0 g of <sup>3</sup>H. After another 12.3 y---now a total of 36.9 y---another half of the remaining <sup>3</sup>H will have decayed, leaving 12.5 g of <sup>3</sup>H. This sequence of events is illustrated in [Figure 11.1 \"Radioactive Decay\"](/chapters/ch-11-nuclear-chemistry.md#src-gob-ch11-s02-f01).
 
-``````````{figure} /images/section_14/405a0cc412c6e6ec630a4b138a7ee916.jpg
+``````````{figure} /images/section_14/405a0cc412c6e6ec630a4b138a7ee916.avif
 :alt: Chemical illustration: Figure 11.1 Radioactive Decay
 :name: src-gob-ch11-s02-f01
 
@@ -524,7 +524,7 @@ Table 11.4 Effects of Short-Term Exposure to Radioactivity and Radiation
 
 One of the simplest ways of detecting radioactivity is by using a piece of photographic film embedded in a badge or a pen. On a regular basis, the film is developed and checked for exposure. A comparison of the exposure level of the film with a set of standard exposures indicates the amount of radiation a person was exposed to.
 
-``````````{figure} /images/replacements/fig-15-2.jpg
+``````````{figure} /images/replacements/fig-15-2.avif
 :alt: A portable Geiger counter with a meter and a connected detector probe.
 :name: src-gob-ch11-s03-f01
 
@@ -645,7 +645,7 @@ The radiation emitted by some radioactive substances can be used to kill microor
 
 Radioactive isotopes have numerous medical applications---diagnosing and treating illnesses and diseases. One example of a diagnostic application is using radioactive iodine-131 to test for thyroid activity ([Figure 11.4 \"Medical Diagnostics\"](/chapters/ch-11-nuclear-chemistry.md#src-gob-ch11-s04-f02)). The thyroid gland in the neck is one of the few places in the body with a significant concentration of iodine. To evaluate thyroid activity, a measured dose of iodine-131 is administered to a patient, and the next day a scanner is used to measure the amount of radioactivity in the thyroid gland. The amount of radioactive iodine that collects there is directly related to the activity of the thyroid, allowing trained physicians to diagnose both hyperthyroidism and hypothyroidism. Iodine-131 has a half-life of only 8 d, so the potential for damage due to exposure is minimal. Technetium-99 can also be used to test thyroid function. Bones, the heart, the brain, the liver, the lungs, and many other organs can be imaged in similar ways by using the appropriate radioactive isotope.
 
-``````````{figure} /images/section_14/b924b2d45c985679ce15660b8478f343.jpg
+``````````{figure} /images/section_14/b924b2d45c985679ce15660b8478f343.avif
 :alt: Chemical illustration: Figure 11.4 Medical Diagnostics
 :name: src-gob-ch11-s04-f02
 
@@ -832,7 +832,7 @@ We predict that the overall process will give off five neutrons.
 
 A nuclear reactor[^chem-14] is an apparatus designed to carefully control the progress of a nuclear reaction and extract the resulting energy for useful purposes. [Figure 11.5 \"A Diagram of a Nuclear Power Plant for Generating Electricity\"](/chapters/ch-11-nuclear-chemistry.md#src-gob-ch11-s05-f01) shows a simplified diagram of a nuclear reactor. The energy from the controlled nuclear reaction converts liquid water into high-pressure steam, which is used to run turbines that generate electricity.
 
-``````````{figure} /images/section_14/2c763bf6fd4a5bd911e34d0fd8099862.jpg
+``````````{figure} /images/section_14/2c763bf6fd4a5bd911e34d0fd8099862.avif
 :alt: Chemical illustration: Figure 11.5 A Diagram of a Nuclear Power Plant for Generating Electricity
 :name: src-gob-ch11-s05-f01
 

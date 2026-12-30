@@ -14,7 +14,7 @@ Used in [ch-01-chemistry-matter-and-measureme](chapters/ch-01-chemistry-matter-a
 
 Used in [ch-01-chemistry-matter-and-measureme](chapters/ch-01-chemistry-matter-and-measureme.md). A heated kettle illustrates boiling: liquid water becomes invisible water vapor. The visible mist near the spout consists of condensed liquid droplets.
 
-- **Steaming Kettle - Boston, MA** — Daderot; [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). [Source](https://commons.wikimedia.org/wiki/File:Steaming_Kettle_-_Boston,_MA.jpg). Resized and optimized for the web; no content changes. Local asset: `images/replacements/fig-1-1c.jpg`.
+- **Steaming Kettle - Boston, MA** — Daderot; [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). [Source](https://commons.wikimedia.org/wiki/File:Steaming_Kettle_-_Boston,_MA.jpg). Resized and optimized for the web; no content changes. Local asset: `images/replacements/fig-1-1c.avif`.
 
 ### Figure 1.6 Measuring Blood Pressure
 
@@ -62,13 +62,13 @@ Used in [ch-05-introduction-to-chemical-react](chapters/ch-05-introduction-to-ch
 
 Used in [ch-05-introduction-to-chemical-react](chapters/ch-05-introduction-to-chemical-react.md). Button cells provide electrical energy through redox reactions. These compact batteries are used in small electronic devices.
 
-- **Coin-cells** — Gerhard H Wrodnigg; [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5). [Source](https://commons.wikimedia.org/wiki/File:Coin-cells.jpg). Resized and optimized for the web; no content changes. Local asset: `images/replacements/fig-14-3.jpg`.
+- **Coin-cells** — Gerhard H Wrodnigg; [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5). [Source](https://commons.wikimedia.org/wiki/File:Coin-cells.jpg). Resized and optimized for the web; no content changes. Local asset: `images/replacements/fig-14-3.avif`.
 
 ### Figure 5.5 The Burning of Natural Gas
 
 Used in [ch-05-introduction-to-chemical-react](chapters/ch-05-introduction-to-chemical-react.md). Burning methane in a gas burner is both combustion and a redox reaction.
 
-- **Gas stove burner flame** — Lisafern; [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). [Source](https://commons.wikimedia.org/wiki/File:Gas_stove_burner_flame.jpg). Resized and optimized for the web; no content changes. Local asset: `images/replacements/fig-16-2.jpg`.
+- **Gas stove burner flame** — Lisafern; [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). [Source](https://commons.wikimedia.org/wiki/File:Gas_stove_burner_flame.jpg). Resized and optimized for the web; no content changes. Local asset: `images/replacements/fig-16-2.avif`.
 
 ### Figure 5.6 Citrus Fruits
 
@@ -80,7 +80,7 @@ Used in [ch-05-introduction-to-chemical-react](chapters/ch-05-introduction-to-ch
 
 Used in [ch-05-introduction-to-chemical-react](chapters/ch-05-introduction-to-chemical-react.md). Plants capture sunlight through photosynthesis, converting carbon dioxide and water into carbohydrates and oxygen.
 
-- **Wheat crop in an arable field - geograph.org.uk - 5044039** — Graham Robson; [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0). [Source](https://commons.wikimedia.org/wiki/File:Wheat_crop_in_an_arable_field_-_geograph.org.uk_-_5044039.jpg). Web-sized Wikimedia rendition, optimized without content changes. Local asset: `images/replacements/wheat-field.jpg`.
+- **Wheat crop in an arable field - geograph.org.uk - 5044039** — Graham Robson; [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0). [Source](https://commons.wikimedia.org/wiki/File:Wheat_crop_in_an_arable_field_-_geograph.org.uk_-_5044039.jpg). Web-sized Wikimedia rendition, optimized without content changes. Local asset: `images/replacements/wheat-field.avif`.
 
 ### Figure 7.1 Nutritional Energy
 
@@ -98,21 +98,21 @@ Used in [ch-07-energy-and-chemical-processes](chapters/ch-07-energy-and-chemical
 
 Used in [ch-08-solids-liquids-and-gases](chapters/ch-08-solids-liquids-and-gases.md). Water occurs as ice, liquid water, and invisible water vapor. The mist near a kettle is a suspension of tiny liquid droplets formed when vapor condenses.
 
-- **Ice cubes on water** — Cleiton Andrade from Alfenas, Brasil; [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). [Source](https://commons.wikimedia.org/wiki/File:Ice_cubes_on_water.jpg). Resized and optimized for the web; no content changes. Local asset: `images/replacements/fig-1-1a.jpg`.
+- **Ice cubes on water** — Cleiton Andrade from Alfenas, Brasil; [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). [Source](https://commons.wikimedia.org/wiki/File:Ice_cubes_on_water.jpg). Resized and optimized for the web; no content changes. Local asset: `images/replacements/fig-1-1a.avif`.
 
-- **Steaming Kettle - Boston, MA** — Daderot; [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). [Source](https://commons.wikimedia.org/wiki/File:Steaming_Kettle_-_Boston,_MA.jpg). Resized and optimized for the web; no content changes. Local asset: `images/replacements/fig-1-1c.jpg`.
+- **Steaming Kettle - Boston, MA** — Daderot; [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). [Source](https://commons.wikimedia.org/wiki/File:Steaming_Kettle_-_Boston,_MA.jpg). Resized and optimized for the web; no content changes. Local asset: `images/replacements/fig-1-1c.avif`.
 
 ### Figure 8.2 Diamond
 
 Used in [ch-08-solids-liquids-and-gases](chapters/ch-08-solids-liquids-and-gases.md). Diamond is a crystalline form of carbon with a three-dimensional network of covalent bonds.
 
-- **Brillanten** — Mario Sarto; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Source](https://commons.wikimedia.org/wiki/File:Brillanten.jpg). Web-sized Wikimedia rendition, optimized without content changes. Local asset: `images/replacements/diamond.jpg`.
+- **Brillanten** — Mario Sarto; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Source](https://commons.wikimedia.org/wiki/File:Brillanten.jpg). Web-sized Wikimedia rendition, optimized without content changes. Local asset: `images/replacements/diamond.avif`.
 
 ### Figure 8.3 Sodium Chloride
 
 Used in [ch-08-solids-liquids-and-gases](chapters/ch-08-solids-liquids-and-gases.md). Solid sodium chloride contains sodium and chloride ions held together by ionic interactions.
 
-- **Table Salt (NaCl) Crystal** — JJ Harrison ( https://www.jjharrison.com.au/ ); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). [Source](https://commons.wikimedia.org/wiki/File:Table_Salt_(NaCl)_Crystal.jpg). Resized and optimized for the web; no content changes. Local asset: `images/replacements/fig-3-5.jpg`.
+- **Table Salt (NaCl) Crystal** — JJ Harrison ( https://www.jjharrison.com.au/ ); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). [Source](https://commons.wikimedia.org/wiki/File:Table_Salt_(NaCl)_Crystal.jpg). Resized and optimized for the web; no content changes. Local asset: `images/replacements/fig-3-5.avif`.
 
 ### Figure 8.7 Crystalline Arrangement
 
@@ -154,7 +154,7 @@ Used in [ch-09-solutions](chapters/ch-09-solutions.md). When an ionic solid diss
 
 Used in [ch-09-solutions](chapters/ch-09-solutions.md). Road salt lowers the freezing point of water, helping melt ice on treated surfaces.
 
-- **RoadSaltTrucks** — James LeWorm; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:RoadSaltTrucks.jpg). Resized and optimized for the web; no content changes. Local asset: `images/replacements/fig-11-2.jpg`.
+- **RoadSaltTrucks** — James LeWorm; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:RoadSaltTrucks.jpg). Resized and optimized for the web; no content changes. Local asset: `images/replacements/fig-11-2.avif`.
 
 ### Hemodialysis
 
@@ -166,9 +166,9 @@ Used in [ch-09-solutions](chapters/ch-09-solutions.md). A semipermeable membrane
 
 Used in [ch-10-acids-and-bases](chapters/ch-10-acids-and-bases.md). Everyday products contain acids or bases: vinegar contains acetic acid, while household ammonia is basic.
 
-- **White wine vinegar** — Susan Slater; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:White_wine_vinegar.jpg). Web-sized Wikimedia rendition, optimized without content changes. Local asset: `images/replacements/vinegar.jpg`.
+- **White wine vinegar** — Susan Slater; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:White_wine_vinegar.avif). Web-sized Wikimedia rendition, optimized without content changes. Local asset: `images/replacements/vinegar.avif`.
 
-- **Ammonia solution (25-28%)** — Leiem; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:Ammonia_solution_(25-28%25).jpg). Web-sized Wikimedia rendition, optimized without content changes. Local asset: `images/replacements/ammonia.jpg`.
+- **Ammonia solution (25-28%)** — Leiem; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:Ammonia_solution_(25-28%25).jpg). Web-sized Wikimedia rendition, optimized without content changes. Local asset: `images/replacements/ammonia.avif`.
 
 ### A medicine as a hydrochloride salt
 
@@ -186,13 +186,13 @@ Used in [ch-10-acids-and-bases](chapters/ch-10-acids-and-bases.md). Cleaning pro
 
 Used in [ch-11-nuclear-chemistry](chapters/ch-11-nuclear-chemistry.md). Some smoke detectors use a small radioactive source in an ionization chamber to help detect smoke.
 
-- **Smokealarm** — Hiya111; [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). [Source](https://commons.wikimedia.org/wiki/File:Smokealarm.JPG). Web-sized Wikimedia rendition, optimized without content changes. Local asset: `images/replacements/smoke-alarm.jpg`.
+- **Smokealarm** — Hiya111; [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). [Source](https://commons.wikimedia.org/wiki/File:Smokealarm.JPG). Web-sized Wikimedia rendition, optimized without content changes. Local asset: `images/replacements/smoke-alarm.avif`.
 
 ### Figure 11.2 Detecting Radioactivity
 
 Used in [ch-11-nuclear-chemistry](chapters/ch-11-nuclear-chemistry.md). A Geiger counter detects ionizing radiation and reports a count rate.
 
-- **Geiger counter 2** — TimVickers; [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). [Source](https://commons.wikimedia.org/wiki/File:Geiger_counter_2.jpg). Resized and optimized for the web; no content changes. Local asset: `images/replacements/fig-15-2.jpg`.
+- **Geiger counter 2** — TimVickers; [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). [Source](https://commons.wikimedia.org/wiki/File:Geiger_counter_2.jpg). Resized and optimized for the web; no content changes. Local asset: `images/replacements/fig-15-2.avif`.
 
 ### Positron emission tomography
 

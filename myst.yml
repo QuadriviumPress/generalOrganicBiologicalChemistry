@@ -14,12 +14,96 @@ project:
   license: CC-BY-NC-SA-3.0
   open_access: true
   github: QuadriviumPress/generalOrganicBiologicalChemistry
+  thumbnail: images/social-card.png
+  subject: Chemistry
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  # End Bindery media configuration
   keywords:
   - chemistry
   - general chemistry
   - organic chemistry
   - biochemistry
   - open textbook
+  error_rules:
+    - id: static-action-file-copied
+      severity: warn
+    - rule: link-resolves
+      severity: ignore
+      keys:
+        - "{http,https}://**"
+    - rule: doi-link-valid
+      severity: ignore
+  downloads:
+    - file: exports/general-organic-biological-chemistry.pdf
+      title: Download the book (PDF)
+      static: true
+    - file: exports/general-organic-biological-chemistry.docx
+      title: Download the book (Word)
+      static: true
+  exports:
+    - id: book
+      format: pdf+tex
+      template: ./templates/book
+      output: exports/general-organic-biological-chemistry.pdf
+      articles:
+        - title: "Front matter"
+          level: -1
+        - file: front/about-the-authors.md
+          level: 0
+        - file: front/acknowledgements.md
+          level: 0
+        - file: front/preface.md
+          level: 0
+        - title: "Chapters"
+          level: -1
+        - file: chapters/ch-01-chemistry-matter-and-measureme.md
+          level: 0
+        - file: chapters/ch-02-elements-atoms-and-the-periodi.md
+          level: 0
+        - file: chapters/ch-03-ionic-bonding-and-simple-ionic.md
+          level: 0
+        - file: chapters/ch-04-covalent-bonding-and-simple-mo.md
+          level: 0
+        - file: chapters/ch-05-introduction-to-chemical-react.md
+          level: 0
+        - file: chapters/ch-06-quantities-in-chemical-reactio.md
+          level: 0
+        - file: chapters/ch-07-energy-and-chemical-processes.md
+          level: 0
+        - file: chapters/ch-08-solids-liquids-and-gases.md
+          level: 0
+        - file: chapters/ch-09-solutions.md
+          level: 0
+        - file: chapters/ch-10-acids-and-bases.md
+          level: 0
+        - file: chapters/ch-11-nuclear-chemistry.md
+          level: 0
+        - file: chapters/ch-12-organic-chemistry-alkanes-and-.md
+          level: 0
+        - file: chapters/ch-13-unsaturated-and-aromatic-hydro.md
+          level: 0
+        - file: chapters/ch-14-organic-compounds-of-oxygen.md
+          level: 0
+        - file: chapters/ch-15-organic-acids-and-bases-and-so.md
+          level: 0
+        - file: chapters/ch-16-carbohydrates.md
+          level: 0
+        - file: chapters/ch-17-lipids.md
+          level: 0
+        - file: chapters/ch-18-amino-acids-proteins-and-enzym.md
+          level: 0
+        - file: chapters/ch-19-nucleic-acids.md
+          level: 0
+        - file: chapters/ch-20-energy-metabolism.md
+          level: 0
+        - title: "Appendices and credits"
+          level: -1
+        - file: appendices/appendix-periodic-table-of-the.md
+          level: 0
+        - file: FIGURE-AUDIT.md
+          level: 0
   abbreviations:
     SI: International System of Units
     DNA: deoxyribonucleic acid
@@ -92,3 +176,5 @@ site:
     url: /sources
   - title: Image credits
     url: /image-credits
+  - title: Contribute
+    url: https://github.com/QuadriviumPress/generalOrganicBiologicalChemistry/issues/new?labels=correction

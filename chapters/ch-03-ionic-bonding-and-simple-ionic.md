@@ -157,7 +157,7 @@ Na: 1*s*<sup>2</sup>2*s*<sup>2</sup>2*p*<sup>6</sup>3*s*<sup>1</sup>
 
 As demonstrated in Example 1 (in [Section 3.1 \"Two Types of Bonding\"](/chapters/ch-03-ionic-bonding-and-simple-ionic.md#src-gob-ch03-s01)), sodium is likely to achieve an octet in its outermost shell by losing its one valence electron. The remaining species has the following electron configuration:
 
-``````````{figure} /images/section_06/d2ee6e720c45183f4ecb8ceb6dee291e.jpg
+``````````{figure} /images/section_06/d2ee6e720c45183f4ecb8ceb6dee291e.avif
 :alt: Chemical illustration: As demonstrated in Example 1 (in Section 3.1 "Two Types of Bonding" ), sodium is likely to achieve an octet in its outermost shell by losing its one valence electron. The remaining species has the following electron configuration:
 :name: src-fwk-gob-eq03-001
 
@@ -165,7 +165,7 @@ As demonstrated in Example 1 (in [Section 3.1 \"Two Types of Bonding\"](/chapter
 
 The cation produced in this way, Na<sup>+</sup>, is called the sodium ion to distinguish it from the element. The outermost shell of the sodium ion is the second electron shell, which has eight electrons in it. The octet rule has been satisfied. [Figure 3.1 \"The Formation of a Sodium Ion\"](/chapters/ch-03-ionic-bonding-and-simple-ionic.md#src-gob-ch03-s02-s01-f01) is a graphical depiction of this process.
 
-``````````{figure} /images/section_06/621fa5542b64b86957ef1260e9286d55.jpg
+``````````{figure} /images/section_06/621fa5542b64b86957ef1260e9286d55.avif
 :alt: Chemical illustration: Figure 3.1 The Formation of a Sodium Ion
 :name: src-gob-ch03-s02-s01-f01
 
@@ -180,7 +180,7 @@ Cl: 1*s*<sup>2</sup>2*s*<sup>2</sup>2*p*<sup>6</sup>3*s*<sup>2</sup>3*p*<sup>5</
 
 Only one more electron is needed to achieve an octet in chlorine's valence shell. (In table salt, this electron comes from the sodium atom.) The electron configuration of the new species that results is as follows:
 
-``````````{figure} /images/section_06/21080031c7b2ee80c5c2c07aec38d2a6.jpg
+``````````{figure} /images/section_06/21080031c7b2ee80c5c2c07aec38d2a6.avif
 :alt: Chemical illustration: Only one more electron is needed to achieve an octet in chlorine’s valence shell. (In table salt, this electron comes from the sodium atom.) The electron configuration of the new species that results is as follows:
 :name: src-fwk-gob-eq03-002
 
@@ -188,7 +188,7 @@ Only one more electron is needed to achieve an octet in chlorine's valence shell
 
 In this case, the ion has the same outermost shell as the original atom, but now that shell has eight electrons in it. Once again, the octet rule has been satisfied. The resulting anion, Cl<sup>−</sup>, is called the chloride ion; note the slight change in the suffix (-*ide* instead of -*ine*) to create the name of this anion. [Figure 3.2 \"The Formation of a Chlorine Ion\"](/chapters/ch-03-ionic-bonding-and-simple-ionic.md#src-gob-ch03-s02-s01-f02) is a graphical depiction of this process.
 
-``````````{figure} /images/section_06/b594a86c5314da7b583ad0258817aa28.jpg
+``````````{figure} /images/section_06/b594a86c5314da7b583ad0258817aa28.avif
 :alt: Chemical illustration: Figure 3.2 The Formation of a Chlorine Ion
 :name: src-gob-ch03-s02-s01-f02
 
@@ -201,7 +201,7 @@ With two oppositely charged ions, there is an electrostatic attraction between t
 
 In many cases, elements that belong to the same group (vertical column) on the periodic table form ions with the same charge because they have the same number of valence electrons. Thus, the periodic table becomes a tool for remembering the charges on many ions. For example, all ions made from alkali metals, the first column on the periodic table, have a 1+ charge. Ions made from alkaline earth metals, the second group on the periodic table, have a 2+ charge. On the other side of the periodic table, the next-to-last column, the halogens, form ions having a 1− charge. [Figure 3.3 \"Predicting Ionic Charges\"](/chapters/ch-03-ionic-bonding-and-simple-ionic.md#src-gob-ch03-s02-s01-f03) shows how the charge on many ions can be predicted by the location of an element on the periodic table. Note the convention of first writing the number and then the sign on a multiply charged ion. The barium cation is written Ba<sup>2+</sup>, not Ba<sup>+2</sup>.
 
-``````````{figure} /images/section_06/4188d5376e9eea7d0b40061421290a02.jpg
+``````````{figure} /images/section_06/4188d5376e9eea7d0b40061421290a02.avif
 :alt: Chemical illustration: Figure 3.3 Predicting Ionic Charges
 :name: src-gob-ch03-s02-s01-f03
 
@@ -214,7 +214,7 @@ The charge that an atom acquires when it becomes an ion is related to the struct
 
 Chemists use simple diagrams to show an atom's valence electrons and how they transfer. These diagrams have two advantages over the electron shell diagrams introduced in [Chapter 2 \"Elements, Atoms, and the Periodic Table\"](/chapters/ch-02-elements-atoms-and-the-periodi.md#src-gob-ch02). First, they show only valence electrons. Second, instead of having a circle around the chemical symbol to represent the electron shell, they have up to eight dots around the symbol; each dot represents a valence electron. These dots are arranged to the right and left and above and below the symbol, with no more than two dots on a side. For example, the representation for sodium is as follows:
 
-``````````{figure} /images/section_06/55fbb4e62df0abc668474ee952b178f2.jpg
+``````````{figure} /images/section_06/55fbb4e62df0abc668474ee952b178f2.avif
 :alt: Chemical illustration: Chemists use simple diagrams to show an atom’s valence electrons and how they transfer. These diagrams have two advantages over the electron shell diagrams introduced in Chapter 2 "Elements, Atoms, and the Periodic Table" . First, they show only valence electrons. Second, instead of having a circle around the chemical symbol to represent the electr
 :name: src-fwk-gob-eq03-003
 
@@ -222,7 +222,7 @@ Chemists use simple diagrams to show an atom's valence electrons and how they tr
 
 and the representation for chlorine is as follows:
 
-``````````{figure} /images/section_06/db3e1e7a2e81e03a0e312cdade0df1f6.jpg
+``````````{figure} /images/section_06/db3e1e7a2e81e03a0e312cdade0df1f6.avif
 :alt: Chemical illustration: and the representation for chlorine is as follows:
 :name: src-fwk-gob-eq03-004
 
@@ -236,7 +236,7 @@ It does not matter what sides the dots are placed on in Lewis diagrams as long a
 
 These diagrams are called **Lewis electron dot diagrams**, or simply Lewis diagrams[^chem-8], after Gilbert N. Lewis, the American chemist who introduced them. [Figure 3.4 \"Lewis Diagrams of the Elements Lithium through Neon\"](/chapters/ch-03-ionic-bonding-and-simple-ionic.md#src-gob-ch03-s02-s02-f01) shows the electron configurations and Lewis diagrams of the elements lithium through neon, which is the entire second period of the periodic table. For the main group elements, the number of valence electrons is the same as the group number listed at the top of the periodic table.
 
-``````````{figure} /images/section_06/dfa1cdc1e8bf9d616dd14e5ab9c2a453.jpg
+``````````{figure} /images/section_06/dfa1cdc1e8bf9d616dd14e5ab9c2a453.avif
 :alt: Chemical illustration: Figure 3.4 Lewis Diagrams of the Elements Lithium through Neon
 :name: src-gob-ch03-s02-s02-f01
 
@@ -245,7 +245,7 @@ These diagrams are called **Lewis electron dot diagrams**, or simply Lewis diagr
 
 The transfer of electrons can be illustrated easily with Lewis diagrams:
 
-``````````{figure} /images/section_06/9ff7aa54298130e238fc703b35a5065d.jpg
+``````````{figure} /images/section_06/9ff7aa54298130e238fc703b35a5065d.avif
 :alt: Chemical illustration: The transfer of electrons can be illustrated easily with Lewis diagrams:
 :name: src-fwk-gob-eq03-005
 
@@ -261,7 +261,7 @@ Solution
 
 From the periodic table, we see that lithium is in the same column as sodium, so it will have the same valence shell electron configuration. That means that the neutral lithium atom will have the same Lewis diagram that the sodium atom has. Similarly, bromine is in the same column as chlorine, so it will have the same Lewis diagram that chlorine has. Therefore,
 
-``````````{figure} /images/section_06/97e870314e2dca36e360c0aa59f7039c.jpg
+``````````{figure} /images/section_06/97e870314e2dca36e360c0aa59f7039c.avif
 :alt: Chemical illustration: From the periodic table, we see that lithium is in the same column as sodium, so it will have the same valence shell electron configuration. That means that the neutral lithium atom will have the same Lewis diagram that the sodium atom has. Similarly, bromine is in the same column as chlorine, so it will have the same Lewis diagram that chlorine ha
 :name: src-fwk-gob-eq03-006
 
@@ -273,7 +273,7 @@ From the periodic table, we see that lithium is in the same column as sodium, so
 
 Some ionic compounds have different numbers of cations and anions. In those cases, electron transfer occurs between more than one atom. For example, here is the formation of MgBr<sub>2</sub>:
 
-``````````{figure} /images/section_06/9278774d3b4dac7707f5915826e0de7a.jpg
+``````````{figure} /images/section_06/9278774d3b4dac7707f5915826e0de7a.avif
 :alt: Chemical illustration: Some ionic compounds have different numbers of cations and anions. In those cases, electron transfer occurs between more than one atom. For example, here is the formation of MgBr 2 :
 :name: src-fwk-gob-eq03-007
 
@@ -281,7 +281,7 @@ Some ionic compounds have different numbers of cations and anions. In those case
 
 Most of the elements that make ionic compounds form an ion that has a characteristic charge. For example, sodium makes ionic compounds in which the sodium ion always has a 1+ charge. Chlorine makes ionic compounds in which the chloride ion always has a 1− charge. Some elements, especially transition metals, can form ions of multiple charges. [Figure 3.5 \"Charges of the Monatomic Ions\"](/chapters/ch-03-ionic-bonding-and-simple-ionic.md#src-gob-ch03-s02-s02-f02) shows the characteristic charges for some of these ions. As we saw in [Figure 3.1 \"The Formation of a Sodium Ion\"](/chapters/ch-03-ionic-bonding-and-simple-ionic.md#src-gob-ch03-s02-s01-f01), there is a pattern to the charges on many of the main group ions, but there is no simple pattern for transition metal ions (or for the larger main group elements).
 
-``````````{figure} /images/section_06/3fbdf10b27cea9cdc1f8ccefb815a8df.jpg
+``````````{figure} /images/section_06/3fbdf10b27cea9cdc1f8ccefb815a8df.avif
 :alt: Chemical illustration: Figure 3.5 Charges of the Monatomic Ions
 :name: src-gob-ch03-s02-s02-f02
 
@@ -307,7 +307,7 @@ Note that some atoms commonly form ions of different charges.
 
 1.  Cations have positive charges, and anions have negative charges.
 
-2.  ``````````{figure} /images/section_06/7b15ea260e373be0a400410743664d4a.jpg
+2.  ``````````{figure} /images/section_06/7b15ea260e373be0a400410743664d4a.avif
     :alt: Chemical illustration: Chapter 3: Ionic Bonding and Simple Ionic Compounds
     :name: src-fwk-gob-eq03-010-ans
     
@@ -398,25 +398,25 @@ Note that some atoms commonly form ions of different charges.
 
 4.  
 
-5.  1.  ``````````{figure} /images/section_06/6ab9102d8dfae2901ff7c7d287aaa5fc.jpg
+5.  1.  ``````````{figure} /images/section_06/6ab9102d8dfae2901ff7c7d287aaa5fc.avif
         :alt: Chemical illustration: Chapter 3: Ionic Bonding and Simple Ionic Compounds
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_06/d2df9ae99dcf253a64cf6baf71f63ca8.jpg
+    2.  ``````````{figure} /images/section_06/d2df9ae99dcf253a64cf6baf71f63ca8.avif
         :alt: Chemical illustration: Chapter 3: Ionic Bonding and Simple Ionic Compounds
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_06/f998d3ee10b7b99348cd953faaab98bc.jpg
+    3.  ``````````{figure} /images/section_06/f998d3ee10b7b99348cd953faaab98bc.avif
         :alt: Chemical illustration: Chapter 3: Ionic Bonding and Simple Ionic Compounds
         
         
         ``````````
 
-    4.  ``````````{figure} /images/section_06/45f6a372cfbda913a706384da9919cc0.jpg
+    4.  ``````````{figure} /images/section_06/45f6a372cfbda913a706384da9919cc0.avif
         :alt: Chemical illustration: Chapter 3: Ionic Bonding and Simple Ionic Compounds
         
         
@@ -424,7 +424,7 @@ Note that some atoms commonly form ions of different charges.
 
 6.  
 
-7.  ``````````{figure} /images/section_06/1d59d9c0ed34154fda8534ea8a40f80a.jpg
+7.  ``````````{figure} /images/section_06/1d59d9c0ed34154fda8534ea8a40f80a.avif
     :alt: Chemical illustration: Chapter 3: Ionic Bonding and Simple Ionic Compounds
     
     
@@ -432,7 +432,7 @@ Note that some atoms commonly form ions of different charges.
 
 8.  
 
-9.  ``````````{figure} /images/section_06/3a69a63d647000d682c03130953a2a34.jpg
+9.  ``````````{figure} /images/section_06/3a69a63d647000d682c03130953a2a34.avif
     :alt: Chemical illustration: Chapter 3: Ionic Bonding and Simple Ionic Compounds
     
     
@@ -463,7 +463,7 @@ We have already encountered some chemical formulas for simple ionic compounds. A
 
 Ionic compounds exist as alternating positive and negative ions in regular, three-dimensional arrays called crystals[^chem-10] ([Figure 3.6 \"A Sodium Chloride Crystal\"](/chapters/ch-03-ionic-bonding-and-simple-ionic.md#src-gob-ch03-s03-f01)). As you can see, there are no individual NaCl "particles" in the array; instead, there is a continuous lattice of alternating sodium and chloride ions. However, we can use the ratio of sodium ions to chloride ions, expressed in the lowest possible whole numbers, as a way of describing the compound. In the case of sodium chloride, the ratio of sodium ions to chloride ions, expressed in lowest whole numbers, is 1:1, so we use NaCl (one Na symbol and one Cl symbol) to represent the compound. Thus, NaCl is the chemical formula for sodium chloride, which is a concise way of describing the relative number of different ions in the compound. A macroscopic sample is composed of myriads of NaCl pairs; each pair is called a formula unit[^chem-11]. Although it is convenient to think that NaCl crystals are composed of individual NaCl units, [Figure 3.6 \"A Sodium Chloride Crystal\"](/chapters/ch-03-ionic-bonding-and-simple-ionic.md#src-gob-ch03-s03-f01) shows that no single ion is exclusively associated with any other single ion. Each ion is surrounded by ions of opposite charge.
 
-``````````{figure} /images/section_06/7b7ced1b53e4aea3db26d2a9749795e3.jpg
+``````````{figure} /images/section_06/7b7ced1b53e4aea3db26d2a9749795e3.avif
 :alt: Chemical illustration: Figure 3.6 A Sodium Chloride Crystal
 :name: src-gob-ch03-s03-f01
 
@@ -1007,7 +1007,7 @@ Now that we know how to name ions, we are ready to name ionic compounds. We do s
 
 For example, what is the name of the compound whose formula is Ba(NO<sub>3</sub>)<sub>2</sub>?
 
-``````````{figure} /images/section_06/fdbb7b949259eb63e08a13576430e0a1.jpg
+``````````{figure} /images/section_06/fdbb7b949259eb63e08a13576430e0a1.avif
 :alt: Chemical illustration: For example, what is the name of the compound whose formula is Ba(NO 3 ) 2 ?
 :name: src-fwk-gob-eq03-008
 
@@ -1051,7 +1051,7 @@ Name each ionic compound, using both Stock and common systems if necessary.
 
 [Figure 3.7 \"A Guide to Naming Simple Ionic Compounds\"](/chapters/ch-03-ionic-bonding-and-simple-ionic.md#src-gob-ch03-s04-s02-f01) is a synopsis of how to name simple ionic compounds.
 
-``````````{figure} /images/section_06/d24d77cd393891859fe7d1df57665927.jpg
+``````````{figure} /images/section_06/d24d77cd393891859fe7d1df57665927.avif
 :alt: Chemical illustration: Figure 3.7 A Guide to Naming Simple Ionic Compounds
 :name: src-gob-ch03-s04-s02-f01
 
@@ -1613,7 +1613,7 @@ The **formula mass** of an ionic compound is the sum of the masses of each indiv
 
 6.  
 
-7.  ``````````{figure} /images/section_06/be5ae655eb277d90fdc6744e062a4ce2.jpg
+7.  ``````````{figure} /images/section_06/be5ae655eb277d90fdc6744e062a4ce2.avif
     :alt: Chemical illustration: Chapter 3: Ionic Bonding and Simple Ionic Compounds
     
     

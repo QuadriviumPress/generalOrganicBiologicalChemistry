@@ -17,3 +17,4 @@ jobs:
     with:
       build-command: npm run deploy
       output-dir: _build/html
+      pre-build-command: bash scripts/fetch-exports.sh

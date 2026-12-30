@@ -42,14 +42,14 @@ $$\text{nucleic~acids~}\underset{\text{down~into}}{\overset{\text{can~be~broken}
 
 If the pentose sugar is ribose, the nucleotide is more specifically referred to as a *ribonucleotide*, and the resulting nucleic acid is ribonucleic acid (RNA). If the sugar is 2-deoxyribose, the nucleotide is a *deoxyribonucleotide*, and the nucleic acid is DNA.
 
-``````````{figure} /images/section_22/e16ef3428e80e7ac117aafd9f7464110.jpg
+``````````{figure} /images/section_22/e16ef3428e80e7ac117aafd9f7464110.avif
 :alt: Chemical illustration: If the pentose sugar is ribose, the nucleotide is more specifically referred to as a ribonucleotide , and the resulting nucleic acid is ribonucleic acid (RNA). If the sugar is 2-deoxyribose, the nucleotide is a deoxyribonucleotide , and the nucleic acid is DNA.
 
 ``````````
 
 The nitrogenous bases found in nucleotides are classified as pyrimidines[^chem-4] or purines[^chem-5]. Pyrimidines are heterocyclic amines with two nitrogen atoms in a six-member ring and include uracil, thymine, and cytosine. (For more information about heterocyclic amines, see [Chapter 15 \"Organic Acids and Bases and Some of Their Derivatives\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15), [Section 15.13 \"Amines as Bases\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15-s13).) Purines are heterocyclic amines consisting of a pyrimidine ring fused to a five-member ring with two nitrogen atoms. Adenine and guanine are the major purines found in nucleic acids ([Figure 19.2 \"The Nitrogenous Bases Found in DNA and RNA\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s01-f01)).
 
-``````````{figure} /images/section_22/dc9df397a1d1801eb3c21a8630c64325.jpg
+``````````{figure} /images/section_22/dc9df397a1d1801eb3c21a8630c64325.avif
 :alt: Chemical illustration: Figure 19.2 The Nitrogenous Bases Found in DNA and RNA
 :name: src-gob-ch19-s01-f01
 
@@ -91,7 +91,7 @@ Table 19.1 Composition of Nucleotides in DNA and RNA
 
 The names and structures of the major ribonucleotides and one of the deoxyribonucleotides are given in [Figure 19.3 \"The Pyrimidine and Purine Nucleotides\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s01-f02).
 
-``````````{figure} /images/section_22/de75fe87ae44342098ec6f724a6f620e.jpg
+``````````{figure} /images/section_22/de75fe87ae44342098ec6f724a6f620e.avif
 :alt: Chemical illustration: Figure 19.3 The Pyrimidine and Purine Nucleotides
 :name: src-gob-ch19-s01-f02
 
@@ -100,7 +100,7 @@ The names and structures of the major ribonucleotides and one of the deoxyribonu
 
 Apart from being the monomer units of DNA and RNA, the nucleotides and some of their derivatives have other functions as well. Adenosine diphosphate (ADP) and adenosine triphosphate (ATP), shown in [Figure 19.4 \"Structures of Two Important Adenine-Containing Nucleotides\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s01-f03), have a role in cell metabolism that we will discuss in [Chapter 20 \"Energy Metabolism\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20). Moreover, a number of coenzymes, including flavin adenine dinucleotide (FAD), nicotinamide adenine dinucleotide (NAD<sup>+</sup>), and coenzyme A, contain adenine nucleotides as structural components. (For more information on coenzymes, see [Chapter 18 \"Amino Acids, Proteins, and Enzymes\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18), [Section 18.9 \"Enzyme Cofactors and Vitamins\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s09).)
 
-``````````{figure} /images/section_22/0166334906295d92e353fc83a71ffa23.jpg
+``````````{figure} /images/section_22/0166334906295d92e353fc83a71ffa23.avif
 :alt: Chemical illustration: Figure 19.4 Structures of Two Important Adenine-Containing Nucleotides
 :name: src-gob-ch19-s01-f03
 
@@ -155,13 +155,13 @@ Apart from being the monomer units of DNA and RNA, the nucleotides and some of t
 
 3.  For each structure, circle the sugar unit and identify the nucleotide as a ribonucleotide or a deoxyribonucleotide.
 
-    1.  ``````````{figure} /images/section_22/39e7f4d86706d8acbfdee56235448f2b.jpg
+    1.  ``````````{figure} /images/section_22/39e7f4d86706d8acbfdee56235448f2b.avif
         :alt: Chemical illustration: For each structure, circle the sugar unit and identify the nucleotide as a ribonucleotide or a deoxyribonucleotide.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_22/f8a8060c2db24f0eb05e6223d141bad5.jpg
+    2.  ``````````{figure} /images/section_22/f8a8060c2db24f0eb05e6223d141bad5.avif
         :alt: Chemical illustration: For each structure, circle the sugar unit and identify the nucleotide as a ribonucleotide or a deoxyribonucleotide.
         
         
@@ -169,13 +169,13 @@ Apart from being the monomer units of DNA and RNA, the nucleotides and some of t
 
 4.  For each structure, circle the sugar unit and identify the nucleotide as a ribonucleotide or a deoxyribonucleotide.
 
-    1.  ``````````{figure} /images/section_22/13f9b3e89d2ec3d744b24cd160f154fa.jpg
+    1.  ``````````{figure} /images/section_22/13f9b3e89d2ec3d744b24cd160f154fa.avif
         :alt: Chemical illustration: For each structure, circle the sugar unit and identify the nucleotide as a ribonucleotide or a deoxyribonucleotide.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_22/b937de1e490a4e7627d62fd6c46825de.jpg
+    2.  ``````````{figure} /images/section_22/b937de1e490a4e7627d62fd6c46825de.avif
         :alt: Chemical illustration: For each structure, circle the sugar unit and identify the nucleotide as a ribonucleotide or a deoxyribonucleotide.
         
         
@@ -183,13 +183,13 @@ Apart from being the monomer units of DNA and RNA, the nucleotides and some of t
 
 5.  For each structure, circle the nitrogenous base and identify it as a purine or pyrimidine.
 
-    1.  ``````````{figure} /images/section_22/ec714440153361b5321cf7d405728c7b.jpg
+    1.  ``````````{figure} /images/section_22/ec714440153361b5321cf7d405728c7b.avif
         :alt: Chemical illustration: For each structure, circle the nitrogenous base and identify it as a purine or pyrimidine.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_22/57c52953790f14b008b29d8d931e4cd4.jpg
+    2.  ``````````{figure} /images/section_22/57c52953790f14b008b29d8d931e4cd4.avif
         :alt: Chemical illustration: For each structure, circle the nitrogenous base and identify it as a purine or pyrimidine.
         
         
@@ -197,13 +197,13 @@ Apart from being the monomer units of DNA and RNA, the nucleotides and some of t
 
 6.  For each structure, circle the nitrogenous base and identify it as a purine or pyrimidine.
 
-    1.  ``````````{figure} /images/section_22/1cc60c8bceb3fe28d147d16dce2562ac.jpg
+    1.  ``````````{figure} /images/section_22/1cc60c8bceb3fe28d147d16dce2562ac.avif
         :alt: Chemical illustration: For each structure, circle the nitrogenous base and identify it as a purine or pyrimidine.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_22/eeabe07655f30b892eec62b4490fa25f.jpg
+    2.  ``````````{figure} /images/section_22/eeabe07655f30b892eec62b4490fa25f.avif
         :alt: Chemical illustration: For each structure, circle the nitrogenous base and identify it as a purine or pyrimidine.
         
         
@@ -216,13 +216,13 @@ Apart from being the monomer units of DNA and RNA, the nucleotides and some of t
 
 2.  
 
-3.  1.  ``````````{figure} /images/section_22/0e58be4336524bf123bea0fed9e2dd73.jpg
+3.  1.  ``````````{figure} /images/section_22/0e58be4336524bf123bea0fed9e2dd73.avif
         :alt: Chemical illustration: Chapter 19: Nucleic Acids
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_22/20a6f370044f2af5873d4b535f5f12e0.jpg
+    2.  ``````````{figure} /images/section_22/20a6f370044f2af5873d4b535f5f12e0.avif
         :alt: Chemical illustration: Chapter 19: Nucleic Acids
         
         
@@ -230,13 +230,13 @@ Apart from being the monomer units of DNA and RNA, the nucleotides and some of t
 
 4.  
 
-5.  1.  ``````````{figure} /images/section_22/e043223735f02f7cf668a5452ad810b2.jpg
+5.  1.  ``````````{figure} /images/section_22/e043223735f02f7cf668a5452ad810b2.avif
         :alt: Chemical illustration: Chapter 19: Nucleic Acids
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_22/b74deff4bc6b6a4b88da69b8b9936e81.jpg
+    2.  ``````````{figure} /images/section_22/b74deff4bc6b6a4b88da69b8b9936e81.avif
         :alt: Chemical illustration: Chapter 19: Nucleic Acids
         
         
@@ -266,7 +266,7 @@ Each phosphate group has one acidic hydrogen atom that is ionized at physiologic
 
 ````````````
 
-``````````{figure} /images/section_22/e2b43ffba76272244bf277c11ec8b9a2.jpg
+``````````{figure} /images/section_22/e2b43ffba76272244bf277c11ec8b9a2.avif
 :alt: Chemical illustration: Figure 19.5 Structure of a Segment of DNA
 :name: src-gob-ch19-s02-s01-f01
 
@@ -283,7 +283,7 @@ The three-dimensional structure of DNA was the subject of an intensive research 
 
 At Cambridge University in 1953, James D. Watson and Francis Crick announced that they had a model for the secondary structure of DNA. Using the information from Chargaff's experiments (as well as other experiments) and data from the X ray studies of Rosalind Franklin (which involved sophisticated chemistry, physics, and mathematics), Watson and Crick worked with models that were not unlike a child's construction set and finally concluded that DNA is composed of two nucleic acid chains running antiparallel to one another---that is, side-by-side with the 5′ end of one chain next to the 3′ end of the other. Moreover, as their model showed, the two chains are twisted to form a double helix[^chem-9]---a structure that can be compared to a spiral staircase, with the phosphate and sugar groups (the backbone of the nucleic acid polymer) representing the outside edges of the staircase. The purine and pyrimidine bases face the inside of the helix, with guanine always opposite cytosine and adenine always opposite thymine. These specific base pairs, referred to as complementary bases[^chem-10], are the steps, or treads, in our staircase analogy ([Figure 19.6 \"DNA Double Helix\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s02-s02-f01)).
 
-``````````{figure} /images/section_22/11e591b97b3f62a747bb500f4e1952b5.jpg
+``````````{figure} /images/section_22/11e591b97b3f62a747bb500f4e1952b5.avif
 :alt: Chemical illustration: Figure 19.6 DNA Double Helix
 :name: src-gob-ch19-s02-s02-f01
 
@@ -294,7 +294,7 @@ At Cambridge University in 1953, James D. Watson and Francis Crick announced tha
 
 The structure proposed by Watson and Crick provided clues to the mechanisms by which cells are able to divide into two identical, functioning daughter cells; how genetic data are passed to new generations; and even how proteins are built to required specifications. All these abilities depend on the pairing of complementary bases. [Figure 19.7 \"Complementary Base Pairing\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s02-s02-f02) shows the two sets of base pairs and illustrates two things. First, a pyrimidine is paired with a purine in each case, so that the long dimensions of both pairs are identical (1.08 nm). If two pyrimidines were paired or two purines were paired, the two pyrimidines would take up less space than a purine and a pyrimidine, and the two purines would take up more space, as illustrated in [Figure 19.8 \"Difference in Widths of Possible Base Pairs\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s02-s02-f03). If these pairings were ever to occur, the structure of DNA would be like a staircase made with stairs of different widths. For the two strands of the double helix to fit neatly, a pyrimidine must always be paired with a purine. The second thing you should notice in [Figure 19.7 \"Complementary Base Pairing\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s02-s02-f02) is that the correct pairing enables formation of three instances of hydrogen bonding between guanine and cytosine and two between adenine and thymine. The additive contribution of this hydrogen bonding imparts great stability to the DNA double helix.
 
-``````````{figure} /images/section_22/c713206e7dde7b81a1d7be130f48b8f0.jpg
+``````````{figure} /images/section_22/c713206e7dde7b81a1d7be130f48b8f0.avif
 :alt: Chemical illustration: Figure 19.7 Complementary Base Pairing
 :name: src-gob-ch19-s02-s02-f02
 
@@ -303,7 +303,7 @@ The structure proposed by Watson and Crick provided clues to the mechanisms by w
 Complementary bases engage in hydrogen bonding with one another: (a) thymine and adenine; (b) cytosine and guanine.
 ``````````
 
-``````````{figure} /images/section_22/267967fc74c3ac932841aa1808e30d89.jpg
+``````````{figure} /images/section_22/267967fc74c3ac932841aa1808e30d89.avif
 :alt: Chemical illustration: Figure 19.8 Difference in Widths of Possible Base Pairs
 :name: src-gob-ch19-s02-s02-f03
 
@@ -349,7 +349,7 @@ Complementary bases engage in hydrogen bonding with one another: (a) thymine and
 
     3.  write the nucleotide sequence of this RNA segment.
 
-        ``````````{figure} /images/section_22/c334efa701ab7ee44be3b9605984ee12.jpg
+        ``````````{figure} /images/section_22/c334efa701ab7ee44be3b9605984ee12.avif
         :alt: Chemical illustration: write the nucleotide sequence of this RNA segment.
         
         
@@ -363,7 +363,7 @@ Complementary bases engage in hydrogen bonding with one another: (a) thymine and
 
     3.  write the nucleotide sequence of this DNA segment.
 
-        ``````````{figure} /images/section_22/0a654959c8f66824826656b2e9d41b77.jpg
+        ``````````{figure} /images/section_22/0a654959c8f66824826656b2e9d41b77.avif
         :alt: Chemical illustration: write the nucleotide sequence of this DNA segment.
         
         
@@ -393,7 +393,7 @@ Complementary bases engage in hydrogen bonding with one another: (a) thymine and
 
 ### Answers
 
-1.  ``````````{figure} /images/section_22/4d3fe764bd647e3da18845f1d41b6f46.jpg
+1.  ``````````{figure} /images/section_22/4d3fe764bd647e3da18845f1d41b6f46.avif
     :alt: Chemical illustration: How many hydrogen bonds can form between the two strands in the short DNA segment shown below?
     
     
@@ -432,7 +432,7 @@ New cells are continuously forming in the body through the process of cell divis
 
 The nucleus contains all the necessary enzymes, proteins, and nucleotides required for this synthesis. A short segment of DNA is "unzipped," so that the two strands in the segment are separated to serve as templates for new DNA. DNA polymerase, an enzyme, recognizes each base in a template strand and matches it to the complementary base in a free nucleotide. The enzyme then catalyzes the formation of an ester bond between the 5′ phosphate group of the nucleotide and the 3′ OH end of the new, growing DNA chain. In this way, each strand of the original DNA molecule is used to produce a duplicate of its former partner ([Figure 19.9 \"A Schematic Diagram of DNA Replication\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s03-s01-f01)). Whatever information was encoded in the original DNA double helix is now contained in each replicate helix. When the cell divides, each daughter cell gets one of these replicates and thus all of the information that was originally possessed by the parent cell.
 
-``````````{figure} /images/section_22/1e7568634091da10c866edc295e88555.jpg
+``````````{figure} /images/section_22/1e7568634091da10c866edc295e88555.avif
 :alt: Chemical illustration: Figure 19.9 A Schematic Diagram of DNA Replication
 :name: src-gob-ch19-s03-s01-f01
 
@@ -465,7 +465,7 @@ There are three key differences between replication and transcription: (1) RNA m
 
 The DNA sequence that is transcribed to make RNA is called the *template strand*, while the complementary sequence on the other DNA strand is called the *coding* or *informational strand*. To initiate RNA synthesis, the two DNA strands unwind at specific sites along the DNA molecule. Ribonucleotides are attracted to the uncoiling region of the DNA molecule, beginning at the 3′ end of the template strand, according to the rules of base pairing. Thymine in DNA calls for adenine in RNA, cytosine specifies guanine, guanine calls for cytosine, and adenine requires uracil. RNA polymerase---an enzyme---binds the complementary ribonucleotide and catalyzes the formation of the ester linkage between ribonucleotides, a reaction very similar to that catalyzed by DNA polymerase ([Figure 19.10 \"A Schematic Diagram of RNA Transcription from a DNA Template\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s03-s02-f01)). Synthesis of the RNA strand takes place in the 5′ to 3′ direction, antiparallel to the template strand. Only a short segment of the RNA molecule is hydrogen-bonded to the template strand at any time during transcription. When transcription is completed, the RNA is released, and the DNA helix reforms. The nucleotide sequence of the RNA strand formed during transcription is identical to that of the corresponding coding strand of the DNA, except that U replaces T.
 
-``````````{figure} /images/section_22/237e18803109cf486e5ab78c49814580.jpg
+``````````{figure} /images/section_22/237e18803109cf486e5ab78c49814580.avif
 :alt: Chemical illustration: Figure 19.10 A Schematic Diagram of RNA Transcription from a DNA Template
 :name: src-gob-ch19-s03-s02-f01
 
@@ -520,7 +520,7 @@ Molecules of tRNA, which bring amino acids (one at a time) to the ribosomes for 
 
 The two-dimensional structure of a tRNA molecule has three distinctive loops, reminiscent of a cloverleaf ([Figure 19.11 \"Transfer RNA\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s03-s02-f02)). On one loop is a sequence of three nucleotides that varies for each kind of tRNA. This triplet, called the anticodon[^chem-15], is complementary to and pairs with the codon on the mRNA. At the opposite end of the molecule is the acceptor stem, where the amino acid is attached.
 
-``````````{figure} /images/section_22/aff7b9bb2048460a000bb9005d188812.jpg
+``````````{figure} /images/section_22/aff7b9bb2048460a000bb9005d188812.avif
 :alt: Chemical illustration: Figure 19.11 Transfer RNA
 :name: src-gob-ch19-s03-s02-f02
 
@@ -603,14 +603,14 @@ Protein synthesis is accomplished by orderly interactions between mRNA and the o
 
 Before an amino acid can be incorporated into a polypeptide chain, it must be attached to its unique tRNA. This crucial process requires an enzyme known as aminoacyl-tRNA synthetase ([Figure 19.12 \"Binding of an Amino Acid to Its tRNA\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s04-f01)). There is a specific aminoacyl-tRNA synthetase for each amino acid. This high degree of specificity is vital to the incorporation of the correct amino acid into a protein. After the amino acid molecule has been bound to its tRNA carrier, protein synthesis can take place. [Figure 19.13 \"The Elongation Steps in Protein Synthesis\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s04-f02) depicts a schematic stepwise representation of this all-important process.
 
-``````````{figure} /images/section_22/463ffd77ed3bdf8d5ab9c5cf791d78f0.jpg
+``````````{figure} /images/section_22/463ffd77ed3bdf8d5ab9c5cf791d78f0.avif
 :alt: Chemical illustration: Figure 19.12 Binding of an Amino Acid to Its tRNA
 :name: src-gob-ch19-s04-f01
 
 **Figure 19.12 Binding of an Amino Acid to Its tRNA**
 ``````````
 
-``````````{figure} /images/section_22/8c8696ef600499da3af12d420cc4bad0.jpg
+``````````{figure} /images/section_22/8c8696ef600499da3af12d420cc4bad0.avif
 :alt: Chemical illustration: Figure 19.13 The Elongation Steps in Protein Synthesis
 :name: src-gob-ch19-s04-f02
 
@@ -619,7 +619,7 @@ Before an amino acid can be incorporated into a polypeptide chain, it must be at
 
 Early experimenters were faced with the task of determining which of the 64 possible codons stood for each of the 20 amino acids. The cracking of the genetic code was the joint accomplishment of several well-known geneticists---notably Har Khorana, Marshall Nirenberg, Philip Leder, and Severo Ochoa---from 1961 to 1964. The genetic dictionary they compiled, summarized in [Figure 19.14 \"The Genetic Code\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s04-f03), shows that 61 codons code for amino acids, and 3 codons serve as signals for the termination of polypeptide synthesis (much like the period at the end of a sentence). Notice that only methionine (AUG) and tryptophan (UGG) have single codons. All other amino acids have two or more codons.
 
-``````````{figure} /images/section_22/c9e765f214a9d9673a88686417215d0e.jpg
+``````````{figure} /images/section_22/c9e765f214a9d9673a88686417215d0e.avif
 :alt: Chemical illustration: Figure 19.14 The Genetic Code
 :name: src-gob-ch19-s04-f03
 
@@ -733,7 +733,7 @@ We have seen that the sequence of nucleotides in a cell's deoxyribonucleic acid 
 
 Common types of mutations include *substitution* (a different nucleotide is substituted), *insertion* (the addition of a new nucleotide), and *deletion* (the loss of a nucleotide). These changes within DNA are called point mutations[^chem-19] because only one nucleotide is substituted, added, or deleted ([Figure 19.15 \"Three Types of Point Mutations\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s05-f01)). Because an insertion or deletion results in a frame-shift that changes the reading of subsequent codons and, therefore, alters the entire amino acid sequence that follows the mutation, insertions and deletions are usually more harmful than a substitution in which only a single amino acid is altered.
 
-``````````{figure} /images/section_22/4b82e479bd31db665696203cea437b72.jpg
+``````````{figure} /images/section_22/4b82e479bd31db665696203cea437b72.avif
 :alt: Chemical illustration: Figure 19.15 Three Types of Point Mutations
 :name: src-gob-ch19-s05-f01
 
@@ -742,7 +742,7 @@ Common types of mutations include *substitution* (a different nucleotide is subs
 
 The chemical or physical agents that cause mutations are called mutagens[^chem-20]. Examples of physical mutagens are ultraviolet (UV) and gamma radiation. Radiation exerts its mutagenic effect either directly or by creating free radicals that in turn have mutagenic effects. Radiation and free radicals can lead to the formation of bonds between nitrogenous bases in DNA. For example, exposure to UV light can result in the formation of a covalent bond between two adjacent thymines on a DNA strand, producing a thymine dimer ([Figure 19.16 \"An Example of Radiation Damage to DNA\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s05-f02)). If not repaired, the dimer prevents the formation of the double helix at the point where it occurs. The genetic disease *xeroderma pigmentosum* is caused by a lack of the enzyme that cuts out the thymine dimers in damaged DNA. Individuals affected by this condition are abnormally sensitive to light and are more prone to skin cancer than normal individuals.
 
-``````````{figure} /images/section_22/5f931e1db34bde9928276368693b89c0.jpg
+``````````{figure} /images/section_22/5f931e1db34bde9928276368693b89c0.avif
 :alt: Chemical illustration: Figure 19.16 An Example of Radiation Damage to DNA
 :name: src-gob-ch19-s05-f02
 
@@ -797,14 +797,14 @@ Table 19.3 Some Representative Genetic Diseases in Humans and the Protein or Enz
 
 PKU results from the absence of the enzyme phenylalanine hydroxylase. Without this enzyme, a person cannot convert phenylalanine to tyrosine, which is the precursor of the neurotransmitters dopamine and norepinephrine as well as the skin pigment melanin.
 
-``````````{figure} /images/section_22/4a6e7ea2e406cae454dcf59be6dad53a.jpg
+``````````{figure} /images/section_22/4a6e7ea2e406cae454dcf59be6dad53a.avif
 :alt: Chemical illustration: PKU results from the absence of the enzyme phenylalanine hydroxylase. Without this enzyme, a person cannot convert phenylalanine to tyrosine, which is the precursor of the neurotransmitters dopamine and norepinephrine as well as the skin pigment melanin.
 
 ``````````
 
 When this reaction cannot occur, phenylalanine accumulates and is then converted to higher than normal quantities of phenylpyruvate. The disease acquired its name from the high levels of phenylpyruvate (a phenyl ketone) in urine. Excessive amounts of phenylpyruvate impair normal brain development, which causes severe mental retardation.
 
-``````````{figure} /images/section_22/ae5b7978c138cad7903415a404d294bf.jpg
+``````````{figure} /images/section_22/ae5b7978c138cad7903415a404d294bf.avif
 :alt: Chemical illustration: When this reaction cannot occur, phenylalanine accumulates and is then converted to higher than normal quantities of phenylpyruvate. The disease acquired its name from the high levels of phenylpyruvate (a phenyl ketone) in urine. Excessive amounts of phenylpyruvate impair normal brain development, which causes severe mental retardation.
 
 ``````````
@@ -825,7 +825,7 @@ More than 3,000 human diseases have been shown to have a genetic component, caus
 
 Isolating the specific gene or genes that cause a particular genetic disease is a monumental task. One reason for the difficulty is the enormous amount of a cell's DNA, only a minute portion of which contains the gene sequence. Thus, the first task is to obtain smaller pieces of DNA that can be more easily handled. Fortunately, researchers are able to use *restriction enzymes* (also known as restriction endonucleases), discovered in 1970, which are enzymes that cut DNA at specific, known nucleotide sequences, yielding DNA fragments of shorter length. For example, the restriction enzyme *EcoRI* recognizes the nucleotide sequence shown here and cuts both DNA strands as indicated:
 
-``````````{figure} /images/section_22/51cd362033b2ba4b399e8947ae636805.jpg
+``````````{figure} /images/section_22/51cd362033b2ba4b399e8947ae636805.avif
 :alt: Chemical illustration: Isolating the specific gene or genes that cause a particular genetic disease is a monumental task. One reason for the difficulty is the enormous amount of a cell’s DNA, only a minute portion of which contains the gene sequence. Thus, the first task is to obtain smaller pieces of DNA that can be more easily handled. Fortunately, researchers are able
 
 ``````````
@@ -836,7 +836,7 @@ The next task is to screen the DNA library to determine which bacterial colony (
 
 After a probe identifies a colony containing the desired gene, the DNA fragment is clipped out, again using restriction enzymes, and spliced into another replicating entity, usually a plasmid. *Plasmids* are tiny mini-chromosomes found in many bacteria, such as *Escherichia coli* (*E. coli*). A recombined plasmid would then be inserted into the host organism (usually the bacterium *E. coli*), where it would go to work to produce the desired protein.
 
-``````````{figure} /images/section_22/77eadcdd5d96801f6dc14d984268454d.jpg
+``````````{figure} /images/section_22/77eadcdd5d96801f6dc14d984268454d.avif
 :alt: Chemical illustration: After a probe identifies a colony containing the desired gene, the DNA fragment is clipped out, again using restriction enzymes, and spliced into another replicating entity, usually a plasmid. Plasmids are tiny mini-chromosomes found in many bacteria, such as Escherichia coli ( E. coli ). A recombined plasmid would then be inserted into the host or
 
 ``````````
@@ -925,7 +925,7 @@ Infectious diseases caused by viruses include the common cold, influenza, and ac
 
 Viruses are visible only under an electron microscope. They come in a variety of shapes, ranging from spherical to rod shaped. The fact that they contain either deoxyribonucleic acid (DNA) or ribonucleic acid (RNA)---*but never both*---allows them to be divided into two major classes: DNA viruses and RNA viruses ([Figure 19.17 \"Viruses\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s06-f01)).
 
-``````````{figure} /images/section_22/c3b305d2e544f371a8602555a5e7fab3.jpg
+``````````{figure} /images/section_22/c3b305d2e544f371a8602555a5e7fab3.avif
 :alt: Chemical illustration: Figure 19.17 Viruses
 :name: src-gob-ch19-s06-f01
 
@@ -938,7 +938,7 @@ A *DNA virus* enters a host cell and induces the cell to replicate the viral DNA
 
 Most *RNA viruses* use their nucleic acids in much the same way as the DNA viruses, penetrating a host cell and inducing it to replicate the viral RNA and synthesize viral proteins. The new RNA strands and viral proteins are then assembled into new viruses. Some RNA viruses, however, called retroviruses[^chem-23] ([Figure 19.18 \"Life Cycle of a Retrovirus\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s06-f02)), synthesize DNA in the host cell, in a process that is the reverse of the DNA-to-RNA transcription that normally occurs in cells. (See [Figure 19.10 \"A Schematic Diagram of RNA Transcription from a DNA Template\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19-s03-s02-f01) for the transcription process.) The synthesis of DNA from an RNA template is catalyzed by the enzyme reverse transcriptase.
 
-``````````{figure} /images/section_22/e227ff4dda6c2eb8a48841a14df6d942.jpg
+``````````{figure} /images/section_22/e227ff4dda6c2eb8a48841a14df6d942.avif
 :alt: Chemical illustration: Figure 19.18 Life Cycle of a Retrovirus
 :name: src-gob-ch19-s06-f02
 
@@ -949,21 +949,21 @@ Perhaps the best-known retrovirus is the human immunodeficiency virus (HIV) that
 
 In 1987, azidothymidine (AZT, also known as zidovudine or the brand name Retrovir) became the first drug approved for the treatment of AIDS. It works by binding to reverse transcriptase in place of deoxythymidine triphosphate, after which, because AZT does not have a 3′OH group, further replication is blocked. In the past 10 years, several other drugs have been approved that also act by inhibiting the viral reverse transcriptase.
 
-``````````{figure} /images/section_22/bb9149f5fc5d3ab8624c515ab939c842.jpg
+``````````{figure} /images/section_22/bb9149f5fc5d3ab8624c515ab939c842.avif
 :alt: Chemical illustration: In 1987, azidothymidine (AZT, also known as zidovudine or the brand name Retrovir) became the first drug approved for the treatment of AIDS. It works by binding to reverse transcriptase in place of deoxythymidine triphosphate, after which, because AZT does not have a 3′OH group, further replication is blocked. In the past 10 years, several other dr
 
 ``````````
 
 As part of HIV reproduction in an infected cell, newly synthesized viral proteins must be cut by a specific viral-induced HIV protease to form shorter proteins. An intensive research effort was made to design drugs that specifically inhibited this proteolytic enzyme, without affecting the proteolytic enzymes (like trypsin) that are needed by the host. In December 1995, saquinavir (brand names Invirase and Fortovase) was approved for the treatment of AIDS. This drug represented a new class of drugs known as protease inhibitors. Other protease inhibitors soon gained Food and Drug Administration (FDA) approval: ritonavir (Norvir), indinavir (Crixivan), and nelfinavir (Viracept).
 
-``````````{figure} /images/section_22/84577b972dbc4e364e5ac3b6139f86b0.jpg
+``````````{figure} /images/section_22/84577b972dbc4e364e5ac3b6139f86b0.avif
 :alt: Chemical illustration: As part of HIV reproduction in an infected cell, newly synthesized viral proteins must be cut by a specific viral-induced HIV protease to form shorter proteins. An intensive research effort was made to design drugs that specifically inhibited this proteolytic enzyme, without affecting the proteolytic enzymes (like trypsin) that are needed by the ho
 
 ``````````
 
 Raltegravir (Isentress) is a newer anti-AIDS drug that was approved by the FDA in October 2007. This drug inhibits the integrase enzyme that is needed to integrate the HIV DNA into cellular DNA, an essential step in the production of more HIV particles.
 
-``````````{figure} /images/section_22/edc99fff42a21a248e8ce531b667df95.jpg
+``````````{figure} /images/section_22/edc99fff42a21a248e8ce531b667df95.avif
 :alt: Chemical illustration: Raltegravir (Isentress) is a newer anti-AIDS drug that was approved by the FDA in October 2007. This drug inhibits the integrase enzyme that is needed to integrate the HIV DNA into cellular DNA, an essential step in the production of more HIV particles.
 
 ``````````
@@ -990,7 +990,7 @@ A major problem in treating HIV infections is that the virus can become resistan
 
 A genetics counselor works with individuals and families who have birth defects or genetic disorders or a family history of a disease, such as cancer, with a genetic link. A genetics counselor may work in a variety of health-care settings (such as a hospital) to obtain family medical and reproductive histories; explain how genetic conditions are inherited; explain the causes, diagnosis, and care of these conditions; interpret the results of genetic tests; and aid the individual or family in making decisions regarding genetic diseases or conditions. A certified genetics counselor must obtain a master's degree from an accredited program. Applicants to these graduate programs usually have an undergraduate degree in biology, psychology, or genetics.
 
-``````````{figure} /images/section_22/3e6a269d449eaa498c7cb68c35d1ec7a.jpg
+``````````{figure} /images/section_22/3e6a269d449eaa498c7cb68c35d1ec7a.avif
 :alt: Chemical illustration: A genetics counselor works with individuals and families who have birth defects or genetic disorders or a family history of a disease, such as cancer, with a genetic link. A genetics counselor may work in a variety of health-care settings (such as a hospital) to obtain family medical and reproductive histories; explain how genetic conditions are in
 
 Credit: US National Institutes of Health; [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). [Source](https://commons.wikimedia.org/wiki/File:Geneticcounseling.jpg).
@@ -1056,7 +1056,7 @@ The general term for any change in the genetic code in an organism's DNA is **mu
 
 1.  For this nucleic acid segment,
 
-    ``````````{figure} /images/section_22/a7fb0b8d8bd87a23d5e3d86f5452a2dc.jpg
+    ``````````{figure} /images/section_22/a7fb0b8d8bd87a23d5e3d86f5452a2dc.avif
     :alt: Chemical illustration: For this nucleic acid segment,
     
     
@@ -1067,7 +1067,7 @@ The general term for any change in the genetic code in an organism's DNA is **mu
 
 2.  For this nucleic acid segment,
 
-    ``````````{figure} /images/section_22/4b2013cc42e956d9358e8fb268b4b67b.jpg
+    ``````````{figure} /images/section_22/4b2013cc42e956d9358e8fb268b4b67b.avif
     :alt: Chemical illustration: For this nucleic acid segment,
     
     

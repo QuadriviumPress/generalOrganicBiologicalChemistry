@@ -24,7 +24,7 @@ Lipids have other biological functions besides energy storage. They are a major 
 
 Lipids are not defined by the presence of specific functional groups, as carbohydrates are, but by a physical property---solubility. Compounds isolated from body tissues are classified as lipids[^chem-1] if they are more soluble in organic solvents, such as dichloromethane, than in water. By this criterion, the lipid category includes not only fats and oils, which are esters of the trihydroxy alcohol glycerol and fatty acids, but also compounds that incorporate functional groups derived from phosphoric acid, carbohydrates, or amino alcohols, as well as steroid compounds such as cholesterol. ([Figure 17.1 \"Lipid Organization Based on Structural Relationships\"](/chapters/ch-17-lipids.md#src-gob-ch17-f01) presents one scheme for classifying the various kinds of lipids.) We will discuss the various kinds of lipids by considering one subclass at a time and pointing out structural similarities and differences as we go.
 
-``````````{figure} /images/section_20/82036eb460be54751237ee444efab44c.jpg
+``````````{figure} /images/section_20/82036eb460be54751237ee444efab44c.avif
 :alt: Chemical illustration: Figure 17.1 Lipid Organization Based on Structural Relationships
 :name: src-gob-ch17-f01
 
@@ -43,7 +43,7 @@ Lipids are not defined by the presence of specific functional groups, as carbohy
 
 Fatty acids[^chem-2] are carboxylic acids that are structural components of fats, oils, and all other categories of lipids, except steroids. More than 70 have been identified in nature. They usually contain an even number of carbon atoms (typically 12--20), are generally unbranched, and can be classified by the presence and number of carbon-to-carbon double bonds. Thus, saturated fatty acids[^chem-3] contain no carbon-to-carbon double bonds, monounsaturated fatty acids[^chem-4] contain one carbon-to-carbon double bond, and polyunsaturated fatty acids[^chem-5] contain two or more carbon-to-carbon double bonds. [Table 17.1 \"Some Common Fatty Acids Found in Natural Fats\"](/chapters/ch-17-lipids.md#src-gob-ch17-s01-t01) lists some common fatty acids and one important source for each. The atoms or groups around the double bonds in unsaturated fatty acids can be arranged in either the *cis* or *trans* isomeric form. Naturally occurring fatty acids are generally in the *cis* configuration. (For more information about cis-trans isomerism, see [Chapter 13 \"Unsaturated and Aromatic Hydrocarbons\"](/chapters/ch-13-unsaturated-and-aromatic-hydro.md#src-gob-ch13), [Section 13.2 \"Cis-Trans Isomers (Geometric Isomers)\"](/chapters/ch-13-unsaturated-and-aromatic-hydro.md#src-gob-ch13-s02).)
 
-``````````{figure} /images/section_20/71800eed2a3ab7d8cb25bd9a7151809c.jpg
+``````````{figure} /images/section_20/71800eed2a3ab7d8cb25bd9a7151809c.avif
 :alt: Chemical illustration: Fatty acids A carboxylic acid that is a structural component of fats and oils. are carboxylic acids that are structural components of fats, oils, and all other categories of lipids, except steroids. More than 70 have been identified in nature. They usually contain an even number of carbon atoms (typically 12–20), are generally unbranched, and can b
 
 ``````````
@@ -118,7 +118,7 @@ The prostaglandins are among the most potent biological substances known. Slight
 
 Their wide range of physiological activity has led to the synthesis of hundreds of prostaglandins and their analogs. Derivatives of PGE<sub>2</sub> are now used in the United States to induce labor. Other prostaglandins have been employed clinically to lower or increase blood pressure, inhibit stomach secretions, relieve nasal congestion, relieve asthma, and prevent the formation of blood clots, which are associated with heart attacks and strokes.
 
-``````````{figure} /images/section_20/236367886daad3024538e806f80e41d6.jpg
+``````````{figure} /images/section_20/236367886daad3024538e806f80e41d6.avif
 :alt: Chemical illustration: Their wide range of physiological activity has led to the synthesis of hundreds of prostaglandins and their analogs. Derivatives of PGE 2 are now used in the United States to induce labor. Other prostaglandins have been employed clinically to lower or increase blood pressure, inhibit stomach secretions, relieve nasal congestion, relieve asthma, and
 
 ``````````
@@ -127,7 +127,7 @@ Their wide range of physiological activity has led to the synthesis of hundreds 
 
 Although we often draw the carbon atoms in a straight line, they actually have more of a zigzag configuration (part (a) of [Figure 17.2 \"The Structure of Saturated Fatty Acids\"](/chapters/ch-17-lipids.md#src-gob-ch17-s01-f01)). Viewed as a whole, however, the saturated fatty acid molecule is relatively straight (part (b) of [Figure 17.2 \"The Structure of Saturated Fatty Acids\"](/chapters/ch-17-lipids.md#src-gob-ch17-s01-f01)). Such molecules pack closely together into a crystal lattice, maximizing the strength of dispersion forces and causing fatty acids and the fats derived from them to have relatively high melting points. In contrast, each *cis* carbon-to-carbon double bond in an unsaturated fatty acid produces a pronounced bend in the molecule, so that these molecules do not stack neatly. As a result, the intermolecular attractions of unsaturated fatty acids (and unsaturated fats) are weaker, causing these substances to have lower melting points. Most are liquids at room temperature.
 
-``````````{figure} /images/section_20/c888d9acf70bfc0aa421de81896bcb6e.jpg
+``````````{figure} /images/section_20/c888d9acf70bfc0aa421de81896bcb6e.avif
 :alt: Chemical illustration: Figure 17.2 The Structure of Saturated Fatty Acids
 :name: src-gob-ch17-s01-f01
 
@@ -138,7 +138,7 @@ Although we often draw the carbon atoms in a straight line, they actually have m
 
 *Waxes* are esters formed from long-chain fatty acids and long-chain alcohols. Most natural waxes are mixtures of such esters. Plant waxes on the surfaces of leaves, stems, flowers, and fruits protect the plant from dehydration and invasion by harmful microorganisms. Carnauba wax, used extensively in floor waxes, automobile waxes, and furniture polish, is largely myricyl cerotate, obtained from the leaves of certain Brazilian palm trees. Animals also produce waxes that serve as protective coatings, keeping the surfaces of feathers, skin, and hair pliable and water repellent. In fact, if the waxy coating on the feathers of a water bird is dissolved as a result of the bird swimming in an oil slick, the feathers become wet and heavy, and the bird, unable to maintain its buoyancy, drowns.
 
-``````````{figure} /images/section_20/a9ce953f87d6340fb8a2ff9d5084bc7d.jpg
+``````````{figure} /images/section_20/a9ce953f87d6340fb8a2ff9d5084bc7d.avif
 :alt: Chemical illustration: Waxes are esters formed from long-chain fatty acids and long-chain alcohols. Most natural waxes are mixtures of such esters. Plant waxes on the surfaces of leaves, stems, flowers, and fruits protect the plant from dehydration and invasion by harmful microorganisms. Carnauba wax, used extensively in floor waxes, automobile waxes, and furniture polis
 
 ``````````
@@ -197,19 +197,19 @@ Although we often draw the carbon atoms in a straight line, they actually have m
 
 5.  Arrange these fatty acids (all contain 18 carbon atoms) in order of increasing melting point. Justify your arrangement.
 
-    1.  ``````````{figure} /images/section_20/95a86db3b6ffb35ccda8b5948f01e7c3.jpg
+    1.  ``````````{figure} /images/section_20/95a86db3b6ffb35ccda8b5948f01e7c3.avif
         :alt: Chemical illustration: Arrange these fatty acids (all contain 18 carbon atoms) in order of increasing melting point. Justify your arrangement.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_20/20c8479a2a876258569fad4833fd34a6.jpg
+    2.  ``````````{figure} /images/section_20/20c8479a2a876258569fad4833fd34a6.avif
         :alt: Chemical illustration: Arrange these fatty acids (all contain 18 carbon atoms) in order of increasing melting point. Justify your arrangement.
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_20/883aac7de242167746705cb8ede004f4.jpg
+    3.  ``````````{figure} /images/section_20/883aac7de242167746705cb8ede004f4.avif
         :alt: Chemical illustration: Arrange these fatty acids (all contain 18 carbon atoms) in order of increasing melting point. Justify your arrangement.
         
         
@@ -219,13 +219,13 @@ Although we often draw the carbon atoms in a straight line, they actually have m
 
     1.  CH<sub>3</sub>(CH<sub>2</sub>)<sub>14</sub>COOH
 
-    2.  ``````````{figure} /images/section_20/0002fe42ad4887cfcec274c669f15966.jpg
+    2.  ``````````{figure} /images/section_20/0002fe42ad4887cfcec274c669f15966.avif
         :alt: Chemical illustration: Arrange these fatty acids (all contain 16 carbon atoms) in order of increasing melting point. Justify your arrangement.
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_20/37c8be7c48038d1fffea540b38d4cec9.jpg
+    3.  ``````````{figure} /images/section_20/37c8be7c48038d1fffea540b38d4cec9.avif
         :alt: Chemical illustration: Arrange these fatty acids (all contain 16 carbon atoms) in order of increasing melting point. Justify your arrangement.
         
         
@@ -267,14 +267,14 @@ Fats and oils are the most abundant lipids in nature. They provide energy for li
 
 Fats and oils are called triglycerides[^chem-7] (or *triacylglycerols*) because they are esters composed of three fatty acid units joined to *glycerol*, a trihydroxy alcohol:
 
-``````````{figure} /images/section_20/a9c2223421dc3d67e936cc6457267750.jpg
+``````````{figure} /images/section_20/a9c2223421dc3d67e936cc6457267750.avif
 :alt: Chemical illustration: Fats and oils are called triglycerides An ester composed of three fatty acid units linked to glycerol and found in fats and oils. (or triacylglycerols ) because they are esters composed of three fatty acid units joined to glycerol , a trihydroxy alcohol:
 
 ``````````
 
 If all three OH groups on the glycerol molecule are esterified with the same fatty acid, the resulting ester is called a *simple triglyceride*. Although simple triglycerides have been synthesized in the laboratory, they rarely occur in nature. Instead, a typical triglyceride obtained from naturally occurring fats and oils contains two or three different fatty acid components and is thus termed a *mixed triglyceride*.
 
-``````````{figure} /images/section_20/9e31e43dcd3bb04ca65fa93d442b2689.jpg
+``````````{figure} /images/section_20/9e31e43dcd3bb04ca65fa93d442b2689.avif
 :alt: Chemical illustration: If all three OH groups on the glycerol molecule are esterified with the same fatty acid, the resulting ester is called a simple triglyceride . Although simple triglycerides have been synthesized in the laboratory, they rarely occur in nature. Instead, a typical triglyceride obtained from naturally occurring fats and oils contains two or three diffe
 
 ``````````
@@ -411,7 +411,7 @@ Terms such as *saturated fat* or *unsaturated oil* are often used to describe th
 
 Contrary to what you might expect, *pure* fats and oils are colorless, odorless, and tasteless. The characteristic colors, odors, and flavors that we associate with some of them are imparted by foreign substances that are lipid soluble and have been absorbed by these lipids. For example, the yellow color of butter is due to the presence of the pigment carotene; the taste of butter comes from two compounds---diacetyl and 3-hydroxy-2-butanone---produced by bacteria in the ripening cream from which the butter is made.
 
-``````````{figure} /images/section_20/9928acfc4ad81f270df40915249a4739.jpg
+``````````{figure} /images/section_20/9928acfc4ad81f270df40915249a4739.avif
 :alt: Chemical illustration: Contrary to what you might expect, pure fats and oils are colorless, odorless, and tasteless. The characteristic colors, odors, and flavors that we associate with some of them are imparted by foreign substances that are lipid soluble and have been absorbed by these lipids. For example, the yellow color of butter is due to the presence of the pigmen
 
 ``````````
@@ -422,7 +422,7 @@ Fats and oils are lighter than water, having densities of about 0.8 g/cm<sup>3</
 
 Fats and oils can participate in a variety of chemical reactions---for example, because triglycerides are esters, they can be hydrolyzed in the presence of an acid, a base, or specific enzymes known as lipases. The hydrolysis of fats and oils in the presence of a base is used to make soap and is called saponification[^chem-10]. Today most soaps are prepared through the hydrolysis of triglycerides (often from tallow, coconut oil, or both) using water under high pressure and temperature \[700 lb/in<sup>2</sup> (∼50 atm or 5,000 kPa) and 200°C\]. Sodium carbonate or sodium hydroxide is then used to convert the fatty acids to their sodium salts (soap molecules):
 
-``````````{figure} /images/section_20/6bde4ec103ad863f7a42f760c879ed78.jpg
+``````````{figure} /images/section_20/6bde4ec103ad863f7a42f760c879ed78.avif
 :alt: Chemical illustration: Fats and oils can participate in a variety of chemical reactions—for example, because triglycerides are esters, they can be hydrolyzed in the presence of an acid, a base, or specific enzymes known as lipases. The hydrolysis of fats and oils in the presence of a base is used to make soap and is called saponification The hydrolysis of fats and oils i
 
 ``````````
@@ -435,7 +435,7 @@ Pumice or sand is added to produce scouring soap, while ingredients such as perf
 
 Dirt and grime usually adhere to skin, clothing, and other surfaces by combining with body oils, cooking fats, lubricating greases, and similar substances that act like glues. Because these substances are not miscible in water, washing with water alone does little to remove them. Soap removes them, however, because soap molecules have a dual nature. One end, called the *head*, carries an ionic charge (a carboxylate anion) and therefore dissolves in water; the other end, the *tail*, has a hydrocarbon structure and dissolves in oils. The hydrocarbon tails dissolve in the soil; the ionic heads remain in the aqueous phase, and the soap breaks the oil into tiny soap-enclosed droplets called *micelles*, which disperse throughout the solution. (For more information about cell structure, see [Section 17.3 \"Membranes and Membrane Lipids\"](/chapters/ch-17-lipids.md#src-gob-ch17-s03).) The droplets repel each other because of their charged surfaces and do not coalesce. With the oil no longer "gluing" the dirt to the soiled surface (skin, cloth, dish), the soap-enclosed dirt can easily be rinsed away.
 
-``````````{figure} /images/section_20/fc47363f9148540350d93a469c528f8f.jpg
+``````````{figure} /images/section_20/fc47363f9148540350d93a469c528f8f.avif
 :alt: Chemical illustration: Dirt and grime usually adhere to skin, clothing, and other surfaces by combining with body oils, cooking fats, lubricating greases, and similar substances that act like glues. Because these substances are not miscible in water, washing with water alone does little to remove them. Soap removes them, however, because soap molecules have a dual nature
 
 ``````````
@@ -444,7 +444,7 @@ Dirt and grime usually adhere to skin, clothing, and other surfaces by combining
 
 The double bonds in fats and oils can undergo hydrogenation and also oxidation. The hydrogenation of vegetable oils to produce semisolid fats is an important process in the food industry. Chemically, it is essentially identical to the catalytic hydrogenation reaction described for alkenes in [Chapter 13 \"Unsaturated and Aromatic Hydrocarbons\"](/chapters/ch-13-unsaturated-and-aromatic-hydro.md#src-gob-ch13), [Section 13.4 \"Chemical Properties of Alkenes\"](/chapters/ch-13-unsaturated-and-aromatic-hydro.md#src-gob-ch13-s04).
 
-``````````{figure} /images/section_20/4f2f6afe90db1f6acc61e5b10ab14f7d.jpg
+``````````{figure} /images/section_20/4f2f6afe90db1f6acc61e5b10ab14f7d.avif
 :alt: Chemical illustration: The double bonds in fats and oils can undergo hydrogenation and also oxidation. The hydrogenation of vegetable oils to produce semisolid fats is an important process in the food industry. Chemically, it is essentially identical to the catalytic hydrogenation reaction described for alkenes in Chapter 13 "Unsaturated and Aromatic Hydrocarbons" , Sect
 
 ``````````
@@ -457,14 +457,14 @@ Fats and oils that are in contact with moist air at room temperature eventually 
 
 Another cause of volatile, odorous compounds is the oxidation of the unsaturated fatty acid components, particularly the readily oxidized structural unit
 
-``````````{figure} /images/section_20/851733a94a58cbca59569fd4f2f58fd6.jpg
+``````````{figure} /images/section_20/851733a94a58cbca59569fd4f2f58fd6.avif
 :alt: Chemical illustration: Another cause of volatile, odorous compounds is the oxidation of the unsaturated fatty acid components, particularly the readily oxidized structural unit
 
 ``````````
 
 in polyunsaturated fatty acids, such as linoleic and linolenic acids. One particularly offensive product, formed by the oxidative cleavage of both double bonds in this unit, is a compound called *malonaldehyde*.
 
-``````````{figure} /images/section_20/5be9323a24377ede335a5d5a56a17242.jpg
+``````````{figure} /images/section_20/5be9323a24377ede335a5d5a56a17242.avif
 :alt: Chemical illustration: in polyunsaturated fatty acids, such as linoleic and linolenic acids. One particularly offensive product, formed by the oxidative cleavage of both double bonds in this unit, is a compound called malonaldehyde .
 
 ``````````
@@ -477,7 +477,7 @@ Rancidity is a major concern of the food industry, which is why food chemists ar
 
 2.  Which of these triglycerides would you expect to find in higher amounts in oils? In fats? Justify your choice.
 
-    ``````````{figure} /images/section_20/63179743b6394b02b6c49e05359c5aad.jpg
+    ``````````{figure} /images/section_20/63179743b6394b02b6c49e05359c5aad.avif
     :alt: Chemical illustration: Which of these triglycerides would you expect to find in higher amounts in oils? In fats? Justify your choice.
     
     
@@ -532,7 +532,7 @@ Rancidity is a major concern of the food industry, which is why food chemists ar
 
 ### Answers
 
-1.  ``````````{figure} /images/section_20/5fcf85185b1a58ac21f863230ca0bdbf.jpg
+1.  ``````````{figure} /images/section_20/5fcf85185b1a58ac21f863230ca0bdbf.avif
     :alt: Chemical illustration: Chapter 17: Lipids
     
     
@@ -540,7 +540,7 @@ Rancidity is a major concern of the food industry, which is why food chemists ar
 
 2.  
 
-3.  ``````````{figure} /images/section_20/4aa8eea1e965857206cb79af22ebab57.jpg
+3.  ``````````{figure} /images/section_20/4aa8eea1e965857206cb79af22ebab57.avif
     :alt: Chemical illustration: Chapter 17: Lipids
     
     
@@ -548,7 +548,7 @@ Rancidity is a major concern of the food industry, which is why food chemists ar
 
 4.  
 
-5.  ``````````{figure} /images/section_20/3c81d131313d7e5dd7d2d0039152443c.jpg
+5.  ``````````{figure} /images/section_20/3c81d131313d7e5dd7d2d0039152443c.avif
     :alt: Chemical illustration: Chapter 17: Lipids
     
     
@@ -575,7 +575,7 @@ Rancidity is a major concern of the food industry, which is why food chemists ar
 
 All living cells are surrounded by a cell membrane. Plant cells ([Figure 17.3 \"An Idealized Plant Cell\"](/chapters/ch-17-lipids.md#src-gob-ch17-s03-f01)) and animal cells ([Figure 17.4 \"An Idealized Animal Cell\"](/chapters/ch-17-lipids.md#src-gob-ch17-s03-f02)) contain a cell nucleus that is also surrounded by a membrane and holds the genetic information for the cell. (For more information about genetics and DNA, see [Chapter 19 \"Nucleic Acids\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19).) Everything between the cell membrane and the nuclear membrane---including intracellular fluids and various subcellular components such as the mitochondria and ribosomes---is called the cytoplasm[^chem-12]. The membranes of all cells have a fundamentally similar structure, but membrane function varies tremendously from one organism to another and even from one cell to another within a single organism. This diversity arises mainly from the presence of different proteins and lipids in the membrane.
 
-``````````{figure} /images/section_20/061c5d79b4c0e8dc16b33af95da65da9.jpg
+``````````{figure} /images/section_20/061c5d79b4c0e8dc16b33af95da65da9.avif
 :alt: Chemical illustration: Figure 17.3 An Idealized Plant Cell
 :name: src-gob-ch17-s03-f01
 
@@ -584,7 +584,7 @@ All living cells are surrounded by a cell membrane. Plant cells ([Figure 17.3 \"
 Not all the structures shown here occur in every type of plant cell.
 ``````````
 
-``````````{figure} /images/section_20/8b4bc502a5f494d66d85355fc22ef7d5.jpg
+``````````{figure} /images/section_20/8b4bc502a5f494d66d85355fc22ef7d5.avif
 :alt: Chemical illustration: Figure 17.4 An Idealized Animal Cell
 :name: src-gob-ch17-s03-f02
 
@@ -595,14 +595,14 @@ The structures shown here will seldom all be found in a single animal cell.
 
 The lipids in cell membranes are highly polar but have dual characteristics: part of the lipid is ionic and therefore dissolves in water, whereas the rest has a hydrocarbon structure and therefore dissolves in nonpolar substances. Often, the ionic part is referred to as hydrophilic[^chem-13], meaning "water loving," and the nonpolar part as hydrophobic[^chem-14], meaning "water fearing" (repelled by water). When allowed to float freely in water, polar lipids spontaneously cluster together in any one of three arrangements: micelles, monolayers, and bilayers ([Figure 17.5 \"Spontaneously Formed Polar Lipid Structures in Water: Monolayer, Micelle, and Bilayer\"](/chapters/ch-17-lipids.md#src-gob-ch17-s03-f03)). Micelles[^chem-15] are aggregations in which the lipids' hydrocarbon tails---being hydrophobic---are directed toward the center of the assemblage and away from the surrounding water while the hydrophilic heads are directed outward, in contact with the water. Each micelle may contain thousands of lipid molecules. Polar lipids may also form a monolayer, a layer one molecule thick on the surface of the water. The polar heads face into water, and the nonpolar tails stick up into the air. Bilayers[^chem-16] are double layers of lipids arranged so that the hydrophobic tails are sandwiched between an inner surface and an outer surface consisting of hydrophilic heads. The hydrophilic heads are in contact with water on either side of the bilayer, whereas the tails, sequestered inside the bilayer, are prevented from having contact with the water. Bilayers like this make up every cell membrane ([Figure 17.6 \"Schematic Diagram of a Cell Membrane\"](/chapters/ch-17-lipids.md#src-gob-ch17-s03-f04)).
 
-``````````{figure} /images/section_20/40dd401e22bfd358d7d34c2f6e4eb542.jpg
+``````````{figure} /images/section_20/40dd401e22bfd358d7d34c2f6e4eb542.avif
 :alt: Chemical illustration: Figure 17.5 Spontaneously Formed Polar Lipid Structures in Water: Monolayer, Micelle, and Bilayer
 :name: src-gob-ch17-s03-f03
 
 **Figure 17.5 Spontaneously Formed Polar Lipid Structures in Water: Monolayer, Micelle, and Bilayer**
 ``````````
 
-``````````{figure} /images/section_20/1bf14f5eeef076e9e6a9c9b8616232e6.jpg
+``````````{figure} /images/section_20/1bf14f5eeef076e9e6a9c9b8616232e6.avif
 :alt: Chemical illustration: Figure 17.6 Schematic Diagram of a Cell Membrane
 :name: src-gob-ch17-s03-f04
 
@@ -615,7 +615,7 @@ In the bilayer interior, the hydrophobic tails (that is, the fatty acid portions
 
 The lipids found in cell membranes can be categorized in various ways. Phospholipids[^chem-17] are lipids containing phosphorus. Glycolipids[^chem-18] are sugar-containing lipids. The latter are found exclusively on the outer surface of the cell membrane, acting as distinguishing surface markers for the cell and thus serving in cellular recognition and cell-to-cell communication. Sphingolipids[^chem-19] are phospholipids or glycolipids that contain the unsaturated amino alcohol sphingosine rather than glycerol. Diagrammatic structures of representative membrane lipids are presented in [Figure 17.7 \"Component Structures of Some Important Membrane Lipids\"](/chapters/ch-17-lipids.md#src-gob-ch17-s03-f05).
 
-``````````{figure} /images/section_20/c8d2ee29534e91ef709609f7809114b9.jpg
+``````````{figure} /images/section_20/c8d2ee29534e91ef709609f7809114b9.avif
 :alt: Chemical illustration: Figure 17.7 Component Structures of Some Important Membrane Lipids
 :name: src-gob-ch17-s03-f05
 
@@ -624,7 +624,7 @@ The lipids found in cell membranes can be categorized in various ways. Phospholi
 
 *Phosphoglycerides* (also known as glycerophospholipids) are the most abundant phospholipids in cell membranes. They consist of a glycerol unit with fatty acids attached to the first two carbon atoms, while a phosphoric acid unit esterified with an alcohol molecule (usually an amino alcohol, as in part (a) of [Figure 17.8 \"Phosphoglycerides\"](/chapters/ch-17-lipids.md#src-gob-ch17-s03-f06)) is attached to the third carbon atom of glycerol (part (b) of [Figure 17.8 \"Phosphoglycerides\"](/chapters/ch-17-lipids.md#src-gob-ch17-s03-f06)). Notice that the phosphoglyceride molecule is identical to a triglyceride up to the phosphoric acid unit (part (b) of [Figure 17.8 \"Phosphoglycerides\"](/chapters/ch-17-lipids.md#src-gob-ch17-s03-f06)).
 
-``````````{figure} /images/section_20/2cff892cbad1d236b22946e3b54da6c1.jpg
+``````````{figure} /images/section_20/2cff892cbad1d236b22946e3b54da6c1.avif
 :alt: Chemical illustration: Figure 17.8 Phosphoglycerides
 :name: src-gob-ch17-s03-f06
 
@@ -635,14 +635,14 @@ The lipids found in cell membranes can be categorized in various ways. Phospholi
 
 There are two common types of phosphoglycerides. Phosphoglycerides containing ethanolamine as the amino alcohol are called *phosphatidylethanolamines* or *cephalins*. Cephalins are found in brain tissue and nerves and also have a role in blood clotting. Phosphoglycerides containing choline as the amino alcohol unit are called *phosphatidylcholines* or *lecithins*. Lecithins occur in all living organisms. Like cephalins, they are important constituents of nerve and brain tissue. Egg yolks are especially rich in lecithins. Commercial-grade lecithins isolated from soybeans are widely used in foods as emulsifying agents. An emulsifying agent is used to stabilize an emulsion[^chem-20]---a dispersion of two liquids that do not normally mix, such as oil and water. Many foods are emulsions. Milk is an emulsion of butterfat in water. The emulsifying agent in milk is a protein called *casein*. Mayonnaise is an emulsion of salad oil in water, stabilized by lecithins present in egg yolk.
 
-``````````{figure} /images/section_20/7d7946f9645a9a5636a1a75ea7dc5927.jpg
+``````````{figure} /images/section_20/7d7946f9645a9a5636a1a75ea7dc5927.avif
 :alt: Chemical illustration: There are two common types of phosphoglycerides. Phosphoglycerides containing ethanolamine as the amino alcohol are called phosphatidylethanolamines or cephalins . Cephalins are found in brain tissue and nerves and also have a role in blood clotting. Phosphoglycerides containing choline as the amino alcohol unit are called phosphatidylcholines or l
 
 ``````````
 
 Sphingomyelins[^chem-21], the simplest sphingolipids, each contain a fatty acid, a phosphoric acid, sphingosine, and choline ([Figure 17.9 \"Sphingolipids\"](/chapters/ch-17-lipids.md#src-gob-ch17-s03-f07)). Because they contain phosphoric acid, they are also classified as phospholipids. Sphingomyelins are important constituents of the myelin sheath surrounding the axon of a nerve cell. Multiple sclerosis is one of several diseases resulting from damage to the myelin sheath.
 
-``````````{figure} /images/section_20/c8bb461c37b0bfbc0fbd8a2fa96879ef.jpg
+``````````{figure} /images/section_20/c8bb461c37b0bfbc0fbd8a2fa96879ef.avif
 :alt: Chemical illustration: Figure 17.9 Sphingolipids
 :name: src-gob-ch17-s03-f07
 
@@ -653,7 +653,7 @@ Sphingomyelins[^chem-21], the simplest sphingolipids, each contain a fatty acid,
 
 Most animal cells contain sphingolipids called cerebrosides[^chem-22] ([Figure 17.10 \"Cerebrosides\"](/chapters/ch-17-lipids.md#src-gob-ch17-s03-f08)). Cerebrosides are composed of sphingosine, a fatty acid, and galactose or glucose. They therefore resemble sphingomyelins but have a sugar unit in place of the choline phosphate group. Cerebrosides are important constituents of the membranes of nerve and brain cells.
 
-``````````{figure} /images/section_20/1394d33371f21d70be6d0fa64bb17fe7.jpg
+``````````{figure} /images/section_20/1394d33371f21d70be6d0fa64bb17fe7.avif
 :alt: Chemical illustration: Figure 17.10 Cerebrosides
 :name: src-gob-ch17-s03-f08
 
@@ -704,13 +704,13 @@ Small ions and molecules soluble in water enter and leave the cell by way of cha
 
 1.  Classify each as a phospholipid, a glycolipid, and/or a sphingolipid. (Some lipids can be given more than one classification.)
 
-    1.  ``````````{figure} /images/section_20/aefee6d9bdeee6e6ae02f9702f91760b.jpg
+    1.  ``````````{figure} /images/section_20/aefee6d9bdeee6e6ae02f9702f91760b.avif
         :alt: Chemical illustration: Classify each as a phospholipid, a glycolipid, and/or a sphingolipid. (Some lipids can be given more than one classification.)
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_20/f22f6b8e31147a19310be1199550f42e.jpg
+    2.  ``````````{figure} /images/section_20/f22f6b8e31147a19310be1199550f42e.avif
         :alt: Chemical illustration: Classify each as a phospholipid, a glycolipid, and/or a sphingolipid. (Some lipids can be given more than one classification.)
         
         
@@ -718,13 +718,13 @@ Small ions and molecules soluble in water enter and leave the cell by way of cha
 
 2.  Classify each as a phospholipid, a glycolipid, and/or a sphingolipid. (Some lipids can be given more than one classification.)
 
-    1.  ``````````{figure} /images/section_20/20b3d2b85550fe3ee0b3588dc21a8707.jpg
+    1.  ``````````{figure} /images/section_20/20b3d2b85550fe3ee0b3588dc21a8707.avif
         :alt: Chemical illustration: Classify each as a phospholipid, a glycolipid, and/or a sphingolipid. (Some lipids can be given more than one classification.)
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_20/d1a53e8dae080c3e3ea9700f4e4e8d24.jpg
+    2.  ``````````{figure} /images/section_20/d1a53e8dae080c3e3ea9700f4e4e8d24.avif
         :alt: Chemical illustration: Classify each as a phospholipid, a glycolipid, and/or a sphingolipid. (Some lipids can be given more than one classification.)
         
         
@@ -746,7 +746,7 @@ Small ions and molecules soluble in water enter and leave the cell by way of cha
 
 2.  
 
-3.  ``````````{figure} /images/section_20/cc42e22ce0c34f86a65d80595671f731.jpg
+3.  ``````````{figure} /images/section_20/cc42e22ce0c34f86a65d80595671f731.avif
     :alt: Chemical illustration: Chapter 17: Lipids
     
     
@@ -769,7 +769,7 @@ Small ions and molecules soluble in water enter and leave the cell by way of cha
 
 All the lipids discussed so far are *saponifiable*, reacting with aqueous alkali to yield simpler components, such as glycerol, fatty acids, amino alcohols, and sugars. (For more information about saponification, see [Section 17.2 \"Fats and Oils\"](/chapters/ch-17-lipids.md#src-gob-ch17-s02).) Lipid samples extracted from cellular material, however, also contain a small but important fraction that does not react with alkali. The most important nonsaponifiable lipids are the steroids[^chem-26]. These compounds include the *bile salts*, *cholesterol* and related compounds, and certain *hormones* (such as cortisone and the sex hormones).
 
-``````````{figure} /images/section_20/1f14c75ba7e8b8b927bda61c3749fd7c.jpg
+``````````{figure} /images/section_20/1f14c75ba7e8b8b927bda61c3749fd7c.avif
 :alt: Chemical illustration: Figure 17.11 Steroids
 :name: src-gob-ch17-s04-f01
 
@@ -792,7 +792,7 @@ Scientists agree that elevated cholesterol levels in the blood, as well as high 
 
 To understand the link between heart disease and cholesterol levels, it is important to understand how cholesterol and other lipids are transported in the body. Lipids, such as cholesterol, are not soluble in water and therefore cannot be transported in the blood (an aqueous medium) unless they are complexed with proteins that are soluble in water, forming assemblages called *lipoproteins*. Lipoproteins are classified according to their density, which is dependent on the relative amounts of protein and lipid they contain. Lipids are less dense than proteins, so lipoproteins containing a greater proportion of lipid are less dense than those containing a greater proportion of protein.
 
-``````````{figure} /images/section_20/0df857122112b86bb39e1519eb4aa8cd.jpg
+``````````{figure} /images/section_20/0df857122112b86bb39e1519eb4aa8cd.avif
 :alt: Chemical illustration: To understand the link between heart disease and cholesterol levels, it is important to understand how cholesterol and other lipids are transported in the body. Lipids, such as cholesterol, are not soluble in water and therefore cannot be transported in the blood (an aqueous medium) unless they are complexed with proteins that are soluble in water,
 
 ``````````
@@ -821,7 +821,7 @@ Table 17.3 Representative Steroid Hormones and Their Physiological Effects
 - - Hormone
   - Effect
 
-- - ``````````{figure} /images/section_20/7b02575a1d4b6ad3b45bc1596a85d4ad.jpg
+- - ``````````{figure} /images/section_20/7b02575a1d4b6ad3b45bc1596a85d4ad.avif
     :alt: Chemical illustration: Table 17.3 Representative Steroid Hormones and Their Physiological Effects
     
     
@@ -829,7 +829,7 @@ Table 17.3 Representative Steroid Hormones and Their Physiological Effects
 
   - regulates salt metabolism; stimulates kidneys to retain sodium and excrete potassium
 
-- - ``````````{figure} /images/section_20/3c88f01c58fed48b95e9b2ed7393611b.jpg
+- - ``````````{figure} /images/section_20/3c88f01c58fed48b95e9b2ed7393611b.avif
     :alt: Chemical illustration: Table 17.3 Representative Steroid Hormones and Their Physiological Effects
     
     
@@ -837,7 +837,7 @@ Table 17.3 Representative Steroid Hormones and Their Physiological Effects
 
   - stimulates the conversion of proteins to carbohydrates
 
-- - ``````````{figure} /images/section_20/6718f8abf8db71f162c478ebbb19f2ce.jpg
+- - ``````````{figure} /images/section_20/6718f8abf8db71f162c478ebbb19f2ce.avif
     :alt: Chemical illustration: Table 17.3 Representative Steroid Hormones and Their Physiological Effects
     
     
@@ -845,7 +845,7 @@ Table 17.3 Representative Steroid Hormones and Their Physiological Effects
 
   - regulates the menstrual cycle; maintains pregnancy
 
-- - ``````````{figure} /images/section_20/f8b592c316e19d92f796776a5c62f82e.jpg
+- - ``````````{figure} /images/section_20/f8b592c316e19d92f796776a5c62f82e.avif
     :alt: Chemical illustration: Table 17.3 Representative Steroid Hormones and Their Physiological Effects
     
     
@@ -853,7 +853,7 @@ Table 17.3 Representative Steroid Hormones and Their Physiological Effects
 
   - stimulates female sex characteristics; regulates changes during the menstrual cycle
 
-- - ``````````{figure} /images/section_20/917ecf7acccf4ccad4680dd6e4313a77.jpg
+- - ``````````{figure} /images/section_20/917ecf7acccf4ccad4680dd6e4313a77.avif
     :alt: Chemical illustration: Table 17.3 Representative Steroid Hormones and Their Physiological Effects
     
     
@@ -871,7 +871,7 @@ Sex hormones, both natural and synthetic, are sometimes used therapeutically. Fo
 
 Bile[^chem-28] is a yellowish green liquid (pH 7.8--8.6) produced in the liver. The most important constituents of bile are bile salts, which are sodium salts of amidelike combinations of bile acids, such as cholic acid (part (a) of [Figure 17.12 \"Bile Acids\"](/chapters/ch-17-lipids.md#src-gob-ch17-s04-s03-f01)) and an amine such as the amino acid glycine (part (b) of [Figure 17.12 \"Bile Acids\"](/chapters/ch-17-lipids.md#src-gob-ch17-s04-s03-f01)). They are synthesized from cholesterol in the liver, stored in the gallbladder, and then secreted in bile into the small intestine. In the gallbladder, the composition of bile gradually changes as water is absorbed and the other components become more concentrated.
 
-``````````{figure} /images/section_20/1b12bebffe37d6289b5238cff7e9c463.jpg
+``````````{figure} /images/section_20/1b12bebffe37d6289b5238cff7e9c463.avif
 :alt: Chemical illustration: Figure 17.12 Bile Acids
 :name: src-gob-ch17-s04-s03-f01
 
@@ -935,7 +935,7 @@ Surgical removal is often advised for a gallbladder that becomes infected, infla
 
 2.  
 
-3.  ``````````{figure} /images/section_20/53cd0d34ee9fb9a42f5244eabbd07178.jpg
+3.  ``````````{figure} /images/section_20/53cd0d34ee9fb9a42f5244eabbd07178.avif
     :alt: Chemical illustration: cholesterol
     
     
@@ -973,7 +973,7 @@ Most lipids can be saponified, but some, such as **steroids**, cannot be saponif
 
     2.  Would you expect the melting point of palmitelaidic acid to be lower or higher than that of elaidic acid? Explain.
 
-        ``````````{figure} /images/section_20/0270c4c45ab6484444b6fed4ac626491.jpg
+        ``````````{figure} /images/section_20/0270c4c45ab6484444b6fed4ac626491.avif
         :alt: Chemical illustration: Would you expect the melting point of palmitelaidic acid to be lower or higher than that of elaidic acid? Explain.
         
         
@@ -987,7 +987,7 @@ Most lipids can be saponified, but some, such as **steroids**, cannot be saponif
 
 5.  Serine is an amino acid that has the following structure. Draw the structure for a phosphatidylserine that contains a palmitic acid and a palmitoleic acid unit.
 
-    ``````````{figure} /images/section_20/d6337e89bff3a69089a0fe5e9eb01a8a.jpg
+    ``````````{figure} /images/section_20/d6337e89bff3a69089a0fe5e9eb01a8a.avif
     :alt: Chemical illustration: Serine is an amino acid that has the following structure. Draw the structure for a phosphatidylserine that contains a palmitic acid and a palmitoleic acid unit.
     
     
@@ -1022,7 +1022,7 @@ Most lipids can be saponified, but some, such as **steroids**, cannot be saponif
 
 2.  
 
-3.  ``````````{figure} /images/section_20/2f72b31967541a6516059225e6511ef1.jpg
+3.  ``````````{figure} /images/section_20/2f72b31967541a6516059225e6511ef1.avif
     :alt: Chemical illustration: Chapter 17: Lipids
     
     
@@ -1030,7 +1030,7 @@ Most lipids can be saponified, but some, such as **steroids**, cannot be saponif
 
 4.  
 
-5.  ``````````{figure} /images/section_20/39f11c5526ff31b33f7a95b80db827e1.jpg
+5.  ``````````{figure} /images/section_20/39f11c5526ff31b33f7a95b80db827e1.avif
     :alt: Chemical illustration: Chapter 17: Lipids
     
     

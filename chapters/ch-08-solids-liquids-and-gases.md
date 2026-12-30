@@ -18,7 +18,7 @@ Most of us are familiar with the three phases of matter: solid, liquid, and gas.
 
 Under the proper conditions of temperature and pressure, many substances---not only water---can experience the three different phases ([Figure 8.1 \"Water\"](/chapters/ch-08-solids-liquids-and-gases.md#src-gob-ch08-f01)). An understanding of the phases of matter is important for our understanding of all matter. In this chapter, we will explore the three phases of matter.
 
-``````````{figure} /images/replacements/fig-1-1a.jpg
+``````````{figure} /images/replacements/fig-1-1a.avif
 :alt: Ice cubes floating in liquid water in drinking glasses.
 :name: src-gob-ch08-f01
 
@@ -29,7 +29,7 @@ Water occurs as ice, liquid water, and invisible water vapor. The mist near a ke
 Credit: Cleiton Andrade from Alfenas, Brasil; [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). [Source](https://commons.wikimedia.org/wiki/File:Ice_cubes_on_water.jpg).
 ``````````
 
-``````````{figure} /images/replacements/fig-1-1c.jpg
+``````````{figure} /images/replacements/fig-1-1c.avif
 :alt: A kettle emitting a visible cloud of condensed water droplets.
 
 Water occurs as ice, liquid water, and invisible water vapor. The mist near a kettle is a suspension of tiny liquid droplets formed when vapor condenses.
@@ -94,7 +94,7 @@ What accounts for this variability? Why do some substances become liquids at ver
 
 Substances with the highest melting and boiling points have covalent network bonding[^chem-3]. This type of intermolecular interaction is actually a covalent bond. (For more information about covalent bonding, see [Chapter 4 \"Covalent Bonding and Simple Molecular Compounds\"](/chapters/ch-04-covalent-bonding-and-simple-mo.md#src-gob-ch04).) In these substances, all the atoms in a sample are covalently bonded to other atoms; in effect, the entire sample is essentially one large molecule. Many of these substances are solid over a large temperature range because it takes a lot of energy to disrupt all the covalent bonds at once. One example of a substance that shows covalent network bonding is diamond ([Figure 8.2 \"Diamond\"](/chapters/ch-08-solids-liquids-and-gases.md#src-gob-ch08-s01-f01)), which is a form of pure carbon. At temperatures over 3,500°C, diamond finally vaporizes into gas-phase atoms.
 
-``````````{figure} /images/replacements/diamond.jpg
+``````````{figure} /images/replacements/diamond.avif
 :alt: Several transparent, faceted diamonds.
 :name: src-gob-ch08-s01-f01
 
@@ -107,7 +107,7 @@ Credit: Mario Sarto; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3
 
 The strongest force between any two particles is the ionic bond, in which two ions of opposing charge are attracted to each other. (For more information about ionic bonding, see [Chapter 3 \"Ionic Bonding and Simple Ionic Compounds\"](/chapters/ch-03-ionic-bonding-and-simple-ionic.md#src-gob-ch03).) Thus, ionic interactions[^chem-4] between particles are another type of intermolecular interaction. Substances that contain ionic interactions are relatively strongly held together, so these substances typically have high melting and boiling points. Sodium chloride ([Figure 8.3 \"Sodium Chloride\"](/chapters/ch-08-solids-liquids-and-gases.md#src-gob-ch08-s01-f02)) is an example of a substance whose particles experience ionic interactions ([Table 8.1 \"Temperature Ranges for the Three Phases of Various Substances\"](/chapters/ch-08-solids-liquids-and-gases.md#src-gob-ch08-s01-t01)).
 
-``````````{figure} /images/replacements/fig-3-5.jpg
+``````````{figure} /images/replacements/fig-3-5.avif
 :alt: A magnified sodium chloride crystal with angular surface features.
 :name: src-gob-ch08-s01-f02
 
@@ -120,7 +120,7 @@ Credit: JJ Harrison ( https://www.jjharrison.com.au/ ); [CC BY-SA 3.0](https://c
 
 Many substances that experience covalent bonding exist as discrete molecules. In many molecules, the electrons that are shared in a covalent bond are not shared equally between the two atoms in the bond. Typically, one of the atoms attracts the electrons more strongly than the other, leading to an unequal sharing of electrons in the bond. This idea is illustrated in [Figure 8.4 \"Polar Covalent Bonds\"](/chapters/ch-08-solids-liquids-and-gases.md#src-gob-ch08-s01-f03), which shows a diagram of the covalent bond in hydrogen fluoride (HF). The fluorine atom attracts the electrons in the bond more than the hydrogen atom does. The result is an unequal distribution of electrons in the bond, favoring the fluorine side of the covalent bond. Because of this unequal distribution, the fluorine side of the covalent bond actually takes on a partial negative charge (indicated by the δ− in [Figure 8.4 \"Polar Covalent Bonds\"](/chapters/ch-08-solids-liquids-and-gases.md#src-gob-ch08-s01-f03)), while the hydrogen side of the bond, being electron deficient, takes on a partial positive charge (indicated by the δ+ in [Figure 8.4 \"Polar Covalent Bonds\"](/chapters/ch-08-solids-liquids-and-gases.md#src-gob-ch08-s01-f03)). A covalent bond that has an unequal sharing of electrons is called a polar covalent bond[^chem-5]. (A covalent bond that has an equal sharing of electrons, as in a covalent bond with the same atom on each side, is called a nonpolar covalent bond[^chem-6].) A molecule with a net unequal distribution of electrons in its covalent bonds is a polar[^chem-7] molecule. HF is an example of a polar molecule.
 
-``````````{figure} /images/section_11/24315e2b2e612499473389cb9488fc77.jpg
+``````````{figure} /images/section_11/24315e2b2e612499473389cb9488fc77.avif
 :alt: Chemical illustration: Figure 8.4 Polar Covalent Bonds
 :name: src-gob-ch08-s01-f03
 
@@ -131,7 +131,7 @@ The electrons in the HF molecule are not equally shared by the two atoms in the 
 
 The charge separation in a polar covalent bond is not as extreme as is found in ionic compounds, but there is a related result: oppositely charged ends of different molecules will attract each other. This type of intermolecular interaction is called a dipole-dipole interaction[^chem-8]. Many molecules with polar covalent bonds experience dipole-dipole interactions. The covalent bonds in some molecules are oriented in space in such a way that the bonds in the molecules cancel each other out. The individual bonds are polar, but the overall molecule is not polar; rather, the molecule is *nonpolar*. Such molecules experience little or no dipole-dipole interaction. Carbon dioxide (CO<sub>2</sub>) and carbon tetrachloride (CCl<sub>4</sub>) are examples of such molecules ([Figure 8.5 \"Nonpolar Molecules\"](/chapters/ch-08-solids-liquids-and-gases.md#src-gob-ch08-s01-f04)).
 
-``````````{figure} /images/section_11/ed1431b7ec3d9310faa71047949c7eb8.jpg
+``````````{figure} /images/section_11/ed1431b7ec3d9310faa71047949c7eb8.avif
 :alt: Chemical illustration: Figure 8.5 Nonpolar Molecules
 :name: src-gob-ch08-s01-f04
 
@@ -142,7 +142,7 @@ Although the individual bonds in both CO<sub>2</sub> and CCl<sub>4</sub> are pol
 
 The H--F, O--H, and N--H bonds are strongly polar; in molecules that have these bonds, particularly strong dipole-dipole interactions (as strong as 10% of a true covalent bond) can occur. Because of this strong interaction, hydrogen bonding[^chem-9] is used to describe this dipole-dipole interaction. The physical properties of water, which has two O--H bonds, are strongly affected by the presence of hydrogen bonding between water molecules. [Figure 8.6 \"Hydrogen Bonding between Water Molecules\"](/chapters/ch-08-solids-liquids-and-gases.md#src-gob-ch08-s01-f05) shows how molecules experiencing hydrogen bonding can interact.
 
-``````````{figure} /images/section_11/01715cdd2c8249380a614ee00b1f599a.jpg
+``````````{figure} /images/section_11/01715cdd2c8249380a614ee00b1f599a.avif
 :alt: Chemical illustration: Figure 8.6 Hydrogen Bonding between Water Molecules
 :name: src-gob-ch08-s01-f05
 
@@ -284,7 +284,7 @@ If the particles of a substance have enough energy to partially overcome intermo
 
 If the particles of a substance have enough energy to completely overcome intermolecular interactions, then the particles can separate from each other and move about randomly in space. This describes the gas state, which we will consider further in [Section 8.3 \"Gases and Pressure\"](/chapters/ch-08-solids-liquids-and-gases.md#src-gob-ch08-s03). Like liquids, gases have no definite shape, but unlike solids and liquids, gases have no definite volume either. The change from solid to liquid usually does not significantly change the volume of a substance. However, the change from a liquid to a gas significantly increases the volume of a substance, by a factor of 1,000 or more. [Figure 8.8 \"A Representation of the Solid, Liquid, and Gas States\"](/chapters/ch-08-solids-liquids-and-gases.md#src-gob-ch08-s02-s03-f01) shows the differences among solids, liquids, and gases at the molecular level, while [Table 8.2 \"Characteristics of the Three States of Matter\"](/chapters/ch-08-solids-liquids-and-gases.md#src-gob-ch08-s02-s03-t01) lists the different characteristics of these states.
 
-``````````{figure} /images/section_11/62049a0bf48e2cb0b024d238707590e3.jpg
+``````````{figure} /images/section_11/62049a0bf48e2cb0b024d238707590e3.avif
 :alt: Chemical illustration: Figure 8.8 A Representation of the Solid, Liquid, and Gas States
 :name: src-gob-ch08-s02-s03-f01
 
@@ -448,7 +448,7 @@ Did you notice that none of these statements relates to the identity of the gas?
 
 One of the statements of the kinetic theory mentions collisions. As gas particles are constantly moving, they are also constantly colliding with each other and with the walls of their container. There are forces involved as gas particles bounce off the container walls ([Figure 8.9 \"Gas Pressure\"](/chapters/ch-08-solids-liquids-and-gases.md#src-gob-ch08-s03-f01)). The force generated by gas particles divided by the area of the container walls yields pressure[^chem-14]. Pressure is a property we can measure for a gas, but we typically do not consider pressure for solids or liquids.
 
-``````````{figure} /images/section_11/fbdf37a85ccf2788ba9d689d1ee777ff.jpg
+``````````{figure} /images/section_11/fbdf37a85ccf2788ba9d689d1ee777ff.avif
 :alt: Chemical illustration: Figure 8.9 Gas Pressure
 :name: src-gob-ch08-s03-f01
 

@@ -28,6 +28,8 @@ npm run render:figures
 
 ## Intentional differences
 
+- Print exports: `build:exports`, `build:pdf`, `build:docx`.
+
 - All 20 source chapters live in `chapters/ch-NN-*.md`; three front-matter pages live in `front/`, and the periodic-table appendix lives in `appendices/`.
 - The importer requires Python 3, Beautiful Soup, PyYAML, Pillow, and pandoc. Normal verification and builds need Node and Python's standard library.
 - Original combined HTML pages and their SHA-256 hashes are preserved in `source/`. Restricted source image bytes are excluded. `source/manifest.json` records every source page and its table, equation, image, question, and answer counts.

@@ -28,7 +28,7 @@ Actually, there are ways to do this, which we will explore in this chapter. In d
 
 [Figure 6.1 \"Water Molecules\"](/chapters/ch-06-quantities-in-chemical-reactio.md#src-gob-ch06-s01-f01) shows that we need 2 hydrogen atoms and 1 oxygen atom to make 1 water molecule. If we want to make 2 water molecules, we will need 4 hydrogen atoms and 2 oxygen atoms. If we want to make 5 molecules of water, we need 10 hydrogen atoms and 5 oxygen atoms. The ratio of atoms we will need to make any number of water molecules is the same: 2 hydrogen atoms to 1 oxygen atom.
 
-``````````{figure} /images/section_09/0378305b75c1d0b8d44b6ddc94383745.jpg
+``````````{figure} /images/section_09/0378305b75c1d0b8d44b6ddc94383745.avif
 :alt: Chemical illustration: Figure 6.1 Water Molecules
 :name: src-gob-ch06-s01-f01
 
@@ -91,7 +91,7 @@ Solution
 
 Using the relationships in [Table 6.1 \"Molecular Relationships\"](/chapters/ch-06-quantities-in-chemical-reactio.md#src-gob-ch06-s01-t01), we apply the appropriate conversion factor for each element:
 
-``````````{figure} /images/section_09/ecc50a0ade5fffbcd01e3c33ada10a11.jpg
+``````````{figure} /images/section_09/ecc50a0ade5fffbcd01e3c33ada10a11.avif
 :alt: Chemical illustration: Using the relationships in Table 6.1 "Molecular Relationships" , we apply the appropriate conversion factor for each element:
 :name: src-fwk-gob-eq06-001
 
@@ -433,7 +433,7 @@ Our final answer is expressed to four significant figures.
 
 Conversions like this are possible for any substance, as long as the proper atomic mass, formula mass, or molar mass is known (or can be determined) and expressed in grams per mole. [Figure 6.2 \"A Simple Flowchart for Converting between Mass and Moles of a Substance\"](/chapters/ch-06-quantities-in-chemical-reactio.md#src-gob-ch06-s03-f01) is a chart for determining what conversion factor is needed, and [Figure 6.3 \"A Flowchart Illustrating the Steps in Performing a Unit Conversion\"](/chapters/ch-06-quantities-in-chemical-reactio.md#src-gob-ch06-s03-f02) is a flow diagram for the steps needed to perform a conversion.
 
-``````````{figure} /images/section_09/9e62b1f06d79342c219139c91ea771be.jpg
+``````````{figure} /images/section_09/9e62b1f06d79342c219139c91ea771be.avif
 :alt: Chemical illustration: Figure 6.2 A Simple Flowchart for Converting between Mass and Moles of a Substance
 :name: src-gob-ch06-s03-f01
 
@@ -442,7 +442,7 @@ Conversions like this are possible for any substance, as long as the proper atom
 It takes one mathematical step to convert from moles to mass or from mass to moles.
 ``````````
 
-``````````{figure} /images/section_09/c46114303518d788fb616d473bda00cd.jpg
+``````````{figure} /images/section_09/c46114303518d788fb616d473bda00cd.avif
 :alt: Chemical illustration: Figure 6.3 A Flowchart Illustrating the Steps in Performing a Unit Conversion
 :name: src-gob-ch06-s03-f02
 
@@ -797,7 +797,7 @@ To produce 27.6 mol of H<sub>2</sub>O, 13.8 mol of O<sub>2</sub> react.
 
 We have established that a balanced chemical equation is balanced in terms of moles as well as atoms or molecules. We have used balanced equations to set up ratios, now in terms of moles of materials, that we can use as conversion factors to answer stoichiometric questions, such as how many moles of substance A react with so many moles of reactant B. We can extend this technique even further. Recall that we can relate a molar amount to a mass amount using molar mass. We can use that ability to answer stoichiometry questions in terms of the masses of a particular substance, in addition to moles. We do this using the following sequence:
 
-``````````{figure} /images/section_09/ea1d4940033105bd3e47086d18eb745a.jpg
+``````````{figure} /images/section_09/ea1d4940033105bd3e47086d18eb745a.avif
 :alt: Chemical illustration: We have established that a balanced chemical equation is balanced in terms of moles as well as atoms or molecules. We have used balanced equations to set up ratios, now in terms of moles of materials, that we can use as conversion factors to answer stoichiometric questions, such as how many moles of substance A react with so many moles of reactant 
 
 ``````````
@@ -822,7 +822,7 @@ Our final answer is expressed to three significant figures. Thus, in a two-step 
 
 The same two-step problem can also be worked out in a single line, rather than as two separate steps, as follows:
 
-``````````{figure} /images/section_09/78cf0e953e73711b7fd59939a1be3678.jpg
+``````````{figure} /images/section_09/78cf0e953e73711b7fd59939a1be3678.avif
 :alt: Chemical illustration: The same two-step problem can also be worked out in a single line, rather than as two separate steps, as follows:
 :name: src-fwk-gob-eq06-002
 
@@ -840,7 +840,7 @@ Solution
 
 Our strategy will be to convert from moles of HCl to moles of CO<sub>2</sub> and then from moles of CO<sub>2</sub> to grams of CO<sub>2</sub>. We will need the molar mass of CO<sub>2</sub>, which is 44.01 g/mol. Performing these two conversions in a single-line gives 46.0 g of CO<sub>2</sub>:
 
-``````````{figure} /images/section_09/52552f649821569a6d840c0971d2d6a2.jpg
+``````````{figure} /images/section_09/52552f649821569a6d840c0971d2d6a2.avif
 :alt: Chemical illustration: Our strategy will be to convert from moles of HCl to moles of CO 2 and then from moles of CO 2 to grams of CO 2 . We will need the molar mass of CO 2 , which is 44.01 g/mol. Performing these two conversions in a single-line gives 46.0 g of CO 2 :
 :name: src-fwk-gob-eq06-003
 
@@ -858,7 +858,7 @@ The molar ratio between CO<sub>2</sub> and HCl comes from the balanced chemical 
 
 It is a small step from mole-mass calculations to mass-mass calculations[^chem-6]. If we start with a known mass of one substance in a chemical reaction (instead of a known number of moles), we can calculate the corresponding masses of other substances in the reaction. The first step in this case is to convert the known mass into moles, using the substance's molar mass as the conversion factor. Then---and only then---we use the balanced chemical equation to construct a conversion factor to convert that quantity to moles of another substance, which in turn can be converted to a corresponding mass. Sequentially, the process is as follows:
 
-``````````{figure} /images/section_09/6e18718b217129ff847b021c478a2cdc.jpg
+``````````{figure} /images/section_09/6e18718b217129ff847b021c478a2cdc.avif
 :alt: Chemical illustration: It is a small step from mole-mass calculations to mass-mass calculations A stoichiometry calculation converting between the mass of one substance and the mass of a different substance in a chemical reaction. . If we start with a known mass of one substance in a chemical reaction (instead of a known number of moles), we can calculate the correspondi
 
 ``````````
@@ -921,7 +921,7 @@ After a 20-year effort, two research groups announced the complete laboratory sy
 
 Clearly, there is intense interest in increasing the overall efficiency of the taxol synthesis. An improved synthesis not only will be easier but also will produce less waste material, which will allow more people to take advantage of this potentially life-saving drug.
 
-``````````{figure} /images/section_09/b42cb1dfe89bbb1cbd9e78eed6cfdf3f.jpg
+``````````{figure} /images/section_09/b42cb1dfe89bbb1cbd9e78eed6cfdf3f.avif
 :alt: Chemical illustration: Figure 6.4 The Structure of the Cancer Drug Taxol
 :name: src-gob-ch06-s05-f01
 

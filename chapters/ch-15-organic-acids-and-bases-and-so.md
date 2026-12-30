@@ -29,28 +29,28 @@ We introduced the carbonyl group (C=O)---the functional group of aldehydes and k
 
 A carboxylic acid[^chem-1] is an organic compound that has a carboxyl group[^chem-2]. The carboxyl group is a functional group that contains a carbon--oxygen double bond and an OH group also attached to the same carbon atom, but it has characteristic properties of its own. As with aldehydes and ketones, carboxylic acid formulas can be written to show the carbon-to-oxygen double bond explicitly, or the carboxyl group can be written in condensed form on one line. In general, carboxylic acids are represented by the formula RCOOH, where R is a hydrocarbon group.
 
-``````````{figure} /images/section_18/18e9bed0889ba0a247f38f8014c609ba.jpg
+``````````{figure} /images/section_18/18e9bed0889ba0a247f38f8014c609ba.avif
 :alt: Chemical illustration: A carboxylic acid An organic compound that has a carboxyl group. is an organic compound that has a carboxyl group A functional group that contains a carbon–oxygen bond and an OH group also attached to the same carbon atom. . The carboxyl group is a functional group that contains a carbon–oxygen double bond and an OH group also attached to the same 
 
 ``````````
 
 Esters are represented by the formula RCOOR', where R and R' are hydrocarbon groups. The ester[^chem-3], which is an organic compound derived from a carboxylic acid and an alcohol in which the OH of the acid is replaced by an OR group, looks somewhat like an ether and also somewhat like a carboxylic acid. Even so, compounds in this group react *neither* like carboxylic acids nor like ethers; they make up a distinctive family. Unlike ethers, esters have a carbonyl group. Unlike carboxylic acids, esters have no acidic hydrogen atom; they have a hydrocarbon group in its place.
 
-``````````{figure} /images/section_18/1e1a1ee745274c6d2d68c7ac20a76166.jpg
+``````````{figure} /images/section_18/1e1a1ee745274c6d2d68c7ac20a76166.avif
 :alt: Chemical illustration: Esters are represented by the formula RCOOR’, where R and R’ are hydrocarbon groups. The ester An organic compound derived from a carboxylic acid and an alcohol in which the OH of the acid is replaced by an OR group. , which is an organic compound derived from a carboxylic acid and an alcohol in which the OH of the acid is replaced by an OR group, loo
 
 ``````````
 
 An amine[^chem-4] is a compound derived from ammonia (NH<sub>3</sub>); it has one, two, or all three of the hydrogen atoms of NH<sub>3</sub> replaced by an alkyl (or an aryl) group. Like NH<sub>3</sub>, amines are weak bases. The functional group of an amine is a nitrogen atom with a lone pair of electrons and with one, two, or three alkyl or aryl groups attached.
 
-``````````{figure} /images/section_18/a286001933563022095113e5ed7f83a0.jpg
+``````````{figure} /images/section_18/a286001933563022095113e5ed7f83a0.avif
 :alt: Chemical illustration: An amine An organic compound derived from ammonia by the replacement of one, two, or three of the hydrogen atoms by alkyl or aryl groups. is a compound derived from ammonia (NH 3 ); it has one, two, or all three of the hydrogen atoms of NH 3 replaced by an alkyl (or an aryl) group. Like NH 3 , amines are weak bases. The functional group of an amin
 
 ``````````
 
 The amide[^chem-5] functional group has a carbonyl group joined to a nitrogen atom from ammonia or an amine. The properties of the amide functional group differ from those of the simple carbonyl group, NH<sub>3</sub>, and amines.
 
-``````````{figure} /images/section_18/ba9c89c2d3358eb3e595f41540de1e1b.jpg
+``````````{figure} /images/section_18/ba9c89c2d3358eb3e595f41540de1e1b.avif
 :alt: Chemical illustration: The amide An organic compound with a carbonyl group joined to a nitrogen atom from ammonia or an amine. functional group has a carbonyl group joined to a nitrogen atom from ammonia or an amine. The properties of the amide functional group differ from those of the simple carbonyl group, NH 3 , and amines.
 
 ``````````
@@ -78,13 +78,13 @@ Table 15.1 Organic Acids, Bases, and Acid Derivatives
 
 - - carboxylic acid
 
-  - ``````````{figure} /images/section_18/67bbe588a84302f514a2f5e5ed88df39.jpg
+  - ``````````{figure} /images/section_18/67bbe588a84302f514a2f5e5ed88df39.avif
     :alt: Chemical illustration: Table 15.1 Organic Acids, Bases, and Acid Derivatives
     
     
     ``````````
 
-  - ``````````{figure} /images/section_18/9d99bc7b85fc7046eec82c8ce03086eb.jpg
+  - ``````````{figure} /images/section_18/9d99bc7b85fc7046eec82c8ce03086eb.avif
     :alt: Chemical illustration: Table 15.1 Organic Acids, Bases, and Acid Derivatives
     
     
@@ -96,7 +96,7 @@ Table 15.1 Organic Acids, Bases, and Acid Derivatives
 
 - - amine
 
-  - ``````````{figure} /images/section_18/31310f3476f37e026179d109ec047e17.jpg
+  - ``````````{figure} /images/section_18/31310f3476f37e026179d109ec047e17.avif
     :alt: Chemical illustration: Table 15.1 Organic Acids, Bases, and Acid Derivatives
     
     
@@ -110,13 +110,13 @@ Table 15.1 Organic Acids, Bases, and Acid Derivatives
 
 - - amide
 
-  - ``````````{figure} /images/section_18/1f32646ac4568c84e214c5ec01404f19.jpg
+  - ``````````{figure} /images/section_18/1f32646ac4568c84e214c5ec01404f19.avif
     :alt: Chemical illustration: Table 15.1 Organic Acids, Bases, and Acid Derivatives
     
     
     ``````````
 
-  - ``````````{figure} /images/section_18/57d07c472b003362bb4c6a84a36dc959.jpg
+  - ``````````{figure} /images/section_18/57d07c472b003362bb4c6a84a36dc959.avif
     :alt: Chemical illustration: Table 15.1 Organic Acids, Bases, and Acid Derivatives
     
     
@@ -128,13 +128,13 @@ Table 15.1 Organic Acids, Bases, and Acid Derivatives
 
 - - ester
 
-  - ``````````{figure} /images/section_18/ad9e569f534cb5fc015d52c4931522e4.jpg
+  - ``````````{figure} /images/section_18/ad9e569f534cb5fc015d52c4931522e4.avif
     :alt: Chemical illustration: Table 15.1 Organic Acids, Bases, and Acid Derivatives
     
     
     ``````````
 
-  - ``````````{figure} /images/section_18/602d23be738ad503008c8e24f764af05.jpg
+  - ``````````{figure} /images/section_18/602d23be738ad503008c8e24f764af05.avif
     :alt: Chemical illustration: Table 15.1 Organic Acids, Bases, and Acid Derivatives
     
     
@@ -184,19 +184,19 @@ Table 15.1 Organic Acids, Bases, and Acid Derivatives
 
 ### Answers
 
-1.  1.  ``````````{figure} /images/section_18/6d6c9d41fee112242f0f1f64f373bd92.jpg
+1.  1.  ``````````{figure} /images/section_18/6d6c9d41fee112242f0f1f64f373bd92.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_18/c177d59d39eb776860f80faba6772de5.jpg
+    2.  ``````````{figure} /images/section_18/c177d59d39eb776860f80faba6772de5.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_18/4796386907606a68d89cd111336a8cbf.jpg
+    3.  ``````````{figure} /images/section_18/4796386907606a68d89cd111336a8cbf.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
@@ -204,19 +204,19 @@ Table 15.1 Organic Acids, Bases, and Acid Derivatives
 
 2.  
 
-3.  1.  ``````````{figure} /images/section_18/d144310dcd84a993d90d1ec38aeaf6ef.jpg
+3.  1.  ``````````{figure} /images/section_18/d144310dcd84a993d90d1ec38aeaf6ef.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_18/03b5d6293c878f08317d7ce97f1284be.jpg
+    2.  ``````````{figure} /images/section_18/03b5d6293c878f08317d7ce97f1284be.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_18/86ac829885c431af1db5e32e6c60005c.jpg
+    3.  ``````````{figure} /images/section_18/86ac829885c431af1db5e32e6c60005c.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
@@ -251,14 +251,14 @@ Credit: QuadriviumPress; [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/
 
 The simplest carboxylic acid, formic acid (HCOOH), was first obtained by the distillation of ants (Latin *formica*, meaning "ant"). The bites of some ants inject formic acid, and the stings of wasps and bees contain formic acid (as well as other poisonous materials).
 
-``````````{figure} /images/section_18/dbb92513b1349f056e96518380efa612.jpg
+``````````{figure} /images/section_18/dbb92513b1349f056e96518380efa612.avif
 :alt: Chemical illustration: The simplest carboxylic acid, formic acid (HCOOH), was first obtained by the distillation of ants (Latin formica , meaning “ant”). The bites of some ants inject formic acid, and the stings of wasps and bees contain formic acid (as well as other poisonous materials).
 
 ``````````
 
 The next higher homolog is acetic acid, which is made by fermenting cider and honey in the presence of oxygen. This fermentation produces vinegar, a solution containing 4%--10% acetic acid, plus a number of other compounds that add to its flavor. Acetic acid is probably the most familiar weak acid used in educational and industrial chemistry laboratories.
 
-``````````{figure} /images/section_18/a249905a223da4f84c0ca8245eab299c.jpg
+``````````{figure} /images/section_18/a249905a223da4f84c0ca8245eab299c.avif
 :alt: Chemical illustration: The next higher homolog is acetic acid, which is made by fermenting cider and honey in the presence of oxygen. This fermentation produces vinegar, a solution containing 4%–10% acetic acid, plus a number of other compounds that add to its flavor. Acetic acid is probably the most familiar weak acid used in educational and industrial chemistry laborat
 
 ``````````
@@ -271,7 +271,7 @@ Pure acetic acid solidifies at 16.6°C, only slightly below normal room temperat
 
 The third homolog, propionic acid (CH<sub>3</sub>CH<sub>2</sub>COOH), is seldom encountered in everyday life. The fourth homolog, butyric acid (CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>COOH), is one of the most foul-smelling substances imaginable. It is found in rancid butter and is one of the ingredients of body odor. By recognizing extremely small amounts of this and other chemicals, bloodhounds are able to track fugitives. Models of the first four carboxylic acids are shown in [Figure 15.2 \"Ball-and-Stick Models of Carboxylic Acids\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15-s02-f02).
 
-``````````{figure} /images/section_18/47d2497ab97ac7df53fa47c76c18e187.jpg
+``````````{figure} /images/section_18/47d2497ab97ac7df53fa47c76c18e187.avif
 :alt: Chemical illustration: Figure 15.2 Ball-and-Stick Models of Carboxylic Acids
 :name: src-gob-ch15-s02-f02
 
@@ -282,14 +282,14 @@ Carboxylic acids feature a carbon atom doubly bonded to an oxygen atom and also 
 
 The acid with the carboxyl group attached directly to a benzene ring is called benzoic acid (C<sub>6</sub>H<sub>5</sub>COOH).
 
-``````````{figure} /images/section_18/dd559a06f48205ee5ed58e4e851744ba.jpg
+``````````{figure} /images/section_18/dd559a06f48205ee5ed58e4e851744ba.avif
 :alt: Chemical illustration: The acid with the carboxyl group attached directly to a benzene ring is called benzoic acid (C 6 H 5 COOH).
 
 ``````````
 
 The common names of carboxylic acids use Greek letters (α, β, γ, δ, and so forth), not numbers, to designate the position of substituent groups in acids. These letters refer to the position of the carbon atom in relation to the carboxyl carbon atom.
 
-``````````{figure} /images/section_18/d11f1bc6520e06f895ac69fb36e3d7e9.jpg
+``````````{figure} /images/section_18/d11f1bc6520e06f895ac69fb36e3d7e9.avif
 :alt: Chemical illustration: The common names of carboxylic acids use Greek letters (α, β, γ, δ, and so forth), not numbers, to designate the position of substituent groups in acids. These letters refer to the position of the carbon atom in relation to the carboxyl carbon atom.
 
 ``````````
@@ -308,7 +308,7 @@ Give the common and IUPAC names for each compound.
 
 1.  ClCH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>COOH
 
-2.  ``````````{figure} /images/section_18/ac708fffc11d9ad6b882ae8dc119fea7.jpg
+2.  ``````````{figure} /images/section_18/ac708fffc11d9ad6b882ae8dc119fea7.avif
     :alt: Chemical illustration: Give the common and IUPAC names for each compound.
     
     
@@ -318,7 +318,7 @@ Solution
 
 1.  The LCC contains four carbon atoms; the compound is therefore named as a substituted butyric (or butanoic) acid.
 
-    ``````````{figure} /images/section_18/faa57407201c56bfd9c860ea5306c243.jpg
+    ``````````{figure} /images/section_18/faa57407201c56bfd9c860ea5306c243.avif
     :alt: Chemical illustration: The LCC contains four carbon atoms; the compound is therefore named as a substituted butyric (or butanoic) acid.
     
     
@@ -328,7 +328,7 @@ Solution
 
 2.  The LCC contains four carbon atoms; the compound is therefore named as a substituted butyric (or butanoic) acid.
 
-``````````{figure} /images/section_18/cc7d2c3483e4fb70335d348d60dc44b6.jpg
+``````````{figure} /images/section_18/cc7d2c3483e4fb70335d348d60dc44b6.avif
 :alt: Chemical illustration: The chlorine atom is attached to the γ-carbon in the common system or C4 in the IUPAC system. The compound is γ-chlorobutyric acid or 2-bromobutanoic acid.
 
 ``````````
@@ -407,19 +407,19 @@ Propionic acid has three carbon atoms: C--C--COOH. Attach a chlorine (Cl) atom t
 
 1.  1.  CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>COOH
 
-    2.  ``````````{figure} /images/section_18/548782aa54e0bd2f9daaa47abafcceea.jpg
+    2.  ``````````{figure} /images/section_18/548782aa54e0bd2f9daaa47abafcceea.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_18/e2c341256f71793130039fb01c3dc14a.jpg
+    3.  ``````````{figure} /images/section_18/e2c341256f71793130039fb01c3dc14a.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
         ``````````
 
-    4.  ``````````{figure} /images/section_18/745e409ee1db2bc7119617578dcc17a8.jpg
+    4.  ``````````{figure} /images/section_18/745e409ee1db2bc7119617578dcc17a8.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
@@ -443,7 +443,7 @@ Propionic acid has three carbon atoms: C--C--COOH. Attach a chlorine (Cl) atom t
 
 As we noted in [Chapter 14 \"Organic Compounds of Oxygen\"](/chapters/ch-14-organic-compounds-of-oxygen.md#src-gob-ch14), the oxidation of aldehydes or primary alcohols forms carboxylic acids:
 
-``````````{figure} /images/section_18/d38cef8eda1cbfff2ee8880bc97bb30a.jpg
+``````````{figure} /images/section_18/d38cef8eda1cbfff2ee8880bc97bb30a.avif
 :alt: Chemical illustration: As we noted in Chapter 14 "Organic Compounds of Oxygen" , the oxidation of aldehydes or primary alcohols forms carboxylic acids:
 :name: src-fwk-gob-eq15-001
 
@@ -451,7 +451,7 @@ As we noted in [Chapter 14 \"Organic Compounds of Oxygen\"](/chapters/ch-14-orga
 
 In the presence of an oxidizing agent, ethanol is oxidized to acetaldehyde, which is then oxidized to acetic acid.
 
-``````````{figure} /images/section_18/ccbd1a0241fd00273c3bf1b62c343eb9.jpg
+``````````{figure} /images/section_18/ccbd1a0241fd00273c3bf1b62c343eb9.avif
 :alt: Chemical illustration: In the presence of an oxidizing agent, ethanol is oxidized to acetaldehyde, which is then oxidized to acetic acid.
 :name: src-fwk-gob-eq15-002
 
@@ -477,7 +477,7 @@ Acetic acid can be further oxidized to carbon dioxide and water.
 1.  1.  CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>OH
     2.  CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CHO
 
-2.  ``````````{figure} /images/section_18/3e09a6a8ca0cd3355d4f05d44a040a93.jpg
+2.  ``````````{figure} /images/section_18/3e09a6a8ca0cd3355d4f05d44a040a93.avif
     :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
     
     
@@ -521,7 +521,7 @@ Carboxylic acids exhibit strong hydrogen bonding between molecules. They therefo
 
 The carboxyl group readily engages in hydrogen bonding with water molecules ([Figure 15.3 \"Hydrogen Bonding between an Acetic Acid Molecule and Water Molecules\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15-s04-f01)). The acids with one to four carbon atoms are completely miscible with water. Solubility decreases as the carbon chain length increases because dipole forces become less important and dispersion forces become more predominant. Hexanoic acid \[CH<sub>3</sub>(CH<sub>2</sub>)<sub>4</sub>COOH\] is barely soluble in water (about 1.0 g/100 g of water). Palmitic acid \[CH<sub>3</sub>(CH<sub>2</sub>)<sub>14</sub>COOH\], with its large nonpolar hydrocarbon component, is essentially insoluble in water. The carboxylic acids generally are soluble in such organic solvents as ethanol, toluene, and diethyl ether.
 
-``````````{figure} /images/section_18/ea3241fbff426648d70eefe6d312a35d.jpg
+``````````{figure} /images/section_18/ea3241fbff426648d70eefe6d312a35d.avif
 :alt: Chemical illustration: Figure 15.3 Hydrogen Bonding between an Acetic Acid Molecule and Water Molecules
 :name: src-gob-ch15-s04-f01
 
@@ -650,7 +650,7 @@ In these reactions, the carboxylic acids act like inorganic acids: they neutrali
 
 Carboxylic acid salts are named in the same manner as inorganic salts: the name of the cation is followed by the name of the organic anion. The name of the anion is obtained by dropping the -*ic* ending of the acid name and replacing it with the suffix -*ate*. This rule applies whether we are using common names or International Union of Pure and Applied Chemistry (IUPAC) names:
 
-``````````{figure} /images/section_18/828706ddcf01975c52521ca58e9d1315.jpg
+``````````{figure} /images/section_18/828706ddcf01975c52521ca58e9d1315.avif
 :alt: Chemical illustration: Carboxylic acid salts are named in the same manner as inorganic salts: the name of the cation is followed by the name of the organic anion. The name of the anion is obtained by dropping the - ic ending of the acid name and replacing it with the suffix - ate . This rule applies whether we are using common names or International Union of Pure and App
 
 ``````````
@@ -659,7 +659,7 @@ Carboxylic acid salts are named in the same manner as inorganic salts: the name 
 
 The salts of long-chain carboxylic acids are called soaps. We discuss the chemistry of soaps further in [Chapter 17 \"Lipids\"](/chapters/ch-17-lipids.md#src-gob-ch17), [Section 17.2 \"Fats and Oils\"](/chapters/ch-17-lipids.md#src-gob-ch17-s02).
 
-``````````{figure} /images/section_18/69d5fa45b0586b3176a8740f67ef9ea3.jpg
+``````````{figure} /images/section_18/69d5fa45b0586b3176a8740f67ef9ea3.avif
 :alt: Chemical illustration: The salts of long-chain carboxylic acids are called soaps. We discuss the chemistry of soaps further in Chapter 17 "Lipids" , Section 17.2 "Fats and Oils" .
 
 ``````````
@@ -722,7 +722,7 @@ Write an equation for the reaction of benzoic acid with each compound.
 
 Some organic salts are used as preservatives in food products. They prevent spoilage by inhibiting the growth of bacteria and fungi. Calcium and sodium propionate, for example, are added to processed cheese and bakery goods; sodium benzoate is added to cider, jellies, pickles, and syrups; and sodium sorbate and potassium sorbate are added to fruit juices, sauerkraut, soft drinks, and wine. Look for them on ingredient labels the next time you shop for groceries.
 
-``````````{figure} /images/section_18/cbac8bd93df2c08c1bfef6ca665bcd8e.jpg
+``````````{figure} /images/section_18/cbac8bd93df2c08c1bfef6ca665bcd8e.avif
 :alt: Chemical illustration: Some organic salts are used as preservatives in food products. They prevent spoilage by inhibiting the growth of bacteria and fungi. Calcium and sodium propionate, for example, are added to processed cheese and bakery goods; sodium benzoate is added to cider, jellies, pickles, and syrups; and sodium sorbate and potassium sorbate are added to fruit 
 
 ``````````
@@ -811,7 +811,7 @@ Some organic salts are used as preservatives in food products. They prevent spoi
 
 Esters have the general formula RCOOR′, where R may be a hydrogen atom, an alkyl group, or an aryl group, and R′ may be an alkyl group or an aryl group but *not* a hydrogen atom. (If it were a hydrogen atom, the compound would be a carboxylic acid.) [Figure 15.4 \"The Structure of Esters\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15-s06-f01) shows models for two common esters.
 
-``````````{figure} /images/section_18/265dedfb41458d0e46bba798c2719478.jpg
+``````````{figure} /images/section_18/265dedfb41458d0e46bba798c2719478.avif
 :alt: Chemical illustration: Figure 15.4 The Structure of Esters
 :name: src-gob-ch15-s06-f01
 
@@ -863,7 +863,7 @@ Table 15.3 Nomenclature of Esters
   - isopropyl butyrate
   - isopropyl butanoate
 
-- - ``````````{figure} /images/section_18/dc81dd9bb68c912d9e411e2e045ec192.jpg
+- - ``````````{figure} /images/section_18/dc81dd9bb68c912d9e411e2e045ec192.avif
     :alt: Chemical illustration: Table 15.3 Nomenclature of Esters
     
     
@@ -879,13 +879,13 @@ Table 15.3 Nomenclature of Esters
 
 Give the common and IUPAC names for each compound.
 
-1.  ``````````{figure} /images/section_18/3a665a35aba30e874589d5b7ff157cb5.jpg
+1.  ``````````{figure} /images/section_18/3a665a35aba30e874589d5b7ff157cb5.avif
     :alt: Chemical illustration: Give the common and IUPAC names for each compound.
     
     
     ``````````
 
-2.  ``````````{figure} /images/section_18/19b77d2374835242deaf04d4e5b2bf65.jpg
+2.  ``````````{figure} /images/section_18/19b77d2374835242deaf04d4e5b2bf65.avif
     :alt: Chemical illustration: Give the common and IUPAC names for each compound.
     
     
@@ -895,7 +895,7 @@ Solution
 
 1.  The alkyl group attached directly to the oxygen atom is a butyl group (in green).
 
-    ``````````{figure} /images/section_18/eda3076654e99ce8f8bb2642a6d64a0e.jpg
+    ``````````{figure} /images/section_18/eda3076654e99ce8f8bb2642a6d64a0e.avif
     :alt: Chemical illustration: The alkyl group attached directly to the oxygen atom is a butyl group (in green).
     
     
@@ -905,7 +905,7 @@ Solution
 
 2.  An alkyl group (in green) is attached directly to the oxygen atom by its middle carbon atom; it is an isopropyl group. The part derived from the acid (that is, the benzene ring and the carbonyl group, in red) is benzoate. The ester is therefore isopropyl benzoate (both the common name and the IUPAC name).
 
-    ``````````{figure} /images/section_18/5e56a32448aa3da2a3a50780e47f4962.jpg
+    ``````````{figure} /images/section_18/5e56a32448aa3da2a3a50780e47f4962.avif
     :alt: Chemical illustration: An alkyl group (in green) is attached directly to the oxygen atom by its middle carbon atom; it is an isopropyl group. The part derived from the acid (that is, the benzene ring and the carbonyl group, in red) is benzoate. The ester is therefore isopropyl benzoate (both the common name and the IUPAC name).
     
     
@@ -917,7 +917,7 @@ Give the common and IUPAC names for each compound.
 
 1.   
 
-    ``````````{figure} /images/section_18/23f10e0c3c38f72d052533ac920ce963.jpg
+    ``````````{figure} /images/section_18/23f10e0c3c38f72d052533ac920ce963.avif
     :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
     
     
@@ -925,7 +925,7 @@ Give the common and IUPAC names for each compound.
 
 2.   
 
-    ``````````{figure} /images/section_18/8bcd08dec61ff8674259b80822743ece.jpg
+    ``````````{figure} /images/section_18/8bcd08dec61ff8674259b80822743ece.avif
     :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
     
     
@@ -939,14 +939,14 @@ Solution
 
 Start with the portion from the acid. Draw the pentanoate (five carbon atoms) group first, keeping in mind that the last carbon atom is a part of the carboxyl group.
 
-``````````{figure} /images/section_18/43d1ecff4aeda5cdeb65fa5b5b722f47.jpg
+``````````{figure} /images/section_18/43d1ecff4aeda5cdeb65fa5b5b722f47.avif
 :alt: Chemical illustration: Start with the portion from the acid. Draw the pentanoate (five carbon atoms) group first, keeping in mind that the last carbon atom is a part of the carboxyl group.
 
 ``````````
 
 Then attach the ethyl group to the bond that ordinarily holds the hydrogen atom in the carboxyl group.
 
-``````````{figure} /images/section_18/395a74036dde6e519cad147bd2409d08.jpg
+``````````{figure} /images/section_18/395a74036dde6e519cad147bd2409d08.avif
 :alt: Chemical illustration: Then attach the ethyl group to the bond that ordinarily holds the hydrogen atom in the carboxyl group.
 
 ``````````
@@ -991,13 +991,13 @@ Then attach the ethyl group to the bond that ordinarily holds the hydrogen atom 
 
 3.  Name each compound with both the common name and the IUPAC name.
 
-    1.  ``````````{figure} /images/section_18/78c08ed47143a8ea14d2b3285b7ebd17.jpg
+    1.  ``````````{figure} /images/section_18/78c08ed47143a8ea14d2b3285b7ebd17.avif
         :alt: Chemical illustration: Name each compound with both the common name and the IUPAC name.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_18/1e02584893ad7920deb19eefb9ffbf85.jpg
+    2.  ``````````{figure} /images/section_18/1e02584893ad7920deb19eefb9ffbf85.avif
         :alt: Chemical illustration: Name each compound with both the common name and the IUPAC name.
         
         
@@ -1005,13 +1005,13 @@ Then attach the ethyl group to the bond that ordinarily holds the hydrogen atom 
 
 4.  Name each compound with both the common name and the IUPAC name.
 
-    1.  ``````````{figure} /images/section_18/6afb53cab158722d3934e6abeca6cef0.jpg
+    1.  ``````````{figure} /images/section_18/6afb53cab158722d3934e6abeca6cef0.avif
         :alt: Chemical illustration: Name each compound with both the common name and the IUPAC name.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_18/122ca19635360ffb8eda89454cbfd435.jpg
+    2.  ``````````{figure} /images/section_18/122ca19635360ffb8eda89454cbfd435.avif
         :alt: Chemical illustration: Name each compound with both the common name and the IUPAC name.
         
         
@@ -1019,25 +1019,25 @@ Then attach the ethyl group to the bond that ordinarily holds the hydrogen atom 
 
 ### Answers
 
-1.  1.  ``````````{figure} /images/section_18/71e0c3e032ce1a0492ccf881508452d0.jpg
+1.  1.  ``````````{figure} /images/section_18/71e0c3e032ce1a0492ccf881508452d0.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_18/8316d5c78d61e0c76b6a811a342441a6.jpg
+    2.  ``````````{figure} /images/section_18/8316d5c78d61e0c76b6a811a342441a6.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_18/9e323e2305b36260bc00724f4f1ab99e.jpg
+    3.  ``````````{figure} /images/section_18/9e323e2305b36260bc00724f4f1ab99e.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
         ``````````
 
-    4.  ``````````{figure} /images/section_18/2b00d71e99a0422a82d761afe07cdb46.jpg
+    4.  ``````````{figure} /images/section_18/2b00d71e99a0422a82d761afe07cdb46.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
@@ -1192,7 +1192,7 @@ Table 15.4 Physical Properties of Some Esters
 
 Some esters can be prepared by esterification[^chem-6], a reaction in which a carboxylic acid and an alcohol, heated in the presence of a mineral acid catalyst, form an ester and water:
 
-``````````{figure} /images/section_18/0349eb85db710b927a53b2862148f4d7.jpg
+``````````{figure} /images/section_18/0349eb85db710b927a53b2862148f4d7.avif
 :alt: Chemical illustration: Some esters can be prepared by esterification The formation of an ester from a carboxylic acid and an alcohol. , a reaction in which a carboxylic acid and an alcohol, heated in the presence of a mineral acid catalyst, form an ester and water:
 :name: src-fwk-gob-eq15-003
 
@@ -1200,7 +1200,7 @@ Some esters can be prepared by esterification[^chem-6], a reaction in which a ca
 
 The reaction is reversible. As a specific example of an esterification reaction, butyl acetate can be made from acetic acid and 1-butanol.
 
-``````````{figure} /images/section_18/894ff755fad4801d9a41cea4578958d9.jpg
+``````````{figure} /images/section_18/894ff755fad4801d9a41cea4578958d9.avif
 :alt: Chemical illustration: The reaction is reversible. As a specific example of an esterification reaction, butyl acetate can be made from acetic acid and 1-butanol.
 :name: src-fwk-gob-eq15-004
 
@@ -1212,7 +1212,7 @@ A commercially important esterification reaction is condensation polymerization,
 
 The most important polyester, polyethylene terephthalate (PET), is made from terephthalic acid and ethylene glycol monomers:
 
-``````````{figure} /images/section_18/50055548001cd5ef95a7a9bbdfb0e274.jpg
+``````````{figure} /images/section_18/50055548001cd5ef95a7a9bbdfb0e274.avif
 :alt: Chemical illustration: The most important polyester, polyethylene terephthalate (PET), is made from terephthalic acid and ethylene glycol monomers:
 :name: src-fwk-gob-eq15-005
 
@@ -1254,13 +1254,13 @@ Polyester molecules make excellent fibers and are used in many fabrics. A knitte
 
 ### Answer
 
-1.  1.  ``````````{figure} /images/section_18/86e0be0809a99e5a69c163a26eb86bca.jpg
+1.  1.  ``````````{figure} /images/section_18/86e0be0809a99e5a69c163a26eb86bca.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_18/a6860c182a9c3f3509fc2de8e62f7e50.jpg
+    2.  ``````````{figure} /images/section_18/a6860c182a9c3f3509fc2de8e62f7e50.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
@@ -1282,7 +1282,7 @@ Esters are neutral compounds, unlike the acids from which they are formed. In ty
 
 Acidic hydrolysis is simply the reverse of esterification. The ester is heated with a large excess of water containing a strong-acid catalyst. Like esterification, the reaction is reversible and does not go to completion.
 
-``````````{figure} /images/section_18/dc85ab90b50913335e6b9e430a4eb4ed.jpg
+``````````{figure} /images/section_18/dc85ab90b50913335e6b9e430a4eb4ed.avif
 :alt: Chemical illustration: Acidic hydrolysis is simply the reverse of esterification. The ester is heated with a large excess of water containing a strong-acid catalyst. Like esterification, the reaction is reversible and does not go to completion.
 :name: src-fwk-gob-eq15-006
 
@@ -1290,7 +1290,7 @@ Acidic hydrolysis is simply the reverse of esterification. The ester is heated w
 
 As a specific example, butyl acetate and water react to form acetic acid and 1-butanol. The reaction is reversible and does not go to completion.
 
-``````````{figure} /images/section_18/2cddddbb1bb251dca4ea54090c82358f.jpg
+``````````{figure} /images/section_18/2cddddbb1bb251dca4ea54090c82358f.avif
 :alt: Chemical illustration: As a specific example, butyl acetate and water react to form acetic acid and 1-butanol. The reaction is reversible and does not go to completion.
 :name: src-fwk-gob-eq15-007
 
@@ -1304,7 +1304,7 @@ Solution
 
 Remember that in acidic hydrolysis, water (HOH) splits the ester bond. The H of HOH joins to the oxygen atom in the OR part of the original ester, and the OH of HOH joins to the carbonyl carbon atom:
 
-``````````{figure} /images/section_18/261ab4dc086a98b32df3ccc529ed8238.jpg
+``````````{figure} /images/section_18/261ab4dc086a98b32df3ccc529ed8238.avif
 :alt: Chemical illustration: Remember that in acidic hydrolysis, water (HOH) splits the ester bond. The H of HOH joins to the oxygen atom in the OR part of the original ester, and the OH of HOH joins to the carbonyl carbon atom:
 :name: src-fwk-gob-eq15-008
 
@@ -1318,7 +1318,7 @@ The products are butyric acid (butanoic acid) and ethanol.
 
 When a base (such as sodium hydroxide \[NaOH\] or potassium hydroxide \[KOH\]) is used to hydrolyze an ester, the products are a carboxylate salt and an alcohol. Because soaps are prepared by the alkaline hydrolysis of fats and oils, alkaline hydrolysis of esters is called saponification[^chem-8] (Latin *sapon*, meaning "soap," and *facere*, meaning "to make"). In a saponification reaction, the base is a reactant, not simply a catalyst. The reaction goes to completion:
 
-``````````{figure} /images/section_18/d4bf191aeaa127a19eea20a6b4392933.jpg
+``````````{figure} /images/section_18/d4bf191aeaa127a19eea20a6b4392933.avif
 :alt: Chemical illustration: When a base (such as sodium hydroxide [NaOH] or potassium hydroxide [KOH]) is used to hydrolyze an ester, the products are a carboxylate salt and an alcohol. Because soaps are prepared by the alkaline hydrolysis of fats and oils, alkaline hydrolysis of esters is called saponification The hydrolysis of fats and oils in the presence of a base to make
 :name: src-fwk-gob-eq15-009
 
@@ -1326,7 +1326,7 @@ When a base (such as sodium hydroxide \[NaOH\] or potassium hydroxide \[KOH\]) i
 
 As a specific example, ethyl acetate and NaOH react to form sodium acetate and ethanol:
 
-``````````{figure} /images/section_18/3558ce090050f6ffede8cd4f3342ac95.jpg
+``````````{figure} /images/section_18/3558ce090050f6ffede8cd4f3342ac95.avif
 :alt: Chemical illustration: As a specific example, ethyl acetate and NaOH react to form sodium acetate and ethanol:
 :name: src-fwk-gob-eq15-010
 
@@ -1340,7 +1340,7 @@ Solution
 
 In basic hydrolysis, the molecule of the base splits the ester linkage. The acid portion of the ester ends up as the *salt* of the acid (in this case, the potassium salt). The alcohol portion of the ester ends up as the free alcohol.
 
-``````````{figure} /images/section_18/3229ea40de785602b978f1b4115abb7c.jpg
+``````````{figure} /images/section_18/3229ea40de785602b978f1b4115abb7c.avif
 :alt: Chemical illustration: In basic hydrolysis, the molecule of the base splits the ester linkage. The acid portion of the ester ends up as the salt of the acid (in this case, the potassium salt). The alcohol portion of the ester ends up as the free alcohol.
 :name: src-fwk-gob-eq15-011
 
@@ -1382,13 +1382,13 @@ In basic hydrolysis, the molecule of the base splits the ester linkage. The acid
 
 3.  Complete each equation.
 
-    1.  ``````````{figure} /images/section_18/5cc2f8972400f1d73c301f41f8802071.jpg
+    1.  ``````````{figure} /images/section_18/5cc2f8972400f1d73c301f41f8802071.avif
         :alt: Chemical illustration: Complete each equation.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_18/84cf08b7c5b84eabb409596b933ffb79.jpg
+    2.  ``````````{figure} /images/section_18/84cf08b7c5b84eabb409596b933ffb79.avif
         :alt: Chemical illustration: Complete each equation.
         
         
@@ -1423,14 +1423,14 @@ In basic hydrolysis, the molecule of the base splits the ester linkage. The acid
 
 Just as carboxylic acids do, inorganic acids such as nitric acid (HNO<sub>3</sub>), sulfuric acid (H<sub>2</sub>SO<sub>4</sub>), and phosphoric acid (H<sub>3</sub>PO<sub>4</sub>) also form esters. The esters of phosphoric acid are especially important in biochemistry. A phosphoric acid molecule can form a monoalkyl, a dialkyl, or a trialkyl ester by reaction with one, two, or three molecules of an alcohol.
 
-``````````{figure} /images/section_18/3cfccf769579de43236f74e8d70fb978.jpg
+``````````{figure} /images/section_18/3cfccf769579de43236f74e8d70fb978.avif
 :alt: Chemical illustration: Just as carboxylic acids do, inorganic acids such as nitric acid (HNO 3 ), sulfuric acid (H 2 SO 4 ), and phosphoric acid (H 3 PO 4 ) also form esters. The esters of phosphoric acid are especially important in biochemistry. A phosphoric acid molecule can form a monoalkyl, a dialkyl, or a trialkyl ester by reaction with one, two, or three molecules 
 
 ``````````
 
 Esters of pyrophosphoric acid and triphosphoric acid are also important in biochemistry.
 
-``````````{figure} /images/section_18/decfc0a7b6e52e2b0572512036d0b010.jpg
+``````````{figure} /images/section_18/decfc0a7b6e52e2b0572512036d0b010.avif
 :alt: Chemical illustration: Esters of pyrophosphoric acid and triphosphoric acid are also important in biochemistry.
 
 ``````````
@@ -1441,7 +1441,7 @@ Esters of these acids are present in every plant and animal cell. They are bioch
 
 The explosive nitroglycerin (glyceryl trinitrate) is an ester formed from glycerol and nitric acid. It is used in medicine to relieve chest pain in heart disease.
 
-``````````{figure} /images/section_18/6de233d9e5a3bd8d5a3d6b048fe409bf.jpg
+``````````{figure} /images/section_18/6de233d9e5a3bd8d5a3d6b048fe409bf.avif
 :alt: Chemical illustration: The explosive nitroglycerin (glyceryl trinitrate) is an ester formed from glycerol and nitric acid. It is used in medicine to relieve chest pain in heart disease.
 :name: src-fwk-gob-eq15-012
 
@@ -1474,19 +1474,19 @@ The explosive nitroglycerin (glyceryl trinitrate) is an ester formed from glycer
 
 2.  Name each compound.
 
-    1.  ``````````{figure} /images/section_18/8f42e2480165047bc770f077a27e00de.jpg
+    1.  ``````````{figure} /images/section_18/8f42e2480165047bc770f077a27e00de.avif
         :alt: Chemical illustration: Name each compound.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_18/71fd1300e1e4879d02e74f50b320d5a7.jpg
+    2.  ``````````{figure} /images/section_18/71fd1300e1e4879d02e74f50b320d5a7.avif
         :alt: Chemical illustration: Name each compound.
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_18/3571b9501086bf1a4543b7107aa23fc2.jpg
+    3.  ``````````{figure} /images/section_18/3571b9501086bf1a4543b7107aa23fc2.avif
         :alt: Chemical illustration: Name each compound.
         
         
@@ -1494,19 +1494,19 @@ The explosive nitroglycerin (glyceryl trinitrate) is an ester formed from glycer
 
 ### Answer
 
-1.  1.  ``````````{figure} /images/section_18/0f8343077d449118a179e7e52b18ec83.jpg
+1.  1.  ``````````{figure} /images/section_18/0f8343077d449118a179e7e52b18ec83.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_18/9454f92bf736848a4de50bc5dadee26a.jpg
+    2.  ``````````{figure} /images/section_18/9454f92bf736848a4de50bc5dadee26a.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_18/82512faf03c5d7f6d3bdacc4cc8b0946.jpg
+    3.  ``````````{figure} /images/section_18/82512faf03c5d7f6d3bdacc4cc8b0946.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
@@ -1529,7 +1529,7 @@ The explosive nitroglycerin (glyceryl trinitrate) is an ester formed from glycer
 
 Amines are classified according to the number of carbon atoms bonded directly to the nitrogen atom. A primary (1°) amine[^chem-9] has one alkyl (or aryl) group on the nitrogen atom, a secondary (2°) amine[^chem-10] has two, and a tertiary (3°) amine[^chem-11] has three ([Figure 15.5 \"The Structure of Amines Compared to Water, an Alcohol, and an Ether\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15-s11-f01)).
 
-``````````{figure} /images/section_18/245aea7e0b1f84ee2a43f93234b854a8.jpg
+``````````{figure} /images/section_18/245aea7e0b1f84ee2a43f93234b854a8.avif
 :alt: Chemical illustration: Figure 15.5 The Structure of Amines Compared to Water, an Alcohol, and an Ether
 :name: src-gob-ch15-s11-f01
 
@@ -1540,7 +1540,7 @@ Amines are classified according to the number of carbon atoms bonded directly to
 
 To classify alcohols, we look at the number of carbon atoms bonded to the *carbon atom* bearing the OH group, not the oxygen atom itself. Thus, although isopropylamine looks similar to isopropyl alcohol, the former is a *primary* amine, while the latter is a *secondary* alcohol.
 
-``````````{figure} /images/section_18/ab9e060b9fda0b849db7b603b5b0449c.jpg
+``````````{figure} /images/section_18/ab9e060b9fda0b849db7b603b5b0449c.avif
 :alt: Chemical illustration: To classify alcohols, we look at the number of carbon atoms bonded to the carbon atom bearing the OH group, not the oxygen atom itself. Thus, although isopropylamine looks similar to isopropyl alcohol, the former is a primary amine, while the latter is a secondary alcohol.
 
 ``````````
@@ -1555,7 +1555,7 @@ Name and classify each compound.
 
 1.  CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>
 
-2.  ``````````{figure} /images/section_18/600e7452343b208105151dc0ef7ad57f.jpg
+2.  ``````````{figure} /images/section_18/600e7452343b208105151dc0ef7ad57f.avif
     :alt: Chemical illustration: Name and classify each compound.
     
     
@@ -1578,7 +1578,7 @@ Name and classify each compound.
 
 1.   
 
-    ``````````{figure} /images/section_18/d620e09f50bd07de664c468e671cce0d.jpg
+    ``````````{figure} /images/section_18/d620e09f50bd07de664c468e671cce0d.avif
     :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
     
     
@@ -1586,7 +1586,7 @@ Name and classify each compound.
 
 2.   
 
-    ``````````{figure} /images/section_18/f60e96c6b11b5ec7b683802514ab2fe9.jpg
+    ``````````{figure} /images/section_18/f60e96c6b11b5ec7b683802514ab2fe9.avif
     :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
     
     
@@ -1607,7 +1607,7 @@ Solution
 
 1.  The name indicates that there are an isopropyl group (in red) and two methyl groups (in green) attached to the nitrogen atom; the amine is tertiary.
 
-    ``````````{figure} /images/section_18/6dec09ee99bca8f83fff3f5e5e28171a.jpg
+    ``````````{figure} /images/section_18/6dec09ee99bca8f83fff3f5e5e28171a.avif
     :alt: Chemical illustration: The name indicates that there are an isopropyl group (in red) and two methyl groups (in green) attached to the nitrogen atom; the amine is tertiary.
     
     
@@ -1627,7 +1627,7 @@ Draw the structure for each compound and classify.
 
 The primary amine in which the nitrogen atom is attached directly to a benzene ring has a special name---aniline. Aryl amines are named as derivatives of aniline.
 
-``````````{figure} /images/section_18/7543a26a9fae3b3b2bce902a0f962f14.jpg
+``````````{figure} /images/section_18/7543a26a9fae3b3b2bce902a0f962f14.avif
 :alt: Chemical illustration: The primary amine in which the nitrogen atom is attached directly to a benzene ring has a special name—aniline. Aryl amines are named as derivatives of aniline.
 
 ``````````
@@ -1636,7 +1636,7 @@ The primary amine in which the nitrogen atom is attached directly to a benzene r
 
 Name this compound.
 
-``````````{figure} /images/section_18/a118a7bd3a1b8ae232df648dc236397c.jpg
+``````````{figure} /images/section_18/a118a7bd3a1b8ae232df648dc236397c.avif
 :alt: Chemical illustration: Name this compound.
 
 ``````````
@@ -1649,7 +1649,7 @@ The benzene ring with an amino (NH<sub>2</sub>) group is aniline. The compound i
 
 1.  Name this compound.
 
-    ``````````{figure} /images/section_18/b4c15de653eae373661a59bef6a01c8c.jpg
+    ``````````{figure} /images/section_18/b4c15de653eae373661a59bef6a01c8c.avif
     :alt: Chemical illustration: Name this compound.
     
     
@@ -1663,7 +1663,7 @@ Solution
 
 The compound is a derivative of aniline. It is a primary amine having an ethyl group located *para* to the amino (NH<sub>2</sub>) group.
 
-``````````{figure} /images/section_18/93898be10b69dce79b01aed1cbe65800.jpg
+``````````{figure} /images/section_18/93898be10b69dce79b01aed1cbe65800.avif
 :alt: Chemical illustration: The compound is a derivative of aniline. It is a primary amine having an ethyl group located para to the amino (NH 2 ) group.
 
 ``````````
@@ -1680,7 +1680,7 @@ Solution
 
 Always start with the parent compound: draw the pentane chain. Then attach a methyl group at the third carbon atom and an amino group at the second carbon atom.
 
-``````````{figure} /images/section_18/2c889c1dfb57f9d9643618254c2f6cbb.jpg
+``````````{figure} /images/section_18/2c889c1dfb57f9d9643618254c2f6cbb.avif
 :alt: Chemical illustration: Always start with the parent compound: draw the pentane chain. Then attach a methyl group at the third carbon atom and an amino group at the second carbon atom.
 
 ``````````
@@ -1739,7 +1739,7 @@ Name each ion.
 
 - The amine functional group is as follows:
 
-  ``````````{figure} /images/section_18/e7cff0971efd33833b3994865b6c308b.jpg
+  ``````````{figure} /images/section_18/e7cff0971efd33833b3994865b6c308b.avif
   :alt: Chemical illustration: The amine functional group is as follows:
   
   
@@ -1779,13 +1779,13 @@ Name each ion.
 
     1.  CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>
 
-    2.  ``````````{figure} /images/section_18/52f3596a59cdc630c25ec5d8c7dc144c.jpg
+    2.  ``````````{figure} /images/section_18/52f3596a59cdc630c25ec5d8c7dc144c.avif
         :alt: Chemical illustration: Name each compound.
         
         
         ``````````
 
-    3.  ``````````{figure} /images/section_18/3e4ff4617f68050c0928bd7430d6d025.jpg
+    3.  ``````````{figure} /images/section_18/3e4ff4617f68050c0928bd7430d6d025.avif
         :alt: Chemical illustration: Name each compound.
         
         
@@ -1822,7 +1822,7 @@ Name each ion.
 
     2.  tertiary
 
-        ``````````{figure} /images/section_18/28ae33fecd53080620d1b5469efe8826.jpg
+        ``````````{figure} /images/section_18/28ae33fecd53080620d1b5469efe8826.avif
         :alt: Chemical illustration: tertiary
         
         
@@ -1832,13 +1832,13 @@ Name each ion.
 
 2.  
 
-3.  1.  ``````````{figure} /images/section_18/7fa89c4e84ca4c48479d6004d48dab22.jpg
+3.  1.  ``````````{figure} /images/section_18/7fa89c4e84ca4c48479d6004d48dab22.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_18/0ab8925cdd9478ee74a5d6bb54baee2b.jpg
+    2.  ``````````{figure} /images/section_18/0ab8925cdd9478ee74a5d6bb54baee2b.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
@@ -1854,7 +1854,7 @@ Name each ion.
 
 7.  1.  \[(CH<sub>3</sub>)<sub>2</sub>NH<sub>2</sub><sup>+</sup>\]Cl<sup>--</sup>
 
-    2.  ``````````{figure} /images/section_18/83d86aa09b542095a9023ffd25055abe.jpg
+    2.  ``````````{figure} /images/section_18/83d86aa09b542095a9023ffd25055abe.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
@@ -1879,7 +1879,7 @@ Name each ion.
 
 Primary and secondary amines have hydrogen atoms bonded to a nitrogen atom and are therefore capable of hydrogen bonding (part (a) of [Figure 15.6 \"Hydrogen Bonding\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15-s12-f01)), although not as strongly as alcohol molecules (which have hydrogen atoms bonded to an oxygen atom, which is more electronegative than nitrogen). These amines boil at higher temperatures than alkanes but at lower temperatures than alcohols of comparable molar mass. For example, compare the boiling point of methylamine (CH<sub>3</sub>NH<sub>2</sub>; −6°C) with those of ethane (CH<sub>3</sub>CH<sub>3</sub>; −89°C) and methanol (CH<sub>3</sub>OH; 65°C). Tertiary amines have no hydrogen atom bonded to the nitrogen atom and so cannot participate in intermolecular hydrogen bonding. They have boiling points comparable to those of ethers ([Table 15.5 \"Physical Properties of Some Amines and Comparable Oxygen-Containing Compounds\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15-s12-t01)).
 
-``````````{figure} /images/section_18/fe9a3912d4f545166faaa0e19de5bf13.jpg
+``````````{figure} /images/section_18/fe9a3912d4f545166faaa0e19de5bf13.avif
 :alt: Chemical illustration: Figure 15.6 Hydrogen Bonding
 :name: src-gob-ch15-s12-f01
 
@@ -1946,14 +1946,14 @@ All three classes of amines can engage in hydrogen bonding with water (part (b) 
 
 Amines have "interesting" odors. The simple ones smell very much like ammonia. Higher aliphatic amines smell like decaying fish. Or perhaps we should put it the other way around: Decaying fish give off odorous amines. The stench of rotting fish is due in part to two diamines: putrescine and cadaverine. They arise from the decarboxylation of ornithine and lysine, respectively, amino acids that are found in animal cells. (For more information about lysine, see [Chapter 18 \"Amino Acids, Proteins, and Enzymes\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18), [Section 18.1 \"Properties of Amino Acids\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s01).)
 
-``````````{figure} /images/section_18/ff54955295f5bc5ec9f1fd3668728dba.jpg
+``````````{figure} /images/section_18/ff54955295f5bc5ec9f1fd3668728dba.avif
 :alt: Chemical illustration: Amines have “interesting” odors. The simple ones smell very much like ammonia. Higher aliphatic amines smell like decaying fish. Or perhaps we should put it the other way around: Decaying fish give off odorous amines. The stench of rotting fish is due in part to two diamines: putrescine and cadaverine. They arise from the decarboxylation of ornithi
 
 ``````````
 
 Aromatic amines generally are quite toxic. They are readily absorbed through the skin, and workers must exercise caution when handling these compounds. Several aromatic amines, including β-naphthylamine, are potent carcinogens.
 
-``````````{figure} /images/section_18/c9d4dc42921aba6cd9a2fcb37ca6f305.jpg
+``````````{figure} /images/section_18/c9d4dc42921aba6cd9a2fcb37ca6f305.avif
 :alt: Chemical illustration: Aromatic amines generally are quite toxic. They are readily absorbed through the skin, and workers must exercise caution when handling these compounds. Several aromatic amines, including β-naphthylamine, are potent carcinogens.
 
 ``````````
@@ -2020,7 +2020,7 @@ Aromatic amines generally are quite toxic. They are readily absorbed through the
 
 Recall that ammonia (NH<sub>3</sub>) acts as a base because the nitrogen atom has a lone pair of electrons that can accept a proton. Amines also have a lone electron pair on their nitrogen atoms and can accept a proton from water to form substituted ammonium (NH<sub>4</sub><sup>+</sup>) ions and hydroxide (OH<sup>−</sup>) ions:
 
-``````````{figure} /images/section_18/eb1dbbc2d554e39cc196757215f5795c.jpg
+``````````{figure} /images/section_18/eb1dbbc2d554e39cc196757215f5795c.avif
 :alt: Chemical illustration: Recall that ammonia (NH 3 ) acts as a base because the nitrogen atom has a lone pair of electrons that can accept a proton. Amines also have a lone electron pair on their nitrogen atoms and can accept a proton from water to form substituted ammonium (NH 4 + ) ions and hydroxide (OH − ) ions:
 :name: src-fwk-gob-eq15-013
 
@@ -2028,7 +2028,7 @@ Recall that ammonia (NH<sub>3</sub>) acts as a base because the nitrogen atom ha
 
 As a specific example, methylamine reacts with water to form the methylammonium ion and the OH<sup>−</sup> ion.
 
-``````````{figure} /images/section_18/8dfe6bdaf29db511788e1662701139c0.jpg
+``````````{figure} /images/section_18/8dfe6bdaf29db511788e1662701139c0.avif
 :alt: Chemical illustration: As a specific example, methylamine reacts with water to form the methylammonium ion and the OH − ion.
 :name: src-fwk-gob-eq15-014
 
@@ -2036,7 +2036,7 @@ As a specific example, methylamine reacts with water to form the methylammonium 
 
 Nearly all amines, including those that are not very soluble in water, will react with strong acids to form salts soluble in water.
 
-``````````{figure} /images/section_18/714130e1c0dedf17702f0c3d79c285c3.jpg
+``````````{figure} /images/section_18/714130e1c0dedf17702f0c3d79c285c3.avif
 :alt: Chemical illustration: Nearly all amines, including those that are not very soluble in water, will react with strong acids to form salts soluble in water.
 :name: src-fwk-gob-eq15-015
 
@@ -2072,28 +2072,28 @@ Many heterocyclic amines occur naturally in plants. Like other amines, these com
 
 Caffeine is a stimulant found in coffee, tea, and some soft drinks. Its mechanism of action is not well understood, but it is thought to block the activity of adenosine, a heterocyclic base that acts as a neurotransmitter, a substance that carries messages across a tiny gap (synapse) from one nerve cell (neuron) to another cell. The effective dose of caffeine is about 200 mg, corresponding to about two cups of strong coffee or tea.
 
-``````````{figure} /images/section_18/02cb1e806545bf68e43667f0328fd0e3.jpg
+``````````{figure} /images/section_18/02cb1e806545bf68e43667f0328fd0e3.avif
 :alt: Chemical illustration: Caffeine is a stimulant found in coffee, tea, and some soft drinks. Its mechanism of action is not well understood, but it is thought to block the activity of adenosine, a heterocyclic base that acts as a neurotransmitter, a substance that carries messages across a tiny gap (synapse) from one nerve cell (neuron) to another cell. The effective dose 
 
 ``````````
 
 Nicotine acts as a stimulant by a different mechanism; it probably mimics the action of the neurotransmitter acetylcholine. People ingest this drug by smoking or chewing tobacco. Its stimulant effect seems transient, as this initial response is followed by depression. Nicotine is highly toxic to animals. It is especially deadly when injected; the lethal dose for a human is estimated to be about 50 mg. Nicotine has also been used in agriculture as a contact insecticide.
 
-``````````{figure} /images/section_18/1df63f393b037a4eb6b053d88245a280.jpg
+``````````{figure} /images/section_18/1df63f393b037a4eb6b053d88245a280.avif
 :alt: Chemical illustration: Nicotine acts as a stimulant by a different mechanism; it probably mimics the action of the neurotransmitter acetylcholine. People ingest this drug by smoking or chewing tobacco. Its stimulant effect seems transient, as this initial response is followed by depression. Nicotine is highly toxic to animals. It is especially deadly when injected; the l
 
 ``````````
 
 Cocaine acts as a stimulant by preventing nerve cells from taking up dopamine, another neurotransmitter, from the synapse. High levels of dopamine are therefore available to stimulate the pleasure centers of the brain. The enhancement of dopamine action is thought to be responsible for cocaine's "high" and its addictive properties. After the binge, dopamine is depleted in less than an hour. This leaves the user in a pleasureless state and (often) craving more cocaine.
 
-``````````{figure} /images/section_18/e52b8a8faef1bb85b78b2ce66e2d60ce.jpg
+``````````{figure} /images/section_18/e52b8a8faef1bb85b78b2ce66e2d60ce.avif
 :alt: Chemical illustration: Cocaine acts as a stimulant by preventing nerve cells from taking up dopamine, another neurotransmitter, from the synapse. High levels of dopamine are therefore available to stimulate the pleasure centers of the brain. The enhancement of dopamine action is thought to be responsible for cocaine’s “high” and its addictive properties. After the binge,
 
 ``````````
 
 Cocaine is used as the salt cocaine hydrochloride and in the form of broken lumps of the free (unneutralized) base, which is called *crack cocaine*.
 
-``````````{figure} /images/section_18/52bd1900bce618c565eafe309c2dceba.jpg
+``````````{figure} /images/section_18/52bd1900bce618c565eafe309c2dceba.avif
 :alt: Chemical illustration: Cocaine is used as the salt cocaine hydrochloride and in the form of broken lumps of the free (unneutralized) base, which is called crack cocaine .
 :name: src-fwk-gob-eq15-016
 
@@ -2136,13 +2136,13 @@ Because it is soluble in water, cocaine hydrochloride is readily absorbed throug
 
 2.  What salt is formed in each reaction? Draw its structure.
 
-    1.  ``````````{figure} /images/section_18/c8c69aff81bb051ecc30036327e262a7.jpg
+    1.  ``````````{figure} /images/section_18/c8c69aff81bb051ecc30036327e262a7.avif
         :alt: Chemical illustration: What salt is formed in each reaction? Draw its structure.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_18/c6e5e7216ab7eeac2954f214cfd8ffa0.jpg
+    2.  ``````````{figure} /images/section_18/c6e5e7216ab7eeac2954f214cfd8ffa0.avif
         :alt: Chemical illustration: What salt is formed in each reaction? Draw its structure.
         
         
@@ -2167,7 +2167,7 @@ Because it is soluble in water, cocaine hydrochloride is readily absorbed throug
 
 The amide functional group has a nitrogen atom attached to a carbonyl carbon atom. If the two remaining bonds on the nitrogen atom are attached to hydrogen atoms, the compound is a *simple amide*. If one or both of the two remaining bonds on the atom are attached to alkyl or aryl groups, the compound is a *substituted amide*.
 
-``````````{figure} /images/section_18/0ef861b88db1851d38e9d1f4748f58e3.jpg
+``````````{figure} /images/section_18/0ef861b88db1851d38e9d1f4748f58e3.avif
 :alt: Chemical illustration: The amide functional group has a nitrogen atom attached to a carbonyl carbon atom. If the two remaining bonds on the nitrogen atom are attached to hydrogen atoms, the compound is a simple amide . If one or both of the two remaining bonds on the atom are attached to alkyl or aryl groups, the compound is a substituted amide .
 
 ``````````
@@ -2180,7 +2180,7 @@ The carbonyl carbon-to-nitrogen bond is called an *amide linkage*. This bond is 
 
 Simple amides are named as derivatives of carboxylic acids. The -*ic* ending of the common name or the -*oic* ending of the International Union of Pure and Applied Chemistry (IUPAC) name of the carboxylic acid is replaced with the suffix -*amide*.
 
-``````````{figure} /images/section_18/f10fbdfff73bea74c62348404a858d7a.jpg
+``````````{figure} /images/section_18/f10fbdfff73bea74c62348404a858d7a.avif
 :alt: Chemical illustration: Simple amides are named as derivatives of carboxylic acids. The - ic ending of the common name or the - oic ending of the International Union of Pure and Applied Chemistry (IUPAC) name of the carboxylic acid is replaced with the suffix - amide .
 
 ``````````
@@ -2189,13 +2189,13 @@ Simple amides are named as derivatives of carboxylic acids. The -*ic* ending of 
 
 Name each compound with the common name, the IUPAC name, or both.
 
-1.  ``````````{figure} /images/section_18/c40c5c216fe69bc1ee6f380487b9bda1.jpg
+1.  ``````````{figure} /images/section_18/c40c5c216fe69bc1ee6f380487b9bda1.avif
     :alt: Chemical illustration: Name each compound with the common name, the IUPAC name, or both.
     
     
     ``````````
 
-2.  ``````````{figure} /images/section_18/8abec1ff3f82fbc79dc8d08eb51a99b6.jpg
+2.  ``````````{figure} /images/section_18/8abec1ff3f82fbc79dc8d08eb51a99b6.avif
     :alt: Chemical illustration: Name each compound with the common name, the IUPAC name, or both.
     
     
@@ -2212,7 +2212,7 @@ Name each compound with the common name, the IUPAC name, or both.
 
 1.   
 
-    ``````````{figure} /images/section_18/194d75cd598d05c857a64fd222e78499.jpg
+    ``````````{figure} /images/section_18/194d75cd598d05c857a64fd222e78499.avif
     :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
     
     
@@ -2220,7 +2220,7 @@ Name each compound with the common name, the IUPAC name, or both.
 
 2.   
 
-    ``````````{figure} /images/section_18/3c570b0c6a493895cdc7cb3656814db9.jpg
+    ``````````{figure} /images/section_18/3c570b0c6a493895cdc7cb3656814db9.avif
     :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
     
     
@@ -2230,7 +2230,7 @@ Name each compound with the common name, the IUPAC name, or both.
 
 1.  Name this compound with the common name and the IUPAC name.
 
-    ``````````{figure} /images/section_18/c331204eb6c3ac40a7ad36089fb45968.jpg
+    ``````````{figure} /images/section_18/c331204eb6c3ac40a7ad36089fb45968.avif
     :alt: Chemical illustration: Name this compound with the common name and the IUPAC name.
     
     
@@ -2242,7 +2242,7 @@ Name each compound with the common name, the IUPAC name, or both.
 
 1.  β-bromobutyramide (3-bromobutanamide)
 
-2.  ``````````{figure} /images/section_18/e5bbaf214c64d6311b2251c10ba902e6.jpg
+2.  ``````````{figure} /images/section_18/e5bbaf214c64d6311b2251c10ba902e6.avif
     :alt: Chemical illustration: β-bromobutyramide (3-bromobutanamide)
     
     
@@ -2254,7 +2254,7 @@ Name each compound with the common name, the IUPAC name, or both.
 
 - The functional group for an amide is as follows:
 
-  ``````````{figure} /images/section_18/e11549e934cd1fbee854d2e55519b929.jpg
+  ``````````{figure} /images/section_18/e11549e934cd1fbee854d2e55519b929.avif
   :alt: Chemical illustration: The functional group for an amide is as follows:
   
   
@@ -2278,13 +2278,13 @@ Name each compound with the common name, the IUPAC name, or both.
 
 3.  Name each compound with the common name, the IUPAC name, or both.
 
-    1.  ``````````{figure} /images/section_18/43d76a76022c24bd0fcf1f44eb214b58.jpg
+    1.  ``````````{figure} /images/section_18/43d76a76022c24bd0fcf1f44eb214b58.avif
         :alt: Chemical illustration: Name each compound with the common name, the IUPAC name, or both.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_18/12e5f31d733c9aefcc8eda62e8ca2fd4.jpg
+    2.  ``````````{figure} /images/section_18/12e5f31d733c9aefcc8eda62e8ca2fd4.avif
         :alt: Chemical illustration: Name each compound with the common name, the IUPAC name, or both.
         
         
@@ -2292,7 +2292,7 @@ Name each compound with the common name, the IUPAC name, or both.
 
 4.  Name the compound.
 
-    ``````````{figure} /images/section_18/2ba2609bc768e5531e6c6f0c87230cbc.jpg
+    ``````````{figure} /images/section_18/2ba2609bc768e5531e6c6f0c87230cbc.avif
     :alt: Chemical illustration: Name the compound.
     
     
@@ -2300,13 +2300,13 @@ Name each compound with the common name, the IUPAC name, or both.
 
 ### Answers
 
-1.  1.  ``````````{figure} /images/section_18/5244db6354fd59f16f03300d971e0703.jpg
+1.  1.  ``````````{figure} /images/section_18/5244db6354fd59f16f03300d971e0703.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_18/5fbfde9dbbe0e6cf5acd5f3872a1d16a.jpg
+    2.  ``````````{figure} /images/section_18/5fbfde9dbbe0e6cf5acd5f3872a1d16a.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
@@ -2372,7 +2372,7 @@ Table 15.6 Physical Constants of Some Unsubstituted Amides
 
 The amides generally have high boiling points and melting points. These characteristics and their solubility in water result from the polar nature of the amide group and hydrogen bonding ([Figure 15.7 \"Hydrogen Bonding in Amides\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15-s15-f01)). (Similar hydrogen bonding plays a critical role in determining the structure and properties of proteins, deoxyribonucleic acid \[DNA\], ribonucleic acid \[RNA\], and other giant molecules so important to life processes. See [Chapter 19 \"Nucleic Acids\"](/chapters/ch-19-nucleic-acids.md#src-gob-ch19).)
 
-``````````{figure} /images/section_18/84f7fdecb1ce5a7595c7de6f2e2eba6c.jpg
+``````````{figure} /images/section_18/84f7fdecb1ce5a7595c7de6f2e2eba6c.avif
 :alt: Chemical illustration: Figure 15.7 Hydrogen Bonding in Amides
 :name: src-gob-ch15-s15-f01
 
@@ -2432,7 +2432,7 @@ Amide molecules can engage in hydrogen bonding with water molecules (a). Those a
 
 The addition of ammonia (NH<sub>3</sub>) to a carboxylic acid forms an amide, but the reaction is very slow in the laboratory at room temperature. Water molecules are split out, and a bond is formed between the nitrogen atom and the carbonyl carbon atom.
 
-``````````{figure} /images/section_18/f5f09fde9efc3a0ede813d5ff6ddb03e.jpg
+``````````{figure} /images/section_18/f5f09fde9efc3a0ede813d5ff6ddb03e.avif
 :alt: Chemical illustration: The addition of ammonia (NH 3 ) to a carboxylic acid forms an amide, but the reaction is very slow in the laboratory at room temperature. Water molecules are split out, and a bond is formed between the nitrogen atom and the carbonyl carbon atom.
 :name: src-fwk-gob-eq15-017
 
@@ -2444,7 +2444,7 @@ In living cells, amide formation is catalyzed by enzymes. Proteins are polyamide
 
 Just as the reaction of a diol and a diacid forms a polyester ([Section 15.8 \"Preparation of Esters\"](/chapters/ch-15-organic-acids-and-bases-and-so.md#src-gob-ch15-s08)), the reaction of a diacid and a diamine yields a polyamide[^chem-15]. The two difunctional monomers often employed are adipic acid and 1,6-hexanediamine. The monomers condense by splitting out water to form a new product, which is still difunctional and thus can react further to yield a polyamide polymer.
 
-``````````{figure} /images/section_18/2bff39f54849ff7ebee7ef01eef12fbb.jpg
+``````````{figure} /images/section_18/2bff39f54849ff7ebee7ef01eef12fbb.avif
 :alt: Chemical illustration: Just as the reaction of a diol and a diacid forms a polyester ( Section 15.8 "Preparation of Esters" ), the reaction of a diacid and a diamine yields a polyamide A condensation polymer in which the monomer units are joined by an amide linkage. . The two difunctional monomers often employed are adipic acid and 1,6-hexanediamine. The monomers condens
 :name: src-fwk-gob-eq15-018
 
@@ -2492,7 +2492,7 @@ Some polyamides are known as *nylons*. Nylons are among the most widely used syn
 
 Generally, amides resist hydrolysis in plain water, even after prolonged heating. In the presence of added acid or base, however, hydrolysis proceeds at a moderate rate. In living cells, amide hydrolysis is catalyzed by enzymes. Amide hydrolysis is illustrated in the following example:
 
-``````````{figure} /images/section_18/ba9627963c4fe3d4a529c33bcae6d2aa.jpg
+``````````{figure} /images/section_18/ba9627963c4fe3d4a529c33bcae6d2aa.avif
 :alt: Chemical illustration: Generally, amides resist hydrolysis in plain water, even after prolonged heating. In the presence of added acid or base, however, hydrolysis proceeds at a moderate rate. In living cells, amide hydrolysis is catalyzed by enzymes. Amide hydrolysis is illustrated in the following example:
 :name: src-fwk-gob-eq15-019
 
@@ -2515,7 +2515,7 @@ Solution
 
 1.  The hydrolysis of a simple amide produces an organic acid and ammonia. Butyramide thus yields butyric acid and ammonia.
 
-    ``````````{figure} /images/section_18/b20818d2d3033aa37d88b53737611b5a.jpg
+    ``````````{figure} /images/section_18/b20818d2d3033aa37d88b53737611b5a.avif
     :alt: Chemical illustration: The hydrolysis of a simple amide produces an organic acid and ammonia. Butyramide thus yields butyric acid and ammonia.
     :name: src-fwk-gob-eq15-020
     
@@ -2524,7 +2524,7 @@ Solution
 
 2.  The hydrolysis of an amide produces an organic acid and ammonia. Benzamide thus yields benzoic acid and ammonia.
 
-    ``````````{figure} /images/section_18/a70b6c833854402870368eddfd67eea6.jpg
+    ``````````{figure} /images/section_18/a70b6c833854402870368eddfd67eea6.avif
     :alt: Chemical illustration: The hydrolysis of an amide produces an organic acid and ammonia. Benzamide thus yields benzoic acid and ammonia.
     :name: src-fwk-gob-eq15-021
     
@@ -2569,13 +2569,13 @@ Athletic trainers may have administrative duties, such as the responsibility for
 
 1.  Complete each equation.
 
-    1.  ``````````{figure} /images/section_18/714f7fa7cbba7338309c7665a767ba22.jpg
+    1.  ``````````{figure} /images/section_18/714f7fa7cbba7338309c7665a767ba22.avif
         :alt: Chemical illustration: Complete each equation.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_18/a992e05f2b956c3d0ba2fffb837dd7b1.jpg
+    2.  ``````````{figure} /images/section_18/a992e05f2b956c3d0ba2fffb837dd7b1.avif
         :alt: Chemical illustration: Complete each equation.
         
         
@@ -2583,13 +2583,13 @@ Athletic trainers may have administrative duties, such as the responsibility for
 
 2.  Complete each equation.
 
-    1.  ``````````{figure} /images/section_18/736d760b1c447a0377d4a2d582b90ff5.jpg
+    1.  ``````````{figure} /images/section_18/736d760b1c447a0377d4a2d582b90ff5.avif
         :alt: Chemical illustration: Complete each equation.
         
         
         ``````````
 
-    2.  ``````````{figure} /images/section_18/eb5de9c8fb4df878487a87731b9b9ddd.jpg
+    2.  ``````````{figure} /images/section_18/eb5de9c8fb4df878487a87731b9b9ddd.avif
         :alt: Chemical illustration: Complete each equation.
         
         
@@ -2599,7 +2599,7 @@ Athletic trainers may have administrative duties, such as the responsibility for
 
 1.  1.  CH<sub>3</sub>COOH + NH<sub>3</sub>
 
-    2.  ``````````{figure} /images/section_18/2d3591656e05634ba3254aede60544c7.jpg
+    2.  ``````````{figure} /images/section_18/2d3591656e05634ba3254aede60544c7.avif
         :alt: Chemical illustration: Chapter 15: Organic Acids and Bases and Some of Their Derivatives
         
         
@@ -2665,7 +2665,7 @@ Organic compounds containing a carbonyl group bonded to a nitrogen atom are amid
 
 10. A lactone is a cyclic ester. What product is formed in the following reaction?
 
-    ``````````{figure} /images/section_18/6863a7ee08d16614c87b1259d11d80bf.jpg
+    ``````````{figure} /images/section_18/6863a7ee08d16614c87b1259d11d80bf.avif
     :alt: Chemical illustration: A lactone is a cyclic ester. What product is formed in the following reaction?
     
     
@@ -2673,7 +2673,7 @@ Organic compounds containing a carbonyl group bonded to a nitrogen atom are amid
 
 11. A lactam is a cyclic amide. What product is formed in the following reaction?
 
-    ``````````{figure} /images/section_18/2dc049f534476f700759f1d8319771bf.jpg
+    ``````````{figure} /images/section_18/2dc049f534476f700759f1d8319771bf.avif
     :alt: Chemical illustration: A lactam is a cyclic amide. What product is formed in the following reaction?
     
     
@@ -2701,7 +2701,7 @@ Organic compounds containing a carbonyl group bonded to a nitrogen atom are amid
 
 2.  
 
-3.  ``````````{figure} /images/section_18/3b374c26ff822cfb16ab32f0336b1dcd.jpg
+3.  ``````````{figure} /images/section_18/3b374c26ff822cfb16ab32f0336b1dcd.avif
     :alt: Chemical illustration: unpleasant: carboxylic acids; pleasant: esters
     
     
@@ -2725,7 +2725,7 @@ Organic compounds containing a carbonyl group bonded to a nitrogen atom are amid
 
 12. 
 
-13. ``````````{figure} /images/section_18/9febe26633ae5563c2431ef68d5d0d08.jpg
+13. ``````````{figure} /images/section_18/9febe26633ae5563c2431ef68d5d0d08.avif
     :alt: Chemical illustration: H 3 N + CH 2 CH 2 COOH
     
     
@@ -2733,7 +2733,7 @@ Organic compounds containing a carbonyl group bonded to a nitrogen atom are amid
 
 14. 
 
-15. ``````````{figure} /images/section_18/4a3b524a40df221837db961f5714d4cc.jpg
+15. ``````````{figure} /images/section_18/4a3b524a40df221837db961f5714d4cc.avif
     :alt: Chemical illustration: H 3 N + CH 2 CH 2 COOH
     
     
@@ -2741,7 +2741,7 @@ Organic compounds containing a carbonyl group bonded to a nitrogen atom are amid
 
 16. 
 
-17. ``````````{figure} /images/section_18/8032c88058abbecb950915e4d8283553.jpg
+17. ``````````{figure} /images/section_18/8032c88058abbecb950915e4d8283553.avif
     :alt: Chemical illustration: H 3 N + CH 2 CH 2 COOH
     
     
