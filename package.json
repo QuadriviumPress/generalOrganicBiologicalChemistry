@@ -12,8 +12,7 @@
   "scripts": {
     "start": "myst start",
     "build": "myst-tools site --rendered",
-    "verify": "myst-tools verify && myst-tools structure && npm run check:project",
-    "check:project": "python3 scripts/verify_book.py",
+    "verify": "myst-tools verify && myst-tools structure && python3 scripts/verify_book.py",
     "deploy": "myst-tools export-metadata prepare general-organic-biological-chemistry && npm run verify && myst-tools site --check-links --rendered",
     "check": "npm run verify && myst-tools site --strict --check-links --rendered",
     "import:source": "python3 scripts/import_source.py",

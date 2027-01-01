@@ -35,7 +35,7 @@ npm run render:figures
 - Original combined HTML pages and their SHA-256 hashes are preserved in `source/`. Restricted source image bytes are excluded. `source/manifest.json` records every source page and its table, equation, image, question, and answer counts.
 - Source numbering is literal, so automatic numbering is disabled.
 - `figure-replacements.json` is the authoritative replacement ledger. `scripts/render_figures.py` regenerates original SVG diagrams; `scripts/figure_replacements.py` installs approved replacements before copying assets and generates `image-credits.md` and `FIGURE-AUDIT.md`. Keep captions, alt text, credits, and hashes aligned.
-- `verify` runs `myst-tools structure` for links and cross-references, then `check:project` (`scripts/verify_book.py`) for source coverage, checksums, and image rights records. `myst-tools rendered`, included in `build` and `check`, checks table, image, and equation coverage and rejects prose parsed as code. `check` also performs the template's PWA setup after a strict HTML build.
+- `verify` runs `myst-tools structure` for links and cross-references, then `python3 scripts/verify_book.py` for source coverage, checksums, and image rights records. `myst-tools rendered`, included in `build` and `check`, checks table, image, and equation coverage and rejects prose parsed as code. `check` also performs the template's PWA setup after a strict HTML build.
 - Content retains CC BY-NC-SA 3.0. Template code retains its MIT notice in `LICENSE-CODE`. Independently sourced images retain their component licenses.
 - Imports overwrite converted Markdown; document substantive edits in `SOURCES.md` and preserve them in the importer.
 
