@@ -4,6 +4,12 @@
 
 [Chapter summary](#review-20-summary) · [Additional exercises](#review-20-practice)
 
+```{admonition} Why does a cell couple some reactions to ATP hydrolysis?
+:class: dropdown qp-review qp-chapter
+
+The combined free energy change can be negative even when one reaction alone is unfavorable.
+```
+
 ````````````{important} Opening Essay
 
 The discovery of the link between insulin and diabetes led to a period of intense research aimed at understanding exactly how insulin works in the body to regulate glucose levels. Hormones in general act by binding to some protein, known as the hormone's receptor, thus initiating a series of events that lead to a desired outcome. In the early 1970s, the insulin receptor was purified, and researchers began to study what happens after insulin binds to its receptor and how those events are linked to the uptake and metabolism of glucose in cells.

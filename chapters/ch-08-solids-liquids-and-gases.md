@@ -4,6 +4,12 @@
 
 [Chapter summary](#review-08-summary) · [Additional exercises](#review-08-practice)
 
+```{admonition} Which state is easiest to compress?
+:class: dropdown qp-review qp-chapter
+
+Gas particles have much more empty space between them than particles in a liquid or solid.
+```
+
 ````````````{important} Opening Essay
 
 We normally experience carbon dioxide (CO<sub>2</sub>) as a gas, but if it were cooled down to about −78°C, it would become a solid. The everyday term for solid carbon dioxide is *dry ice*.

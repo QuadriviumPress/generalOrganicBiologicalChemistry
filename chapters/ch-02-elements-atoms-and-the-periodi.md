@@ -4,6 +4,12 @@
 
 [Chapter summary](#review-02-summary) · [Additional exercises](#review-02-practice)
 
+```{admonition} What distinguishes two isotopes of carbon?
+:class: dropdown qp-review qp-chapter
+
+Both have six protons. Their neutron counts differ.
+```
+
 ````````````{important} Opening Essay
 
 The hardest material in the human body is tooth enamel. It has to be hard so that our teeth can serve us for a lifetime of biting and chewing; however, tough as it is, tooth enamel is susceptible to chemical attack. Acids found in some foods or made by bacteria that feed on food residues on our teeth are capable of dissolving enamel. Unprotected by enamel, a tooth will start to decay, thus developing cavities and other dental problems.

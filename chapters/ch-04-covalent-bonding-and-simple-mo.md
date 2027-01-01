@@ -4,6 +4,12 @@
 
 [Chapter summary](#review-04-summary) · [Additional exercises](#review-04-practice)
 
+```{admonition} How many electron pairs form a double bond?
+:class: dropdown qp-review qp-chapter
+
+Two shared pairs give four bonding electrons.
+```
+
 ````````````{important} Opening Essay
 
 Cholesterol (C<sub>27</sub>H<sub>46</sub>O), a compound that is sometimes in the news, is a white, waxy solid produced in the liver of every animal, including humans. It is important for building cell membranes and in producing certain hormones (chemicals that regulate cellular activity in the body). As such, it is necessary for life, but why is cholesterol the object of attention?

@@ -4,6 +4,12 @@
 
 [Chapter summary](#review-01-summary) · [Additional exercises](#review-01-practice)
 
+```{admonition} Does cutting a uniform metal block in half change its density?
+:class: dropdown qp-review qp-chapter
+
+Mass and volume both halve. Their ratio stays the same.
+```
+
 ````````````{important} Opening Essay
 
 In April 2003, the US Pharmacopeia, a national organization that establishes quality standards for medications, reported a case in which a physician ordered "morphine \[a powerful painkiller\] 2--3 mg IV \[intravenously\] every 2--3 hours for pain." A nurse misread the dose as "23 mg" and thus administered approximately 10 times the proper amount to an 8-year-old boy with a broken leg. The boy stopped breathing but was successfully resuscitated and left the hospital three days later.

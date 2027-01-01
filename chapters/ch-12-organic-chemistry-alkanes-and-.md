@@ -4,6 +4,12 @@
 
 [Chapter summary](#review-12-summary) · [Additional exercises](#review-12-practice)
 
+```{admonition} How many hydrogens accompany five carbons in an acyclic alkane?
+:class: dropdown qp-review qp-chapter
+
+Twelve. Each end carbon in a straight chain carries three and each interior carbon carries two.
+```
+
 ````````````{important} Opening Essay
 
 Hydrocarbons are the simplest organic compounds, but they have interesting physiological effects. These effects depend on the size of the hydrocarbon molecules and where on or in the body they are applied. Alkanes of low molar mass---those with from 1 to approximately 10 or so carbon atoms---are gases or light liquids that act as anesthetics. Inhaling ("sniffing") these hydrocarbons in gasoline or aerosol propellants for their intoxicating effect is a major health problem that can lead to liver, kidney, or brain damage or to immediate death by asphyxiation by excluding oxygen.

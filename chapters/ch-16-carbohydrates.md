@@ -4,6 +4,12 @@
 
 [Chapter summary](#review-16-summary) · [Additional exercises](#review-16-practice)
 
+```{admonition} How many sugar units does hydrolysis of a disaccharide yield?
+:class: dropdown qp-review qp-chapter
+
+Water splits the connecting bond to give two monosaccharides.
+```
+
 ````````````{important} Opening Essay
 
 In the United States, 17.9 million people have been diagnosed with diabetes, and experts estimate that at least another 5.7 million people have the disease but have not been diagnosed. In 2006, diabetes was the seventh leading cause of death, listed on 72,507 death certificates. Moreover, it was a contributing factor in over 200,000 deaths in which the cause was listed as something else, such as heart or kidney disease.

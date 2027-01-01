@@ -4,6 +4,12 @@
 
 [Chapter summary](#review-09-summary) · [Additional exercises](#review-09-practice)
 
+```{admonition} What happens to molarity when a solution doubles in volume with no loss of solute?
+:class: dropdown qp-review qp-chapter
+
+The same moles occupy twice the volume, so molarity halves.
+```
+
 ````````````{important} Opening Essay
 
 If you watch any of the medical dramas on television, you may have heard a doctor (actually an actor) call for an intravenous solution of "Ringer's lactate" (or "lactated Ringer's"). So what is Ringer's lactate?

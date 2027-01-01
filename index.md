@@ -13,6 +13,34 @@ Try the skill-building exercises after the examples. Use the additional exercise
 
 The text includes selected answers. The [preface](front/preface.md) explains the course's scope.
 
+## Quick review
+
+Try each question before opening it. Follow the link inside to review the topic.
+
+```{admonition} How many chloride ions balance a single calcium ion?
+:class: dropdown qp-review
+
+Calcium carries two positive charges. Each chloride carries one negative charge, so two chlorides give a neutral formula unit.
+
+[Review ionic bonding](chapters/ch-03-ionic-bonding-and-simple-ionic.md)
+```
+
+```{admonition} Can two hydrocarbons with the same molecular formula have different structures?
+:class: dropdown qp-review
+
+Yes. Four carbon atoms can form a straight chain or a branched one. Both arrangements can carry ten hydrogens.
+
+[Review hydrocarbons](chapters/ch-12-organic-chemistry-alkanes-and-.md)
+```
+
+```{admonition} Why might an enzyme lose activity even if its amino acid sequence stays intact?
+:class: dropdown qp-review
+
+Folding brings residues together to form the active site. A change in shape can disrupt that site while leaving the sequence intact.
+
+[Review proteins and enzymes](chapters/ch-18-amino-acids-proteins-and-enzym.md)
+```
+
 ```{note} About this edition
 This MyST edition adapts the openly licensed 2012 textbook, version 1.0. Restricted photographs have been replaced by openly licensed images and original educational diagrams. The [periodic-table appendix](appendices/appendix-periodic-table-of-the.md) includes a modern table alongside the source's historical data. Source-era examples and scientific statements remain part of the original edition except for the changes documented in [Sources and Attribution](SOURCES.md).
 ```

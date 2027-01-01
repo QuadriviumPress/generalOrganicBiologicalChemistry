@@ -4,6 +4,12 @@
 
 [Chapter summary](#review-11-summary) · [Additional exercises](#review-11-practice)
 
+```{admonition} How does alpha decay change the mass number?
+:class: dropdown qp-review qp-chapter
+
+The emitted particle contains two protons and two neutrons, reducing the mass number by four.
+```
+
 ````````````{important} Opening Essay
 
 Most of us may not be aware of a device in our homes that guards our safety and, at the same time, depends on radioactivity to operate properly. This device is a smoke detector.

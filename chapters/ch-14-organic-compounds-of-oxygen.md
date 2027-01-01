@@ -4,6 +4,12 @@
 
 [Chapter summary](#review-14-summary) · [Additional exercises](#review-14-practice)
 
+```{admonition} What distinguishes a ketone from an aldehyde?
+:class: dropdown qp-review qp-chapter
+
+A ketone’s carbonyl carbon bonds to two carbons. An aldehyde’s bonds to at least one hydrogen.
+```
+
 ````````````{important} Opening Essay
 
 One of the more familiar chemical compounds on Earth is ethyl alcohol (ethanol). As the intoxicant in alcoholic beverages, ethanol is often simply called alcohol. If ethanol is diluted, as it is in wine, beer, or mixed drinks with about 1 oz of liquor, and if it is consumed in small quantities, it is relatively safe. In excess---four or more drinks in a few hours---it causes intoxication, which is characterized by a loss of coordination, nausea and vomiting, and memory blackouts.

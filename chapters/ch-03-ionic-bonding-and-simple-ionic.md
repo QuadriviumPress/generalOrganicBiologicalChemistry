@@ -4,6 +4,12 @@
 
 [Chapter summary](#review-03-summary) · [Additional exercises](#review-03-practice)
 
+```{admonition} What ratio of aluminum ions to oxide ions gives a neutral compound?
+:class: dropdown qp-review qp-chapter
+
+Two aluminum ions contribute six positive charges and three oxide ions contribute six negative charges.
+```
+
 ````````````{important} Opening Essay
 
 We will see that the word *salt* has a specific meaning in chemistry, but to most people, this word refers to table salt. This kind of salt is used as a condiment throughout the world, but it was not always so abundant. Two thousand years ago, Roman soldiers received part of their pay as salt, which explains why the words *salt* and *salary* come from the same Latin root (*salarium*). Today, table salt is either mined or obtained from the evaporation of saltwater.

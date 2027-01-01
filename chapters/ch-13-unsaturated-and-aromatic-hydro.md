@@ -4,6 +4,12 @@
 
 [Chapter summary](#review-13-summary) · [Additional exercises](#review-13-practice)
 
+```{admonition} Why is ethene unsaturated?
+:class: dropdown qp-review qp-chapter
+
+Its carbon–carbon double bond allows addition of two hydrogen atoms to form ethane.
+```
+
 ````````````{important} Opening Essay
 
 Our modern society is based to a large degree on the chemicals we discuss in this chapter. Most are made from petroleum. In [Chapter 12 \"Organic Chemistry: Alkanes and Halogenated Hydrocarbons\"](/chapters/ch-12-organic-chemistry-alkanes-and-.md#src-gob-ch12) we noted that alkanes---saturated hydrocarbons---have relatively few important chemical properties other than that they undergo combustion and react with halogens. Unsaturated hydrocarbons---hydrocarbons with double or triple bonds---on the other hand, are quite reactive. In fact, they serve as building blocks for many familiar plastics---polyethylene, vinyl plastics, acrylics---and other important synthetic materials (e.g., alcohols, antifreeze, and detergents). Aromatic hydrocarbons have formulas that can be drawn as cyclic alkenes, making them appear unsaturated, but their structure and properties are generally quite different, so they are not considered to be alkenes. Aromatic compounds serve as the basis for many drugs, antiseptics, explosives, solvents, and plastics (e.g., polyesters and polystyrene).

@@ -4,6 +4,12 @@
 
 [Chapter summary](#review-07-summary) · [Additional exercises](#review-07-practice)
 
+```{admonition} Does breaking a chemical bond release energy?
+:class: dropdown qp-review qp-chapter
+
+Breaking a bond requires energy. Forming new bonds can release more than the amount required.
+```
+
 ````````````{important} Opening Essay
 
 *Metabolism*, which we will study in [Chapter 20 \"Energy Metabolism\"](/chapters/ch-20-energy-metabolism.md#src-gob-ch20), is the collective term for the chemical reactions that occur in cells and provide energy to keep cells alive. Some of the energy from metabolism is in the form of heat, and some animals use this heat to regulate their body temperatures. Such *warm-blooded* animals are called *endotherms*. In endotherms, problems with metabolism can lead to fluctuations in body temperature. When humans get sick, for instance, our body temperatures can rise higher than normal; we develop a fever. When food is scarce (especially in winter), some endotherms go into a state of controlled decreased metabolism called *hibernation*. During hibernation, the body temperatures of these endotherms actually decrease. In hot weather or when feverish, endotherms will pant or sweat to rid their bodies of excess heat.

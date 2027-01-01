@@ -1,0 +1,82 @@
+{
+  "ch-01-chemistry-matter-and-measureme.md": [
+    "Does cutting a uniform metal block in half change its density?",
+    "Mass and volume both halve. Their ratio stays the same."
+  ],
+  "ch-02-elements-atoms-and-the-periodi.md": [
+    "What distinguishes two isotopes of carbon?",
+    "Both have six protons. Their neutron counts differ."
+  ],
+  "ch-03-ionic-bonding-and-simple-ionic.md": [
+    "What ratio of aluminum ions to oxide ions gives a neutral compound?",
+    "Two aluminum ions contribute six positive charges and three oxide ions contribute six negative charges."
+  ],
+  "ch-04-covalent-bonding-and-simple-mo.md": [
+    "How many electron pairs form a double bond?",
+    "Two shared pairs give four bonding electrons."
+  ],
+  "ch-05-introduction-to-chemical-react.md": [
+    "Why can a reaction in an open vessel appear to lose mass?",
+    "A gaseous product may leave the vessel. Include that gas in the mass balance."
+  ],
+  "ch-06-quantities-in-chemical-reactio.md": [
+    "Do equal masses of water and carbon dioxide contain equal numbers of molecules?",
+    "Water has the smaller molar mass, so the same mass contains more water molecules."
+  ],
+  "ch-07-energy-and-chemical-processes.md": [
+    "Does breaking a chemical bond release energy?",
+    "Breaking a bond requires energy. Forming new bonds can release more than the amount required."
+  ],
+  "ch-08-solids-liquids-and-gases.md": [
+    "Which state is easiest to compress?",
+    "Gas particles have much more empty space between them than particles in a liquid or solid."
+  ],
+  "ch-09-solutions.md": [
+    "What happens to molarity when a solution doubles in volume with no loss of solute?",
+    "The same moles occupy twice the volume, so molarity halves."
+  ],
+  "ch-10-acids-and-bases.md": [
+    "What remains when an acid donates a proton?",
+    "Its conjugate base has one fewer hydrogen nucleus and one unit less positive charge."
+  ],
+  "ch-11-nuclear-chemistry.md": [
+    "How does alpha decay change the mass number?",
+    "The emitted particle contains two protons and two neutrons, reducing the mass number by four."
+  ],
+  "ch-12-organic-chemistry-alkanes-and-.md": [
+    "How many hydrogens accompany five carbons in an acyclic alkane?",
+    "Twelve. Each end carbon in a straight chain carries three and each interior carbon carries two."
+  ],
+  "ch-13-unsaturated-and-aromatic-hydro.md": [
+    "Why is ethene unsaturated?",
+    "Its carbon–carbon double bond allows addition of two hydrogen atoms to form ethane."
+  ],
+  "ch-14-organic-compounds-of-oxygen.md": [
+    "What distinguishes a ketone from an aldehyde?",
+    "A ketone’s carbonyl carbon bonds to two carbons. An aldehyde’s bonds to at least one hydrogen."
+  ],
+  "ch-15-organic-acids-and-bases-and-so.md": [
+    "Why can an amine accept a proton?",
+    "The nitrogen lone pair can form a bond to the incoming proton."
+  ],
+  "ch-16-carbohydrates.md": [
+    "How many sugar units does hydrolysis of a disaccharide yield?",
+    "Water splits the connecting bond to give two monosaccharides."
+  ],
+  "ch-17-lipids.md": [
+    "Why can phospholipids form bilayers in water?",
+    "Their polar heads face water while the nonpolar tails cluster inside."
+  ],
+  "ch-18-amino-acids-proteins-and-enzym.md": [
+    "Which groups connect two amino acids in a peptide?",
+    "A carboxyl group of one joins an amino group of the other through an amide bond."
+  ],
+  "ch-19-nucleic-acids.md": [
+    "Which DNA base pairs with guanine?",
+    "Cytosine pairs with guanine through three hydrogen bonds."
+  ],
+  "ch-20-energy-metabolism.md": [
+    "Why does a cell couple some reactions to ATP hydrolysis?",
+    "The combined free energy change can be negative even when one reaction alone is unfavorable."
+  ]
+}

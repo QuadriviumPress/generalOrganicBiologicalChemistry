@@ -8,6 +8,7 @@ from source_archive import preserve_pages
 from web_images import use_web_images
 from pathlib import Path
 from indexed_html import (
+    chapter_question,
     clean_math, convert_tables, discover_pages, label, pandoc, rewrite_links,
 )
 
@@ -34,6 +35,7 @@ def add_review_links(text, path):
     if count != 1:
         raise ValueError(f'Check the chapter summary in {path}')
     nav = f'[Chapter summary](#{summary}) · [Additional exercises](#{target})'
+    nav += chapter_question(path)
     return re.sub(r'^# .+$', lambda m: f'{m[0]}\n\n{nav}', text, count=1, flags=re.M)
 
 

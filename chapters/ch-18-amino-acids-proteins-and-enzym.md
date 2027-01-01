@@ -4,6 +4,12 @@
 
 [Chapter summary](#review-18-summary) · [Additional exercises](#review-18-practice)
 
+```{admonition} Which groups connect two amino acids in a peptide?
+:class: dropdown qp-review qp-chapter
+
+A carboxyl group of one joins an amino group of the other through an amide bond.
+```
+
 ````````````{important} Opening Essay
 
 The 1923 Nobel Prize in Medicine or Physiology was awarded to Frederick Grant Banting and John James Richard Macleod for their discovery of the protein *insulin*. In 1958, the Nobel Prize in Chemistry was awarded to Frederick Sanger for his discoveries concerning the structure of proteins and, in particular, the structure of insulin. What is so important about insulin that two Nobel Prizes have been awarded for work on this protein?

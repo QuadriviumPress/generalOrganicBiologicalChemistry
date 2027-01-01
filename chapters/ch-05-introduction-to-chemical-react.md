@@ -4,6 +4,12 @@
 
 [Chapter summary](#review-05-summary) · [Additional exercises](#review-05-practice)
 
+```{admonition} Why can a reaction in an open vessel appear to lose mass?
+:class: dropdown qp-review qp-chapter
+
+A gaseous product may leave the vessel. Include that gas in the mass balance.
+```
+
 ````````````{important} Opening Essay
 
 Although yeast has been used for thousands of years, its true nature has been known only for the last two centuries. Yeasts are single-celled fungi. About 1,000 species are recognized, but the most common species is *Saccharomyces cerevisiae*, which is used in bread making. Other species are used for the fermentation of alcoholic beverages. Some species can cause infections in humans.

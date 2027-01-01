@@ -4,6 +4,12 @@
 
 [Chapter summary](#review-10-summary) · [Additional exercises](#review-10-practice)
 
+```{admonition} What remains when an acid donates a proton?
+:class: dropdown qp-review qp-chapter
+
+Its conjugate base has one fewer hydrogen nucleus and one unit less positive charge.
+```
+
 ````````````{important} Opening Essay
 
 One of the most concentrated acids in the body is stomach acid, which can be approximated as a 0.05 M hydrochloric acid solution. Special cells in the stomach wall secrete this acid, along with special enzymes, as part of the digestion process. In a laboratory, a 0.05 M solution of hydrochloric acid would dissolve some metals. How does the stomach survive the presence of such a reactive acid?

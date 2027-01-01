@@ -1,5 +1,11 @@
 # Sources and Attribution
 
+## Study questions in this edition
+
+QuadriviumPress added the three Quick review questions on the starting page
+and the opening question and explanation in each chapter. These additions
+leave the source exercises and their numbering unchanged.
+
 ## Primary text
 
 This edition adapts [Introduction to Chemistry: General, Organic, and Biological, version 1.0](https://2012books.lardbucket.org/books/introduction-to-chemistry-general-organic-and-biological/), preserved by Andy Schmitz on December 29, 2012. The [offline archive](https://2012books.lardbucket.org/zips/introduction-to-chemistry-general-organic-and-biological.zip) was retrieved November 2, 2026; SHA-256: `47dd229428df6206601a9ebd8fdf0cce789a9d60da0951ad99b94cb3da46c329`.
