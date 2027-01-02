@@ -2,7 +2,7 @@
 
 # Chapter 11 Nuclear Chemistry
 
-[Chapter summary](#review-11-summary) · [Additional exercises](#review-11-practice)
+[Chapter summary](#review-11-summary) · [Additional exercises](#review-11-practice) · [Before you move on](#check-11)
 
 ```{admonition} How does alpha decay change the mass number?
 :class: dropdown qp-review qp-chapter
@@ -1067,3 +1067,10 @@ Radioactive processes occur with simultaneous changes in energy. This **nuclear 
 [^chem-16]: A weapon that depends on a nuclear chain reaction to generate immense forces.
 
 [^chem-17]: A nuclear process in which small nuclei are combined into larger nuclei, releasing energy.
+
+(check-11)=
+## Before you move on
+
+What fraction of a radioactive sample remains after three half-lives?
+
+Next · [Chapter 12 Organic Chemistry: Alkanes and Halogenated Hydrocarbons](ch-12-organic-chemistry-alkanes-and-.md)

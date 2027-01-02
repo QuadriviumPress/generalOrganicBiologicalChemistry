@@ -2,7 +2,7 @@
 
 # Chapter 3 Ionic Bonding and Simple Ionic Compounds
 
-[Chapter summary](#review-03-summary) · [Additional exercises](#review-03-practice)
+[Chapter summary](#review-03-summary) · [Additional exercises](#review-03-practice) · [Before you move on](#check-03)
 
 ```{admonition} What ratio of aluminum ions to oxide ions gives a neutral compound?
 :class: dropdown qp-review qp-chapter
@@ -1687,3 +1687,10 @@ The **formula mass** of an ionic compound is the sum of the masses of each indiv
 [^chem-14]: The system of indicating a cation's charge with roman numerals.
 
 [^chem-15]: The sum of the masses of the elements in the formula of an ionic compound.
+
+(check-03)=
+## Before you move on
+
+What ratio of magnesium ions to chloride ions gives a neutral compound?
+
+Next · [Chapter 4 Covalent Bonding and Simple Molecular Compounds](ch-04-covalent-bonding-and-simple-mo.md)

@@ -2,7 +2,7 @@
 
 # Chapter 17 Lipids
 
-[Chapter summary](#review-17-summary) · [Additional exercises](#review-17-practice)
+[Chapter summary](#review-17-summary) · [Additional exercises](#review-17-practice) · [Before you move on](#check-17)
 
 ```{admonition} Why can phospholipids form bilayers in water?
 :class: dropdown qp-review qp-chapter
@@ -1111,3 +1111,10 @@ Most lipids can be saponified, but some, such as **steroids**, cannot be saponif
 [^chem-27]: A steroid that is found in mammals.
 
 [^chem-28]: The yellowish green liquid produced in the liver.
+
+(check-17)=
+## Before you move on
+
+Why do phospholipids form bilayers in water?
+
+Next · [Chapter 18 Amino Acids, Proteins, and Enzymes](ch-18-amino-acids-proteins-and-enzym.md)

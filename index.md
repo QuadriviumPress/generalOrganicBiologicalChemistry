@@ -2,6 +2,10 @@
 
 Chemistry connects the materials around us with the molecules and reactions of living systems. This complete introductory textbook develops those connections in twenty chapters, moving from measurement, atoms, and chemical bonding to organic compounds, biomolecules, and metabolism.
 
+## Who this book is for
+
+Students preparing for health science courses can start here with basic algebra and experience working with ratios. You will follow the chemistry of atoms and bonds through to the behavior of proteins and other biological molecules.
+
 ## Start reading
 
 Begin with [Chemistry, Matter, and Measurement](chapters/ch-01-chemistry-matter-and-measureme.md).
@@ -22,7 +26,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 Calcium carries two positive charges. Each chloride carries one negative charge, so two chlorides give a neutral formula unit.
 
-[Review ionic bonding](chapters/ch-03-ionic-bonding-and-simple-ionic.md)
+[Review charge balance in ionic formulas](chapters/ch-03-ionic-bonding-and-simple-ionic.md#src-gob-ch03-s03)
 ```
 
 ```{admonition} Can two hydrocarbons with the same molecular formula have different structures?
@@ -30,7 +34,7 @@ Calcium carries two positive charges. Each chloride carries one negative charge,
 
 Yes. Four carbon atoms can form a straight chain or a branched one. Both arrangements can carry ten hydrogens.
 
-[Review hydrocarbons](chapters/ch-12-organic-chemistry-alkanes-and-.md)
+[Review branched alkanes and isomers](chapters/ch-12-organic-chemistry-alkanes-and-.md#quick-review-2)
 ```
 
 ```{admonition} Why might an enzyme lose activity even if its amino acid sequence stays intact?
@@ -38,7 +42,7 @@ Yes. Four carbon atoms can form a straight chain or a branched one. Both arrange
 
 Folding brings residues together to form the active site. A change in shape can disrupt that site while leaving the sequence intact.
 
-[Review proteins and enzymes](chapters/ch-18-amino-acids-proteins-and-enzym.md)
+[Review protein denaturation](chapters/ch-18-amino-acids-proteins-and-enzym.md#quick-review-3)
 ```
 
 ```{note} About this edition

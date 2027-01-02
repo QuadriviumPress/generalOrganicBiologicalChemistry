@@ -2,7 +2,7 @@
 
 # Chapter 18 Amino Acids, Proteins, and Enzymes
 
-[Chapter summary](#review-18-summary) · [Additional exercises](#review-18-practice)
+[Chapter summary](#review-18-summary) · [Additional exercises](#review-18-practice) · [Before you move on](#check-18)
 
 ```{admonition} Which groups connect two amino acids in a peptide?
 :class: dropdown qp-review qp-chapter
@@ -933,6 +933,7 @@ Credit: QuadriviumPress; [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/
 The *primary structure* consists of the specific amino acid sequence. The resulting peptide chain can twist into an α-helix, which is one type of *secondary structure*. This helical segment is incorporated into the *tertiary structure* of the folded polypeptide chain. The single polypeptide chain is a subunit that constitutes the *quaternary structure* of a protein, such as hemoglobin that has four polypeptide chains.
 ``````````
 
+(quick-review-3)=
 ### Denaturation of Proteins
 
 The highly organized structures of proteins are truly masterworks of chemical architecture. But highly organized structures tend to have a certain delicacy, and this is true of proteins. Denaturation[^chem-18] is the term used for any change in the three-dimensional structure of a protein that renders it incapable of performing its assigned function. A denatured protein cannot do its job. (Sometimes denaturation is equated with the precipitation or coagulation of a protein; our definition is a bit broader.) A wide variety of reagents and conditions, such as heat, organic compounds, pH changes, and heavy metal ions can cause protein denaturation ([Table 18.4 \"Protein Denaturation Methods\"](/chapters/ch-18-amino-acids-proteins-and-enzym.md#src-gob-ch18-s04-s02-t01)).
@@ -1953,3 +1954,10 @@ Simple enzymes consist entirely of one or more amino acid chains. Complex enzyme
 [^chem-33]: An organic compound that is essential in very small amounts for the maintenance of normal metabolism.
 
 [^chem-34]: A substance that prevents oxidation.
+
+(check-18)=
+## Before you move on
+
+How could a change in pH affect the shape of a protein?
+
+Next · [Chapter 19 Nucleic Acids](ch-19-nucleic-acids.md)

@@ -2,7 +2,7 @@
 
 # Chapter 6 Quantities in Chemical Reactions
 
-[Chapter summary](#review-06-summary) · [Additional exercises](#review-06-practice)
+[Chapter summary](#review-06-summary) · [Additional exercises](#review-06-practice) · [Before you move on](#check-06)
 
 ```{admonition} Do equal masses of water and carbon dioxide contain equal numbers of molecules?
 :class: dropdown qp-review qp-chapter
@@ -1104,3 +1104,10 @@ Chemical reactions list reactants and products in molar amounts, not just molecu
 [^chem-5]: A stoichiometry calculation converting between masses and moles of different substances in a chemical reaction.
 
 [^chem-6]: A stoichiometry calculation converting between the mass of one substance and the mass of a different substance in a chemical reaction.
+
+(check-06)=
+## Before you move on
+
+How would you convert a mass of reactant to moles of product?
+
+Next · [Chapter 7 Energy and Chemical Processes](ch-07-energy-and-chemical-processes.md)

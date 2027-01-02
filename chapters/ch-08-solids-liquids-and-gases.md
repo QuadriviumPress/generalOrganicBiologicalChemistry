@@ -2,7 +2,7 @@
 
 # Chapter 8 Solids, Liquids, and Gases
 
-[Chapter summary](#review-08-summary) · [Additional exercises](#review-08-practice)
+[Chapter summary](#review-08-summary) · [Additional exercises](#review-08-practice) · [Before you move on](#check-08)
 
 ```{admonition} Which state is easiest to compress?
 :class: dropdown qp-review qp-chapter
@@ -1085,3 +1085,10 @@ There are several simple relationships between the variables used to describe a 
 [^chem-25]: The constant that appears in the ideal gas law.
 
 [^chem-26]: 273 K (0°C) and 1.00 atm pressure.
+
+(check-08)=
+## Before you move on
+
+How does the spacing of particles change when a liquid boils?
+
+Next · [Chapter 9 Solutions](ch-09-solutions.md)

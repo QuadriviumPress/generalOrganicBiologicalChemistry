@@ -2,7 +2,7 @@
 
 # Chapter 13 Unsaturated and Aromatic Hydrocarbons
 
-[Chapter summary](#review-13-summary) · [Additional exercises](#review-13-practice)
+[Chapter summary](#review-13-summary) · [Additional exercises](#review-13-practice) · [Before you move on](#check-13)
 
 ```{admonition} Why is ethene unsaturated?
 :class: dropdown qp-review qp-chapter
@@ -1754,3 +1754,10 @@ A **polycyclic aromatic hydrocarbon (PAH)** has fused benzene rings sharing a co
 [^chem-16]: A group derived from an aromatic hydrocarbon by the removal of a hydrogen atom.
 
 [^chem-17]: An aromatic hydrocarbon consisting of fused benzene rings sharing a common side.
+
+(check-13)=
+## Before you move on
+
+What happens to the carbon–carbon bond when hydrogen adds to an alkene?
+
+Next · [Chapter 14 Organic Compounds of Oxygen](ch-14-organic-compounds-of-oxygen.md)

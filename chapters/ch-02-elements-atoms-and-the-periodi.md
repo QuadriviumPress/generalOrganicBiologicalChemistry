@@ -2,7 +2,7 @@
 
 # Chapter 2 Elements, Atoms, and the Periodic Table
 
-[Chapter summary](#review-02-summary) · [Additional exercises](#review-02-practice)
+[Chapter summary](#review-02-summary) · [Additional exercises](#review-02-practice) · [Before you move on](#check-02)
 
 ```{admonition} What distinguishes two isotopes of carbon?
 :class: dropdown qp-review qp-chapter
@@ -1785,3 +1785,10 @@ The periodic table helps us understand trends in some of the properties of atoms
 [^chem-29]: An element in the two rows beneath the main body on the periodic table. Such metals are also called the lanthanide and actinide elements.
 
 [^chem-30]: The approximate size of an atom.
+
+(check-02)=
+## Before you move on
+
+How do two isotopes of the same element differ?
+
+Next · [Chapter 3 Ionic Bonding and Simple Ionic Compounds](ch-03-ionic-bonding-and-simple-ionic.md)

@@ -2,7 +2,7 @@
 
 # Chapter 10 Acids and Bases
 
-[Chapter summary](#review-10-summary) · [Additional exercises](#review-10-practice)
+[Chapter summary](#review-10-summary) · [Additional exercises](#review-10-practice) · [Before you move on](#check-10)
 
 ```{admonition} What remains when an acid donates a proton?
 :class: dropdown qp-review qp-chapter
@@ -1164,3 +1164,10 @@ The **pH** scale is a scale used to express the concentration of hydrogen ions i
 [^chem-14]: A solution that resists dramatic changes in pH.
 
 [^chem-15]: The amount of strong acid or base a buffer can counteract.
+
+(check-10)=
+## Before you move on
+
+Identify the conjugate acid and base in a proton transfer.
+
+Next · [Chapter 11 Nuclear Chemistry](ch-11-nuclear-chemistry.md)

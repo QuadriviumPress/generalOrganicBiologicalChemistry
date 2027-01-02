@@ -2,7 +2,7 @@
 
 # Chapter 14 Organic Compounds of Oxygen
 
-[Chapter summary](#review-14-summary) · [Additional exercises](#review-14-practice)
+[Chapter summary](#review-14-summary) · [Additional exercises](#review-14-practice) · [Before you move on](#check-14)
 
 ```{admonition} What distinguishes a ketone from an aldehyde?
 :class: dropdown qp-review qp-chapter
@@ -2377,3 +2377,10 @@ A **thiol** is a compound with an SH functional group.
 [^chem-11]: An organic compound with a carbonyl functional group that has a hydrogen atom attached and either a hydrocarbon group or a second hydrogen atom.
 
 [^chem-12]: A compound with an SH functional group.
+
+(check-14)=
+## Before you move on
+
+How can you distinguish an alcohol from an ether in a structural formula?
+
+Next · [Chapter 15 Organic Acids and Bases and Some of Their Derivatives](ch-15-organic-acids-and-bases-and-so.md)

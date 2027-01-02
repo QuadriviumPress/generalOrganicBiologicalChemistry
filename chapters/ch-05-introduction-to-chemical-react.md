@@ -2,7 +2,7 @@
 
 # Chapter 5 Introduction to Chemical Reactions
 
-[Chapter summary](#review-05-summary) · [Additional exercises](#review-05-practice)
+[Chapter summary](#review-05-summary) · [Additional exercises](#review-05-practice) · [Before you move on](#check-05)
 
 ```{admonition} Why can a reaction in an open vessel appear to lose mass?
 :class: dropdown qp-review qp-chapter
@@ -1168,3 +1168,10 @@ Oxidation-reduction reactions are common in organic and biological chemistry. **
 [^chem-21]: A substance in foods that acts as a reducing agent.
 
 [^chem-22]: The process by which plants use solar energy to convert carbon dioxide and water to glucose.
+
+(check-05)=
+## Before you move on
+
+How can you tell whether a reaction equation conserves each element?
+
+Next · [Chapter 6 Quantities in Chemical Reactions](ch-06-quantities-in-chemical-reactio.md)

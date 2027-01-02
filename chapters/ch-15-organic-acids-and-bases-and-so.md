@@ -2,7 +2,7 @@
 
 # Chapter 15 Organic Acids and Bases and Some of Their Derivatives
 
-[Chapter summary](#review-15-summary) · [Additional exercises](#review-15-practice)
+[Chapter summary](#review-15-summary) · [Additional exercises](#review-15-practice) · [Before you move on](#check-15)
 
 ```{admonition} Why can an amine accept a proton?
 :class: dropdown qp-review qp-chapter
@@ -2786,3 +2786,10 @@ Organic compounds containing a carbonyl group bonded to a nitrogen atom are amid
 [^chem-14]: A nitrogen-containing organic compound obtained from plants that has physiological properties.
 
 [^chem-15]: A condensation polymer in which the monomer units are joined by an amide linkage.
+
+(check-15)=
+## Before you move on
+
+Which groups react to form an ester?
+
+Next · [Chapter 16 Carbohydrates](ch-16-carbohydrates.md)

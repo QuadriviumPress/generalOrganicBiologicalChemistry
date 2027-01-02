@@ -2,7 +2,7 @@
 
 # Chapter 7 Energy and Chemical Processes
 
-[Chapter summary](#review-07-summary) · [Additional exercises](#review-07-practice)
+[Chapter summary](#review-07-summary) · [Additional exercises](#review-07-practice) · [Before you move on](#check-07)
 
 ```{admonition} Does breaking a chemical bond release energy?
 :class: dropdown qp-review qp-chapter
@@ -959,3 +959,10 @@ Even complex biochemical reactions have to follow the rules of simple chemistry,
 [^chem-17]: Building blocks of structural tissues, like muscle and skin.
 
 [^chem-18]: A compound, composed largely of hydrocarbon chains, that supplies energy for the body.
+
+(check-07)=
+## Before you move on
+
+Explain why a catalyst can speed up a reaction without changing its overall energy change.
+
+Next · [Chapter 8 Solids, Liquids, and Gases](ch-08-solids-liquids-and-gases.md)

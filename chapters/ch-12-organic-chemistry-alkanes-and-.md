@@ -2,7 +2,7 @@
 
 # Chapter 12 Organic Chemistry: Alkanes and Halogenated Hydrocarbons
 
-[Chapter summary](#review-12-summary) · [Additional exercises](#review-12-practice)
+[Chapter summary](#review-12-summary) · [Additional exercises](#review-12-practice) · [Before you move on](#check-12)
 
 ```{admonition} How many hydrogens accompany five carbons in an acyclic alkane?
 :class: dropdown qp-review qp-chapter
@@ -289,6 +289,7 @@ The principle of homology allows us to write a general formula for alkanes: C<su
 
 2.  
 
+(quick-review-2)=
 ## 12.3 Branched-Chain Alkanes
 
 ````````````{note} Learning Objective
@@ -1741,3 +1742,10 @@ Alkanes react with halogens by substituting one or more halogen atoms for hydrog
 [^chem-15]: A hydrocarbon with a ring of carbon atoms.
 
 [^chem-16]: A cyclic hydrocarbon with only single bonds.
+
+(check-12)=
+## Before you move on
+
+Draw the two carbon skeletons possible for a four-carbon alkane.
+
+Next · [Chapter 13 Unsaturated and Aromatic Hydrocarbons](ch-13-unsaturated-and-aromatic-hydro.md)

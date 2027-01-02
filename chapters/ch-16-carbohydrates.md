@@ -2,7 +2,7 @@
 
 # Chapter 16 Carbohydrates
 
-[Chapter summary](#review-16-summary) · [Additional exercises](#review-16-practice)
+[Chapter summary](#review-16-summary) · [Additional exercises](#review-16-practice) · [Before you move on](#check-16)
 
 ```{admonition} How many sugar units does hydrolysis of a disaccharide yield?
 :class: dropdown qp-review qp-chapter
@@ -1295,3 +1295,10 @@ The disaccharide *sucrose* (table sugar) consists of a glucose unit and a fructo
 [^chem-21]: A linear polymer of glucose units found in starch.
 
 [^chem-22]: A branched polymer of glucose units found in starch.
+
+(check-16)=
+## Before you move on
+
+How would you distinguish a monosaccharide from a disaccharide in a diagram?
+
+Next · [Chapter 17 Lipids](ch-17-lipids.md)

@@ -2,7 +2,7 @@
 
 # Chapter 19 Nucleic Acids
 
-[Chapter summary](#review-19-summary) · [Additional exercises](#review-19-practice)
+[Chapter summary](#review-19-summary) · [Additional exercises](#review-19-practice) · [Before you move on](#check-19)
 
 ```{admonition} Which DNA base pairs with guanine?
 :class: dropdown qp-review qp-chapter
@@ -1220,3 +1220,10 @@ The general term for any change in the genetic code in an organism's DNA is **mu
 [^chem-22]: An infectious agent that is much smaller and simpler than bacteria.
 
 [^chem-23]: An RNA virus that directs the synthesis of a DNA copy in the host cell.
+
+(check-19)=
+## Before you move on
+
+What information does one strand of DNA give you about the other?
+
+Next · [Chapter 20 Energy Metabolism](ch-20-energy-metabolism.md)

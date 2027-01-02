@@ -2,7 +2,7 @@
 
 # Chapter 1 Chemistry, Matter, and Measurement
 
-[Chapter summary](#review-01-summary) · [Additional exercises](#review-01-practice)
+[Chapter summary](#review-01-summary) · [Additional exercises](#review-01-practice) · [Before you move on](#check-01)
 
 ```{admonition} Does cutting a uniform metal block in half change its density?
 :class: dropdown qp-review qp-chapter
@@ -1932,3 +1932,10 @@ Chemistry uses SI, a system of units based on seven **basic units**. The most im
 [^chem-34]: A fraction that has equivalent quantities in the numerator and the denominator but expressed in different units.
 
 [^chem-35]: A number that is defined or counted.
+
+(check-01)=
+## Before you move on
+
+How would you measure the density of an irregular solid that sinks in water?
+
+Next · [Chapter 2 Elements, Atoms, and the Periodic Table](ch-02-elements-atoms-and-the-periodi.md)

@@ -2,7 +2,7 @@
 
 # Chapter 9 Solutions
 
-[Chapter summary](#review-09-summary) · [Additional exercises](#review-09-practice)
+[Chapter summary](#review-09-summary) · [Additional exercises](#review-09-practice) · [Before you move on](#check-09)
 
 ```{admonition} What happens to molarity when a solution doubles in volume with no loss of solute?
 :class: dropdown qp-review qp-chapter
@@ -1347,3 +1347,10 @@ Solutions have properties that differ from those of the pure solvent. Some of th
 [^chem-33]: The tendency for solvent molecules to move from the more dilute solution to the more concentrated solution until the concentrations of the two solutions are equal.
 
 [^chem-34]: A way of reporting the total number of particles in a solution to determine the osmotic pressure.
+
+(check-09)=
+## Before you move on
+
+Which quantity stays constant when you dilute a solution with water?
+
+Next · [Chapter 10 Acids and Bases](ch-10-acids-and-bases.md)

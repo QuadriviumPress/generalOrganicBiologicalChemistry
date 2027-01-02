@@ -2,7 +2,7 @@
 
 # Chapter 4 Covalent Bonding and Simple Molecular Compounds
 
-[Chapter summary](#review-04-summary) · [Additional exercises](#review-04-practice)
+[Chapter summary](#review-04-summary) · [Additional exercises](#review-04-practice) · [Before you move on](#check-04)
 
 ```{admonition} How many electron pairs form a double bond?
 :class: dropdown qp-review qp-chapter
@@ -1780,3 +1780,10 @@ The mass of a molecule is called its **molecular mass** and is the sum of the ma
 [^chem-23]: A functional group that contains a carbon--oxygen double bond and an OH group also attached to the same carbon atom.
 
 [^chem-24]: An organic compound that has a carboxyl functional group.
+
+(check-04)=
+## Before you move on
+
+Draw a Lewis structure and check its total valence electron count.
+
+Next · [Chapter 5 Introduction to Chemical Reactions](ch-05-introduction-to-chemical-react.md)

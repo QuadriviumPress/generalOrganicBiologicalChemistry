@@ -2,7 +2,7 @@
 
 # Chapter 20 Energy Metabolism
 
-[Chapter summary](#review-20-summary) · [Additional exercises](#review-20-practice)
+[Chapter summary](#review-20-summary) · [Additional exercises](#review-20-practice) · [Before you move on](#check-20)
 
 ```{admonition} Why does a cell couple some reactions to ATP hydrolysis?
 :class: dropdown qp-review qp-chapter
@@ -1657,3 +1657,8 @@ The first step in amino acid catabolism is separation of the amino group from th
 [^chem-18]: An amino acid that can form any of the intermediates of carbohydrate metabolism and subsequently be converted to glucose.
 
 [^chem-19]: An amino acid that is converted to acetoacetyl-CoA or acetyl-CoA, which can be used for the synthesis of ketone bodies but not glucose.
+
+(check-20)=
+## Before you move on
+
+Trace the fate of one carbon atom from glucose through aerobic respiration.

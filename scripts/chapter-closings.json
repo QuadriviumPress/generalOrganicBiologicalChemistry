@@ -1,0 +1,87 @@
+{
+  "ch-01-chemistry-matter-and-measureme.md": {
+    "prompt": "How would you measure the density of an irregular solid that sinks in water?",
+    "next": "[Chapter 2 Elements, Atoms, and the Periodic Table](ch-02-elements-atoms-and-the-periodi.md)"
+  },
+  "ch-02-elements-atoms-and-the-periodi.md": {
+    "prompt": "How do two isotopes of the same element differ?",
+    "next": "[Chapter 3 Ionic Bonding and Simple Ionic Compounds](ch-03-ionic-bonding-and-simple-ionic.md)"
+  },
+  "ch-03-ionic-bonding-and-simple-ionic.md": {
+    "prompt": "What ratio of magnesium ions to chloride ions gives a neutral compound?",
+    "next": "[Chapter 4 Covalent Bonding and Simple Molecular Compounds](ch-04-covalent-bonding-and-simple-mo.md)"
+  },
+  "ch-04-covalent-bonding-and-simple-mo.md": {
+    "prompt": "Draw a Lewis structure and check its total valence electron count.",
+    "next": "[Chapter 5 Introduction to Chemical Reactions](ch-05-introduction-to-chemical-react.md)"
+  },
+  "ch-05-introduction-to-chemical-react.md": {
+    "prompt": "How can you tell whether a reaction equation conserves each element?",
+    "next": "[Chapter 6 Quantities in Chemical Reactions](ch-06-quantities-in-chemical-reactio.md)"
+  },
+  "ch-06-quantities-in-chemical-reactio.md": {
+    "prompt": "How would you convert a mass of reactant to moles of product?",
+    "next": "[Chapter 7 Energy and Chemical Processes](ch-07-energy-and-chemical-processes.md)"
+  },
+  "ch-07-energy-and-chemical-processes.md": {
+    "prompt": "Explain why a catalyst can speed up a reaction without changing its overall energy change.",
+    "next": "[Chapter 8 Solids, Liquids, and Gases](ch-08-solids-liquids-and-gases.md)"
+  },
+  "ch-08-solids-liquids-and-gases.md": {
+    "prompt": "How does the spacing of particles change when a liquid boils?",
+    "next": "[Chapter 9 Solutions](ch-09-solutions.md)"
+  },
+  "ch-09-solutions.md": {
+    "prompt": "Which quantity stays constant when you dilute a solution with water?",
+    "next": "[Chapter 10 Acids and Bases](ch-10-acids-and-bases.md)"
+  },
+  "ch-10-acids-and-bases.md": {
+    "prompt": "Identify the conjugate acid and base in a proton transfer.",
+    "next": "[Chapter 11 Nuclear Chemistry](ch-11-nuclear-chemistry.md)"
+  },
+  "ch-11-nuclear-chemistry.md": {
+    "prompt": "What fraction of a radioactive sample remains after three half-lives?",
+    "next": "[Chapter 12 Organic Chemistry: Alkanes and Halogenated Hydrocarbons](ch-12-organic-chemistry-alkanes-and-.md)"
+  },
+  "ch-12-organic-chemistry-alkanes-and-.md": {
+    "prompt": "Draw the two carbon skeletons possible for a four-carbon alkane.",
+    "next": "[Chapter 13 Unsaturated and Aromatic Hydrocarbons](ch-13-unsaturated-and-aromatic-hydro.md)",
+    "anchors": {
+      "## 12.3 Branched-Chain Alkanes": "quick-review-2"
+    }
+  },
+  "ch-13-unsaturated-and-aromatic-hydro.md": {
+    "prompt": "What happens to the carbon–carbon bond when hydrogen adds to an alkene?",
+    "next": "[Chapter 14 Organic Compounds of Oxygen](ch-14-organic-compounds-of-oxygen.md)"
+  },
+  "ch-14-organic-compounds-of-oxygen.md": {
+    "prompt": "How can you distinguish an alcohol from an ether in a structural formula?",
+    "next": "[Chapter 15 Organic Acids and Bases and Some of Their Derivatives](ch-15-organic-acids-and-bases-and-so.md)"
+  },
+  "ch-15-organic-acids-and-bases-and-so.md": {
+    "prompt": "Which groups react to form an ester?",
+    "next": "[Chapter 16 Carbohydrates](ch-16-carbohydrates.md)"
+  },
+  "ch-16-carbohydrates.md": {
+    "prompt": "How would you distinguish a monosaccharide from a disaccharide in a diagram?",
+    "next": "[Chapter 17 Lipids](ch-17-lipids.md)"
+  },
+  "ch-17-lipids.md": {
+    "prompt": "Why do phospholipids form bilayers in water?",
+    "next": "[Chapter 18 Amino Acids, Proteins, and Enzymes](ch-18-amino-acids-proteins-and-enzym.md)"
+  },
+  "ch-18-amino-acids-proteins-and-enzym.md": {
+    "prompt": "How could a change in pH affect the shape of a protein?",
+    "next": "[Chapter 19 Nucleic Acids](ch-19-nucleic-acids.md)",
+    "anchors": {
+      "### Denaturation of Proteins": "quick-review-3"
+    }
+  },
+  "ch-19-nucleic-acids.md": {
+    "prompt": "What information does one strand of DNA give you about the other?",
+    "next": "[Chapter 20 Energy Metabolism](ch-20-energy-metabolism.md)"
+  },
+  "ch-20-energy-metabolism.md": {
+    "prompt": "Trace the fate of one carbon atom from glucose through aerobic respiration."
+  }
+}
