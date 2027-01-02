@@ -26,7 +26,7 @@
     "mystmd": "1.15.0",
     "sharp": "0.35.6",
     "yaml": "2.9.1",
-    "@quadriviumpress/myst-media": "1.4.0",
-    "@quadriviumpress/myst-tools": "2.16.0"
+    "@quadriviumpress/myst-media": "1.4.1",
+    "@quadriviumpress/myst-tools": "2.17.0"
   }
 }
