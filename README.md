@@ -2,7 +2,7 @@
 
 A complete MyST Markdown adaptation of the 2012 version 1.0 textbook: **20 chapters, three front-matter pages, and the periodic-table appendix**. Built from QuadriviumPress's `opiniatedMystmdBookTemplate`, following the `introductoryChemistry` and `generalChemistry` editions.
 
-The text covers general chemistry, organic compounds, carbohydrates, lipids, proteins, enzymes, nucleic acids, and metabolism. Stock photographs and permission-only images are replaced with credited open images and original SVG teaching diagrams. See [the figure audit](FIGURE-AUDIT.md), [image credits](image-credits.md), and [validation report](QA-REPORT.md).
+The text covers general chemistry, organic compounds, carbohydrates, lipids, proteins, enzymes, nucleic acids, and metabolism. Stock photographs and permission-only images are replaced with credited open images and original SVG teaching diagrams. See [the figure audit](FIGURE-AUDIT.md), [image credits](image-credits.md), and [November 2026 validation report](https://github.com/QuadriviumPress/generalOrganicBiologicalChemistry/blob/8d902388d77735339c0dd12250203ade79f40cbc/QA-REPORT.md).
 
 ## Build
 
