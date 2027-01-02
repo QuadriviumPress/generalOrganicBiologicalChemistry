@@ -2,7 +2,7 @@
 
 # Chapter 12 Organic Chemistry: Alkanes and Halogenated Hydrocarbons
 
-[Chapter summary](#review-12-summary) · [Additional exercises](#review-12-practice) · [Before you move on](#check-12)
+[Chapter summary](#review-12-summary) · [Additional exercises](#review-12-practice) · [Recognizing structural isomers](#worked-12) · [Before you move on](#check-12)
 
 ```{admonition} How many hydrogens accompany five carbons in an acyclic alkane?
 :class: dropdown qp-review qp-chapter
@@ -1742,6 +1742,27 @@ Alkanes react with halogens by substituting one or more halogen atoms for hydrog
 [^chem-15]: A hydrocarbon with a ring of carbon atoms.
 
 [^chem-16]: A cyclic hydrocarbon with only single bonds.
+
+(worked-12)=
+## Recognizing structural isomers
+
+**Quick reference** — Acyclic saturated hydrocarbons have formula $\mathrm{C}_n\mathrm{H}_{2n+2}$. Connectivity distinguishes structural isomers.
+
+```{admonition} Worked example
+**Problem** — Do a chain of four carbons and a central carbon bonded to three methyl groups have the same formula when saturated?
+
+**Strategy** — Complete four bonds at every carbon.
+
+**Solution** — The chain has $3+2+2+3=10$ hydrogens. The branched structure has $1+3(3)=10$. Both are $\mathrm{C_4H_{10}}$.
+
+**Check** — The formula predicts $2(4)+2=10$ hydrogens.
+```
+
+```{warning} Common mistake
+Rotating a drawing preserves connectivity. Look for a carbon with three carbon neighbors to identify the branched isomer.
+```
+
+**Explore further** — See [organic structures](https://quadriviumpress.com/generalChemistry/ch-24-organic-compounds/) in *General Chemistry: Principles, Patterns, and Applications*.
 
 (check-12)=
 ## Before you move on

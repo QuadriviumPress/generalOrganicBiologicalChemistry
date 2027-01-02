@@ -17,6 +17,8 @@ Try the skill-building exercises after the examples. Use the additional exercise
 
 The text includes selected answers. The [preface](front/preface.md) explains the course's scope.
 
+**Worked examples** · [Balancing ionic charges](chapters/ch-03-ionic-bonding-and-simple-ionic.md#worked-03) · [Diluting a stock solution](chapters/ch-09-solutions.md#worked-09) · [Recognizing structural isomers](chapters/ch-12-organic-chemistry-alkanes-and-.md#worked-12)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.

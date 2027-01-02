@@ -2,7 +2,7 @@
 
 # Chapter 9 Solutions
 
-[Chapter summary](#review-09-summary) · [Additional exercises](#review-09-practice) · [Before you move on](#check-09)
+[Chapter summary](#review-09-summary) · [Additional exercises](#review-09-practice) · [Diluting a stock solution](#worked-09) · [Before you move on](#check-09)
 
 ```{admonition} What happens to molarity when a solution doubles in volume with no loss of solute?
 :class: dropdown qp-review qp-chapter
@@ -1347,6 +1347,27 @@ Solutions have properties that differ from those of the pure solvent. Some of th
 [^chem-33]: The tendency for solvent molecules to move from the more dilute solution to the more concentrated solution until the concentrations of the two solutions are equal.
 
 [^chem-34]: A way of reporting the total number of particles in a solution to determine the osmotic pressure.
+
+(worked-09)=
+## Diluting a stock solution
+
+**Quick reference** — When dilution conserves solute, $C_1V_1=C_2V_2$ with matching volume units.
+
+```{admonition} Worked example
+**Problem** — How much 0.80 M stock gives 200 mL of 0.10 M solution?
+
+**Strategy** — Find the fraction of the final volume that must come from the stock.
+
+**Solution** — The fraction is $0.10/0.80=1/8$. Use 25 mL of stock and bring the total volume to 200 mL.
+
+**Check** — Both solutions contain 0.020 mol of solute.
+```
+
+```{warning} Common mistake
+Adding 200 mL of solvent would overshoot the specified final volume.
+```
+
+**Explore further** — See [concentration and dilution](https://quadriviumpress.com/introductoryChemistry/ch-11-s03-dilutions-and-concentrations/) in *Introductory Chemistry*.
 
 (check-09)=
 ## Before you move on

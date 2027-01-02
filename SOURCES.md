@@ -38,4 +38,4 @@ The web edition adds internal navigation links to existing chapter-end practice 
 
 ## Study aids
 
-QuadriviumPress added the audience guide, review links, and closing prompts. The importer reads the prompts, onward links, and additional section anchors from `scripts/chapter-closings.json`. Edit that file alongside the chapter Markdown when updating these study aids.
+QuadriviumPress added the audience guide, review links, and closing prompts. The importer reads the worked examples, prompts, onward links, and additional section anchors from `scripts/chapter-closings.json`. Edit that file alongside the chapter Markdown when updating these study aids.

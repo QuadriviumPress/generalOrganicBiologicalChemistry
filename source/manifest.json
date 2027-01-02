@@ -74,7 +74,7 @@
       "questions": 119,
       "answers": 90,
       "source_sha256": "15c7379a5f4411b0519e33b95f50ed651719fe5c0333f2ebe5bee7851c696450",
-      "markdown_sha256": "fff3e2b50257ec44bfee82c0d172d1d56915c38677b695869bc82fd5b394eb64"
+      "markdown_sha256": "a7df0b764ace0b859146c0bcf938f8e629e090caa58f52f6117874e1b80cc8b2"
     },
     {
       "source": "s07-covalent-bonding-and-simple-mo.html",
@@ -146,7 +146,7 @@
       "questions": 94,
       "answers": 76,
       "source_sha256": "a831293df6de57ed236899c1d681d5f3f3578f437f577ef61c458a1d848390d4",
-      "markdown_sha256": "bd8c58106e103385fa034d3eae0c2d820b3f9cc208f0e6f2953eb42471db0895"
+      "markdown_sha256": "dc43d90416149c5c4eca7efd30744a2c809faa457a7de521eb48b04b9ca28e42"
     },
     {
       "source": "s13-acids-and-bases.html",
@@ -182,7 +182,7 @@
       "questions": 78,
       "answers": 67,
       "source_sha256": "fee75e34f76357795c0cb4c164ff41000eeeec1f8c7e4c1e44896158fba2fced",
-      "markdown_sha256": "39942ecd01f4fa2845b2578b9e6c11f094896092d1e6f2f0607338f2e4d7715c"
+      "markdown_sha256": "47bc80067fc081513de32bd8c6e24251424b556ade2718e009ff88d33829be97"
     },
     {
       "source": "s16-unsaturated-and-aromatic-hydro.html",

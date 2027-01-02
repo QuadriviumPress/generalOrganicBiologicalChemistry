@@ -9,7 +9,11 @@
   },
   "ch-03-ionic-bonding-and-simple-ionic.md": {
     "prompt": "What ratio of magnesium ions to chloride ions gives a neutral compound?",
-    "next": "[Chapter 4 Covalent Bonding and Simple Molecular Compounds](ch-04-covalent-bonding-and-simple-mo.md)"
+    "next": "[Chapter 4 Covalent Bonding and Simple Molecular Compounds](ch-04-covalent-bonding-and-simple-mo.md)",
+    "example": {
+      "title": "Balancing ionic charges",
+      "markdown": "(worked-03)=\n## Balancing ionic charges\n\n**Quick reference** — An ionic formula gives the smallest whole-number ratio of ions with zero net charge.\n\n```{admonition} Worked example\n**Problem** — What formula combines aluminum ions of charge +3 with oxide ions of charge −2?\n\n**Strategy** — Find the smallest total charge that both ion types can supply.\n\n**Solution** — Two aluminum ions supply +6 and three oxide ions supply −6, giving $\\mathrm{Al_2O_3}$.\n\n**Check** — The sum $2(3)+3(-2)$ vanishes.\n```\n\n```{warning} Common mistake\nSubscripts count ions. Superscripts describe their charges. Changing a charge changes the species.\n```\n\n**Explore further** — See [ionic compounds and formulas](https://quadriviumpress.com/generalChemistry/ch-02-molecules-ions-and-chemical-fo/) in *General Chemistry: Principles, Patterns, and Applications*."
+    }
   },
   "ch-04-covalent-bonding-and-simple-mo.md": {
     "prompt": "Draw a Lewis structure and check its total valence electron count.",
@@ -33,7 +37,11 @@
   },
   "ch-09-solutions.md": {
     "prompt": "Which quantity stays constant when you dilute a solution with water?",
-    "next": "[Chapter 10 Acids and Bases](ch-10-acids-and-bases.md)"
+    "next": "[Chapter 10 Acids and Bases](ch-10-acids-and-bases.md)",
+    "example": {
+      "title": "Diluting a stock solution",
+      "markdown": "(worked-09)=\n## Diluting a stock solution\n\n**Quick reference** — When dilution conserves solute, $C_1V_1=C_2V_2$ with matching volume units.\n\n```{admonition} Worked example\n**Problem** — How much 0.80 M stock gives 200 mL of 0.10 M solution?\n\n**Strategy** — Find the fraction of the final volume that must come from the stock.\n\n**Solution** — The fraction is $0.10/0.80=1/8$. Use 25 mL of stock and bring the total volume to 200 mL.\n\n**Check** — Both solutions contain 0.020 mol of solute.\n```\n\n```{warning} Common mistake\nAdding 200 mL of solvent would overshoot the specified final volume.\n```\n\n**Explore further** — See [concentration and dilution](https://quadriviumpress.com/introductoryChemistry/ch-11-s03-dilutions-and-concentrations/) in *Introductory Chemistry*."
+    }
   },
   "ch-10-acids-and-bases.md": {
     "prompt": "Identify the conjugate acid and base in a proton transfer.",
@@ -48,6 +56,10 @@
     "next": "[Chapter 13 Unsaturated and Aromatic Hydrocarbons](ch-13-unsaturated-and-aromatic-hydro.md)",
     "anchors": {
       "## 12.3 Branched-Chain Alkanes": "quick-review-2"
+    },
+    "example": {
+      "title": "Recognizing structural isomers",
+      "markdown": "(worked-12)=\n## Recognizing structural isomers\n\n**Quick reference** — Acyclic saturated hydrocarbons have formula $\\mathrm{C}_n\\mathrm{H}_{2n+2}$. Connectivity distinguishes structural isomers.\n\n```{admonition} Worked example\n**Problem** — Do a chain of four carbons and a central carbon bonded to three methyl groups have the same formula when saturated?\n\n**Strategy** — Complete four bonds at every carbon.\n\n**Solution** — The chain has $3+2+2+3=10$ hydrogens. The branched structure has $1+3(3)=10$. Both are $\\mathrm{C_4H_{10}}$.\n\n**Check** — The formula predicts $2(4)+2=10$ hydrogens.\n```\n\n```{warning} Common mistake\nRotating a drawing preserves connectivity. Look for a carbon with three carbon neighbors to identify the branched isomer.\n```\n\n**Explore further** — See [organic structures](https://quadriviumpress.com/generalChemistry/ch-24-organic-compounds/) in *General Chemistry: Principles, Patterns, and Applications*."
     }
   },
   "ch-13-unsaturated-and-aromatic-hydro.md": {

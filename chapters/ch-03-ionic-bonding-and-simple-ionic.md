@@ -2,7 +2,7 @@
 
 # Chapter 3 Ionic Bonding and Simple Ionic Compounds
 
-[Chapter summary](#review-03-summary) · [Additional exercises](#review-03-practice) · [Before you move on](#check-03)
+[Chapter summary](#review-03-summary) · [Additional exercises](#review-03-practice) · [Balancing ionic charges](#worked-03) · [Before you move on](#check-03)
 
 ```{admonition} What ratio of aluminum ions to oxide ions gives a neutral compound?
 :class: dropdown qp-review qp-chapter
@@ -1687,6 +1687,27 @@ The **formula mass** of an ionic compound is the sum of the masses of each indiv
 [^chem-14]: The system of indicating a cation's charge with roman numerals.
 
 [^chem-15]: The sum of the masses of the elements in the formula of an ionic compound.
+
+(worked-03)=
+## Balancing ionic charges
+
+**Quick reference** — An ionic formula gives the smallest whole-number ratio of ions with zero net charge.
+
+```{admonition} Worked example
+**Problem** — What formula combines aluminum ions of charge +3 with oxide ions of charge −2?
+
+**Strategy** — Find the smallest total charge that both ion types can supply.
+
+**Solution** — Two aluminum ions supply +6 and three oxide ions supply −6, giving $\mathrm{Al_2O_3}$.
+
+**Check** — The sum $2(3)+3(-2)$ vanishes.
+```
+
+```{warning} Common mistake
+Subscripts count ions. Superscripts describe their charges. Changing a charge changes the species.
+```
+
+**Explore further** — See [ionic compounds and formulas](https://quadriviumpress.com/generalChemistry/ch-02-molecules-ions-and-chemical-fo/) in *General Chemistry: Principles, Patterns, and Applications*.
 
 (check-03)=
 ## Before you move on

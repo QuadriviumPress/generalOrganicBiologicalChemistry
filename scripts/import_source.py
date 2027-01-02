@@ -39,6 +39,13 @@ def add_review_links(text, path):
     guides = json.loads(Path(__file__).with_name('chapter-closings.json').read_text(encoding='utf-8'))
     guide = guides[path.name]
     target = 'check-' + path.name.split('-')[1]
+    example = guide.get('example')
+    if example:
+        anchor = target.replace('check-', 'worked-')
+        if not example['markdown'].startswith(f"({anchor})=\n## {example['title']}\n"):
+            raise ValueError(f'Check the worked example heading in {path}')
+        nav += f" · [{example['title']}](#{anchor})"
+        text = text.rstrip() + '\n\n' + example['markdown']
     nav += f' · [Before you move on](#{target})' + chapter_question(path)
     for heading, anchor in guide.get('anchors', {}).items():
         if text.count(f'\n{heading}\n') != 1:
