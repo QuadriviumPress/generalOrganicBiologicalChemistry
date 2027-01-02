@@ -13,11 +13,12 @@
     "start": "myst start",
     "build": "myst-tools site --rendered",
     "verify": "myst-tools verify && myst-tools structure && python3 scripts/verify_book.py",
-    "deploy": "myst-tools export-metadata prepare general-organic-biological-chemistry && npm run verify && myst-tools site --check-links --rendered",
+    "deploy": "npm run build:chapters -- --if-available && myst-tools export-metadata prepare general-organic-biological-chemistry && npm run verify && myst-tools site --check-links --rendered",
     "check": "npm run verify && myst-tools site --strict --check-links --rendered",
     "import:source": "python3 scripts/import_source.py",
     "render:figures": "python3 scripts/render_figures.py",
     "build:exports": "scripts/build-exports.sh all",
+    "build:chapters": "python3 scripts/chapter_pdfs.py",
     "build:pdf": "scripts/build-exports.sh pdf",
     "build:docx": "scripts/build-exports.sh docx"
   },

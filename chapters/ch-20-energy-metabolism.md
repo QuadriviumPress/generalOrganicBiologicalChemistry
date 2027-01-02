@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-20-energy-metabolism.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch20)=
 
 # Chapter 20 Energy Metabolism

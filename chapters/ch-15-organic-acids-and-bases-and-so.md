@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-15-organic-acids-and-bases-and-so.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch15)=
 
 # Chapter 15 Organic Acids and Bases and Some of Their Derivatives

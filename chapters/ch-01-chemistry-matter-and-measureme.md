@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-01-chemistry-matter-and-measureme.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch01)=
 
 # Chapter 1 Chemistry, Matter, and Measurement

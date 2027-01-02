@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-19-nucleic-acids.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch19)=
 
 # Chapter 19 Nucleic Acids

@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-17-lipids.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch17)=
 
 # Chapter 17 Lipids

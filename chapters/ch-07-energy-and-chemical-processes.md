@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-07-energy-and-chemical-processes.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch07)=
 
 # Chapter 7 Energy and Chemical Processes

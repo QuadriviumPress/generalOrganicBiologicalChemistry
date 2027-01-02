@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-02-elements-atoms-and-the-periodi.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch02)=
 
 # Chapter 2 Elements, Atoms, and the Periodic Table

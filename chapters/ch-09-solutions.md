@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-09-solutions.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch09)=
 
 # Chapter 9 Solutions

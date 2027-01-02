@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-04-covalent-bonding-and-simple-mo.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch04)=
 
 # Chapter 4 Covalent Bonding and Simple Molecular Compounds

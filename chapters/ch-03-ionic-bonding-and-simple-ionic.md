@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-03-ionic-bonding-and-simple-ionic.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch03)=
 
 # Chapter 3 Ionic Bonding and Simple Ionic Compounds

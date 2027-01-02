@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-11-nuclear-chemistry.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch11)=
 
 # Chapter 11 Nuclear Chemistry

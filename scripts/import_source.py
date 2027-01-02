@@ -54,7 +54,9 @@ def add_review_links(text, path):
     text = text.rstrip() + f"\n\n({target})=\n## Before you move on\n\n{guide['prompt']}\n"
     if 'next' in guide:
         text += f"\nNext · {guide['next']}\n"
-    return re.sub(r'^# .+$', lambda m: f'{m[0]}\n\n{nav}', text, count=1, flags=re.M)
+    text = re.sub(r'^# .+$', lambda m: f'{m[0]}\n\n{nav}', text, count=1, flags=re.M)
+    return (f"---\ndownloads:\n  - file: ../exports/{path.stem}.pdf\n"
+            "    title: Download chapter PDF\n    static: true\n---\n\n" + text)
 
 
 def main():

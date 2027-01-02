@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-13-unsaturated-and-aromatic-hydro.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch13)=
 
 # Chapter 13 Unsaturated and Aromatic Hydrocarbons

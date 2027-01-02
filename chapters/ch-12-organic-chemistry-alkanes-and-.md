@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-12-organic-chemistry-alkanes-and-.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch12)=
 
 # Chapter 12 Organic Chemistry: Alkanes and Halogenated Hydrocarbons

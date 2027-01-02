@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-05-introduction-to-chemical-react.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch05)=
 
 # Chapter 5 Introduction to Chemical Reactions

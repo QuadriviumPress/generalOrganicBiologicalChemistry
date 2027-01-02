@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-18-amino-acids-proteins-and-enzym.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch18)=
 
 # Chapter 18 Amino Acids, Proteins, and Enzymes

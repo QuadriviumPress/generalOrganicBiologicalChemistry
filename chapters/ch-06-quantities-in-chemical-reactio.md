@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-06-quantities-in-chemical-reactio.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch06)=
 
 # Chapter 6 Quantities in Chemical Reactions

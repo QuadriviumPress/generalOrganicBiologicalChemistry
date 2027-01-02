@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-16-carbohydrates.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch16)=
 
 # Chapter 16 Carbohydrates

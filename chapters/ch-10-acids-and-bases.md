@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-10-acids-and-bases.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch10)=
 
 # Chapter 10 Acids and Bases

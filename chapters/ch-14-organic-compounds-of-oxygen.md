@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-14-organic-compounds-of-oxygen.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch14)=
 
 # Chapter 14 Organic Compounds of Oxygen

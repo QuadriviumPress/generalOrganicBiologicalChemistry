@@ -1,3 +1,10 @@
+---
+downloads:
+  - file: ../exports/ch-08-solids-liquids-and-gases.pdf
+    title: Download chapter PDF
+    static: true
+---
+
 (src-gob-ch08)=
 
 # Chapter 8 Solids, Liquids, and Gases
